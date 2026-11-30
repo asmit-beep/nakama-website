@@ -383,5 +383,6 @@ export const RELATED_INDUSTRIES = [
  {label: 'Ecommerce', href: '/industries/ecommerce'},
  {label: 'Real Estate', href: '/industries/real-estate'},
  {label: 'Law firms', href: '/industries/law-firms'},
+ {label: 'Automotive', href: '/industries/automotive'},
  {label: 'See all industries', href: '/industries'},
 ] as const;

@@ -4,9 +4,10 @@
  * no card captions, live logo strip, v8 strings, no hero form, Map link to /pricing#quote.
  * Nakama Growth. No em or en dashes.
  *
- * PREVIEW. noindex, follow. Not in the hub, nav, sitemap or llms.txt until a separate ship GO.
+ * Live. PREVIEW false: index, follow. In the sitemap, llms.txt, corePages, the header
+ * Industries menu and the /industries hub. Footer unchanged (hub only).
  */
-export const PREVIEW = true;
+export const PREVIEW = false;
 
 export const SLUG = '/industries/automotive';
 export const TITLE = 'GEO Agency for Car Dealerships | Nakama Growth';
@@ -15,9 +16,10 @@ export const SERVICE_NAME = 'Automotive GEO';
 export const SERVICE_TYPE = 'GEO for car dealerships';
 export const BREADCRUMB = 'Automotive';
 export const AUDIENCE = 'Car dealer groups and single-rooftop car dealerships, including franchise and independent dealers';
-/** Ship date (ISO). Empty while PREVIEW: set only at the ship GO. */
-export const GO_LIVE_DATE = '';
-export const MODIFIED_DATE = '';
+/** Ship time (ISO, +05:30). Refresh this one constant to the real ship time before merge. */
+export const GO_LIVE_DATE = '2026-11-30T17:52:00+05:30';
+/** Bump on any later content edit so WebPage dateModified moves with the sitemap lastmod. */
+export const MODIFIED_DATE = GO_LIVE_DATE;
 
 export const CTA_PRIMARY = 'Book a call';
 export const CTA_PRIMARY_HREF = '/pricing#quote';

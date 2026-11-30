@@ -248,5 +248,6 @@ export const RELATED = [
  {label: 'GEO for ecommerce brands', href: '/industries/ecommerce'},
  {label: 'GEO for fintech brands', href: '/industries/fintech'},
  {label: 'GEO for law firms', href: '/industries/law-firms'},
+ {label: 'GEO for car dealerships', href: '/industries/automotive'},
  {label: 'See all industries', href: '/industries'},
 ] as const;

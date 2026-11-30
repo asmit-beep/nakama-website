@@ -4,14 +4,18 @@ import registry from '@/content/lastmod.json';
  *  Deterministic: no git, no clock. The same commit always yields the same sitemap, on any clone depth. */
 type Entry={modified:string;reviewedThrough?:string;src:string[]};
 const ISO=/^\d{4}-\d{2}-\d{2}$/;
+/** Full ISO timestamp with a numeric offset. Sitemap lastmod keeps the IST calendar day. */
+const ISO_STAMP=/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}[+-]\d{2}:\d{2}$/;
 const REG=registry as unknown as Record<string,Entry|string>;
 
 /** Registered date for a core path. Throws at build time if the path is missing or malformed, so a new
- *  core page cannot ship without a lastmod entry. */
+ *  core page cannot ship without a lastmod entry. A full timestamp is stored as given and published as its IST day. */
 export function registeredDate(path:string):string{
  const e=REG[path];
- if(!e||typeof e==='string'||!ISO.test(e.modified))throw new Error(`content/lastmod.json: missing or invalid "modified" for ${path}`);
- return e.modified;
+ const raw=e&&typeof e!=='string'?e.modified:'';
+ const day=ISO.test(raw)?raw:ISO_STAMP.test(raw)?raw.slice(0,10):'';
+ if(!day)throw new Error(`content/lastmod.json: missing or invalid "modified" for ${path}`);
+ return day;
 }
 
 /** Day (YYYY-MM-DD) of an ISO date or timestamp. ISO timestamps carry their own offset (+05:30), so slicing keeps the IST day. */
