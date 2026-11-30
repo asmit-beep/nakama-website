@@ -290,6 +290,7 @@ export const agenticSearchOptimizationArticle: Article = {
  authorName: 'Asmit Choudhary',
  /** PREVIEW false: index,follow, and listed in the sitemap, llms files, RSS, resources and the author index. */
  noindex: PREVIEW,
+ nextSlug: 'aeo-vs-seo-vs-geo',
  coverImage: {src: `/journal/${SLUG}/${SLUG}-hero.png`, width: 1600, height: 900},
  ogImage: {
   url: `${CANONICAL}/${SLUG}-og.png`,
