@@ -1,0 +1,20 @@
+/* Scoped to this article. The checklist class is a CSS module, so these rules
+   do not apply to any other journal list. The mark sits on the first line. */
+:global(.ip-article-page) :global(.article-rich) ul.checklist {
+  list-style: none;
+  padding-left: 0;
+}
+:global(.ip-article-page) :global(.article-rich) ul.checklist :global(li) {
+  position: relative;
+  list-style: none;
+  padding-left: 28px;
+}
+:global(.ip-article-page) :global(.article-rich) ul.checklist :global(svg) {
+  position: absolute;
+  left: 0;
+  top: .42em;
+  top: calc((1lh - 16px) / 2);
+  width: 16px;
+  height: 16px;
+  color: var(--ip-ember, #f07c32);
+}

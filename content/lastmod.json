@@ -11,7 +11,7 @@
   "/services/ai-visibility-audit": {"modified": "2026-11-18", "reviewedThrough": "2026-11-26", "src": ["app/services/ai-visibility-audit", "app/services/ai-visibility-audit/FreeCheckForm.tsx", "app/services/ai-visibility-audit/ai-visibility-audit.css", "app/services/ai-visibility-audit/page.tsx", "lib/free-check.ts"]},
   "/industries": {"modified": "2026-11-30T18:14:00+05:30", "src": ["app/industries/page.tsx"]},
   "/industries/healthcare": {"modified": "2026-11-16", "src": ["app/industries/healthcare"]},
-  "/industries/ecommerce": {"modified": "2026-11-16", "src": ["app/industries/ecommerce"]},
+  "/industries/ecommerce": {"modified": "2026-12-01", "src": ["app/industries/ecommerce"]},
   "/industries/real-estate": {"modified": "2026-11-16", "src": ["app/industries/real-estate"]},
   "/industries/fintech": {"modified": "2026-11-16", "src": ["app/industries/fintech"]},
   "/industries/law-firms": {"modified": "2026-11-16", "src": ["app/industries/law-firms"]},
