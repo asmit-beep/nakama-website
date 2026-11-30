@@ -156,7 +156,6 @@ export const PHASES: readonly (readonly [string, string, string])[] = [
  ['DAYS 31 TO 60', 'Implement', 'listing and profile fixes, readable inventory, trade-in, finance and service answer pages, first third-party placements, your approval'],
  ['DAYS 61 TO 90', 'Measure', 'repeat runs; report mentions / citations / recommendations / fact accuracy separately'],
 ];
-export const NINETY_NOTE = 'No promise that an engine will name you by day 90.';
 
 /* 11 Fit */
 export const CHIP_FIT = '11 · Fit';
