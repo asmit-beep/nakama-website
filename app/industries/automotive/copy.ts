@@ -17,7 +17,7 @@ export const SERVICE_TYPE = 'GEO for car dealerships';
 export const BREADCRUMB = 'Automotive';
 export const AUDIENCE = 'Car dealer groups and single-rooftop car dealerships, including franchise and independent dealers';
 /** Ship time (ISO, +05:30). Refresh this one constant to the real ship time before merge. */
-export const GO_LIVE_DATE = '2026-11-30T17:52:00+05:30';
+export const GO_LIVE_DATE = '2026-11-30T18:14:00+05:30';
 /** Bump on any later content edit so WebPage dateModified moves with the sitemap lastmod. */
 export const MODIFIED_DATE = GO_LIVE_DATE;
 
@@ -187,7 +187,7 @@ export const FAQ: readonly Faq[] = [
  {id: 'faq-wrong-hours', q: 'Why does an AI answer show the wrong hours or rooftop for our dealership?', a: 'Usually because your listings disagree, for example a duplicate profile or department hours on the main profile. See the Google Business Profile rules above. We then fix or flag each mismatch.', href: '#listing-rules', linkLabel: 'See the Google Business Profile rules above.'},
  {id: 'faq-claim-chatgpt', q: 'Should we claim our dealership in ChatGPT?', a: 'If your rooftop is an eligible US listing, yes. OpenAI says claiming does not change visibility and ChatGPT can still use other sources. Our ChatGPT Business Hub guide covers the steps.', href: '/journal/chatgpt-business-hub', linkLabel: 'ChatGPT Business Hub guide'},
  {id: 'faq-provider-oem', q: 'Can you work with our website provider and manufacturer program?', a: 'Yes. If your site is run by a platform provider or follows manufacturer program rules, we work within those rules and send a fix list for the parts your provider controls.'},
- {id: 'faq-engines', q: 'Which AI engines do you cover?', a: 'Typical coverage includes ChatGPT, Perplexity, Gemini and Google AI Overviews. We add Google AI Mode, Claude or Copilot when your buyers use them, and every report names the engines and dates checked.'},
+ {id: 'faq-engines', q: 'Which AI engines do you cover?', a: 'Typical coverage includes ChatGPT, Perplexity, Gemini, Google AI Overviews and Google AI Mode. Every report names the engines and dates checked.'},
  {id: 'faq-markets', q: 'Which markets do you work in?', a: 'Nakama Growth can work with car dealerships that publish for buyers in the US, UK and EU, the Middle East, APAC, and India. We match listing and disclosure rules to each market.'},
 ];
 
