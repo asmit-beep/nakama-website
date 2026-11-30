@@ -3,18 +3,16 @@ import {journalCta, stripJournalCta} from './cta';
 import styles from './agentic-search-optimization.module.css';
 
 /**
- * Preview. ISO 8601 with +05:30.
- * PUBLISHED_AT and MODIFIED_AT are the same day. They feed datePublished,
- * dateModified, og/article times, the visible "Updated ..." line and, once
- * PREVIEW is false, the sitemap lastmod via `date` (MODIFIED_AT's IST day).
+ * Ship time. ISO 8601 with +05:30, rounded to the minute.
+ * PUBLISHED_AT and MODIFIED_AT feed datePublished, dateModified, og/article times,
+ * the visible "Updated ..." line and the sitemap lastmod via `date`.
  *
- * PREVIEW true: robots noindex,follow. feedArticles drops noindex notes, so
- * this post stays off the sitemap, llms.txt, llms-full.txt, RSS, the resources
- * index and the author index until PREVIEW is set to false.
+ * PREVIEW false: robots index,follow. The note is in the sitemap, llms.txt,
+ * llms-full.txt, RSS, the resources index and the author index.
  */
-const PUBLISHED_AT = '2026-12-01T09:00:00+05:30';
-const MODIFIED_AT = '2026-12-01T09:00:00+05:30';
-const PREVIEW = true;
+const PUBLISHED_AT = '2026-12-01T04:28:00+05:30';
+const MODIFIED_AT = '2026-12-01T04:28:00+05:30';
+const PREVIEW = false;
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const dayOf = (iso: string) => iso.slice(0, 10);
@@ -290,10 +288,8 @@ export const agenticSearchOptimizationArticle: Article = {
  publishedAt: PUBLISHED_AT,
  modifiedAt: MODIFIED_AT,
  authorName: 'Asmit Choudhary',
- /** PREVIEW true: noindex,follow, and off the sitemap, llms files, RSS, resources and the author index. */
+ /** PREVIEW false: index,follow, and listed in the sitemap, llms files, RSS, resources and the author index. */
  noindex: PREVIEW,
- /** Keep reading is the AEO vs SEO vs GEO card. A noindex preview can still show that one card. */
- nextSlug: 'aeo-vs-seo-vs-geo',
  coverImage: {src: `/journal/${SLUG}/${SLUG}-hero.png`, width: 1600, height: 900},
  ogImage: {
   url: `${CANONICAL}/${SLUG}-og.png`,
