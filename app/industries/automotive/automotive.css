@@ -1,0 +1,330 @@
+/* /industries/automotive. YouTube primitives and Kaimen components, copied into this page.
+   Scoped to main.au-page .au. Prefix au-. No shared kit. No hero form. No card captions.
+   Logo strip matches the live industry pages (law firms), 2 columns at 700 and below. */
+
+.site-frame.au-page.shell-cinema{background:#0a090b!important;color:#f3f1ed}
+main.au-page{background:#0a090b!important;color:#f3f1ed;padding:0!important;overflow-x:clip}
+main.au-page .au{
+ --ink:#0a090b;--cream:#f3f1ed;--ember:#f07c32;--mute:#f3f1edad;--line:#f3f1ed1f;
+ --card:#121113;--card2:#0f0e10;--ease:cubic-bezier(.2,.7,.1,1);
+ background:var(--ink);color:var(--cream);-webkit-font-smoothing:antialiased;
+ font:400 17px/1.6 Manrope,system-ui,sans-serif;
+}
+main.au-page .au,main.au-page .au *{box-sizing:border-box;margin:0;padding:0}
+main.au-page .au :is(h1,h2,h3,h4,p,a,button,li,span,summary,b,dt,dd,small,figcaption){font-family:Manrope,system-ui,sans-serif}
+main.au-page .au a{color:inherit;text-decoration:none}
+main.au-page .au ul,main.au-page .au ol{list-style:none}
+main.au-page .au :focus-visible{outline:2px solid var(--ember);outline-offset:3px}
+main.au-page .au :is(h1,h2,h3){text-wrap:balance;color:var(--cream)}
+main.au-page .au :is(p,li,dd){text-wrap:pretty}
+main.au-page .au [id]{scroll-margin-top:120px}
+
+main.au-page .au .au-btn{height:54px;border-radius:999px;align-items:center;justify-content:center;padding:0 28px;font-size:16px;font-weight:700;display:inline-flex;white-space:nowrap}
+main.au-page .au .au-btn-ember{background:var(--ember);color:var(--ink)}
+main.au-page .au .au-btn-ember:hover{filter:brightness(1.05)}
+main.au-page .au .au-btn-ghost{border:1px solid #f3f1ed4d;color:var(--cream)}
+main.au-page .au .au-btn-ghost:hover{border-color:#f3f1edcc}
+main.au-page .au .au-btn-cream{color:#17110c;background:linear-gradient(#f1e4ce,#d3b58f)}
+main.au-page .au .au-btn:active{transform:translateY(1px)}
+
+main.au-page .au .au-crumb{color:#8a8278;margin-bottom:28px;font-size:13px}
+main.au-page .au .au-crumb a{display:inline-block;padding-block:6px}
+main.au-page .au .au-crumb a:hover{color:var(--cream)}
+main.au-page .au .au-crumb .au-sep{margin:0 6px}
+main.au-page .au .au-crumb a[aria-current]{color:var(--cream)}
+main.au-page .au .au-eyebrow{letter-spacing:.18em;text-transform:uppercase;color:var(--ember);align-items:center;gap:10px;font-size:13px;font-weight:700;display:flex}
+main.au-page .au .au-rec{background:var(--ember);border-radius:50%;width:8px;height:8px;flex:none}
+main.au-page .au h1{letter-spacing:-.045em;max-width:14.5ch;margin:22px 0 26px;font-size:clamp(56px,6vw,92px);font-weight:700;line-height:.98}
+main.au-page .au h2{letter-spacing:-.035em;max-width:18ch;font-size:clamp(40px,4.2vw,64px);font-weight:700;line-height:1.03}
+main.au-page .au .au-sub{color:var(--cream);max-width:46ch;font-size:19px;line-height:1.55}
+main.au-page .au .au-lead{color:var(--mute);max-width:60ch;margin-top:22px;font-size:19px;line-height:1.55}
+main.au-page .au .au-lead2{margin-top:16px;font-size:17px}
+main.au-page .au .au-ctas{gap:14px;margin-top:38px;display:flex;flex-wrap:wrap}
+
+main.au-page .au .au-sec{border-top:1px solid var(--line);padding:150px 120px 150px 160px;position:relative}
+main.au-page .au .au-chip{letter-spacing:.2em;text-transform:uppercase;color:var(--mute);align-items:center;gap:12px;margin-bottom:40px;font-size:12px;font-weight:700;display:inline-flex}
+main.au-page .au .au-chip span{color:var(--ember);border:1px solid #f07c3273;border-radius:4px;padding:5px 9px;letter-spacing:.08em}
+main.au-page .au .au-sh{margin-bottom:64px}
+main.au-page .au .au-split{grid-template-columns:1fr 1.1fr;align-items:start;gap:80px 100px;display:grid}
+main.au-page .au .au-split>.au-chip{grid-column:1/-1;margin-bottom:0}
+main.au-page .au .au-proof{padding-top:90px;padding-bottom:90px}
+
+/* hero */
+main.au-page .au .au-hero{position:relative;min-height:min(100vh,1000px);display:flex;align-items:center;overflow:hidden}
+main.au-page .au .au-cool{position:absolute;inset:0;pointer-events:none;background:radial-gradient(40% 60% at 14% 40%,#aabad21a,#0000 70%)}
+main.au-page .au .au-hero-in{position:relative;width:100%;display:grid;grid-template-columns:1fr 560px;grid-template-areas:"top ." "copy card" "ctas .";column-gap:56px;row-gap:0;align-items:start;padding:150px 108px 90px 160px}
+main.au-page .au .au-hero-top{grid-area:top}
+main.au-page .au .au-hero-copy{grid-area:copy}
+main.au-page .au .au-hero .au-ctas{grid-area:ctas}
+main.au-page .au .au-hero-card{grid-area:card;align-self:center}
+main.au-page .au .au-hero .au-sub,main.au-page .au .au-hero .au-lead{max-width:46ch}
+
+/* window sticker */
+main.au-page .au .au-ws{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 28px 20px;max-width:560px;width:100%}
+main.au-page .au .au-ws:before{content:attr(data-tag) / "";display:block;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);font-size:12px;font-weight:700;line-height:1;padding-bottom:16px;border-bottom:1px solid var(--line)}
+main.au-page .au .au-ws-rows{display:grid;grid-template-columns:112px 1fr;column-gap:0}
+main.au-page .au .au-ws-rows dt,main.au-page .au .au-ws-rows dd{padding:16px 0;border-bottom:1px solid var(--line)}
+main.au-page .au .au-ws-rows dt{letter-spacing:.18em;text-transform:uppercase;color:var(--mute);font-size:12px;font-weight:700;line-height:1.6;padding-top:19px}
+main.au-page .au .au-ws-rows dd{font-size:17px;line-height:1.5;padding-left:20px;border-left:1px solid var(--line)}
+main.au-page .au .au-ws-q{font-weight:600}
+main.au-page .au .au-ws-eh{display:flex;justify-content:space-between;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);font-size:12px;font-weight:700;padding:18px 0 6px;border-bottom:1px solid var(--line)}
+main.au-page .au .au-ws-eng{display:grid;grid-template-columns:1fr auto}
+main.au-page .au .au-ws-eng dt,main.au-page .au .au-ws-eng dd{padding:14px 0;border-bottom:1px solid var(--line);font-size:15px;line-height:1.5}
+main.au-page .au .au-ws-eng dd{color:var(--ember);font-weight:700;text-align:right}
+main.au-page .au .au-ws-eng .au-ws-mute{color:var(--mute)}
+main.au-page .au .au-ws-eng dd.au-ws-mute{font-weight:600}
+
+main.au-page .au .au-ws-stack{position:relative;max-width:560px}
+main.au-page .au .au-ws-stack .au-ws{position:relative;z-index:3;max-width:none}
+main.au-page .au .au-ws-sheet{position:absolute;inset:0;border-radius:14px;border:1px solid var(--line);padding:22px 28px 0;pointer-events:none}
+main.au-page .au .au-ws-sheet:before{content:attr(data-tag) / "";display:block;letter-spacing:.18em;text-transform:uppercase;font-size:12px;font-weight:700;line-height:1}
+main.au-page .au .au-ws-sheet--2{z-index:2;background:var(--card);transform:translate(14px,-42px);border-color:#f3f1ed14}
+main.au-page .au .au-ws-sheet--2:before{color:#f3f1ed73}
+main.au-page .au .au-ws-sheet--3{z-index:1;background:var(--card2);transform:translate(28px,-84px);border-color:#f3f1ed0d}
+main.au-page .au .au-ws-sheet--3:before{color:#f3f1ed33}
+
+@keyframes au-row-up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:no-preference){
+ main.au-page .au .au-ws--hero.au-reveal :is(.au-ws-rows>*,.au-ws-eh,.au-ws-eng>*){opacity:0;animation:au-row-up .8s var(--ease) forwards;animation-delay:calc(var(--i,0) * 120ms)}
+ main.au-page .au .au-ws--hero .au-ws-rows>*{--i:0}
+ main.au-page .au .au-ws--hero .au-ws-eh{--i:1}
+ main.au-page .au .au-ws--hero .au-ws-eng>:nth-child(-n+2){--i:2}
+ main.au-page .au .au-ws--hero .au-ws-eng>:nth-child(n+3){--i:3}
+}
+
+/* logo strip: live industry treatment, not the bordered mock */
+main.au-page .au .au-lgh{color:var(--mute);margin-bottom:26px;font-size:15px}
+main.au-page .au .au-lr{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:22px 48px}
+main.au-page .au .au-lr li{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:17px;color:var(--mute)}
+main.au-page .au .au-lr img{filter:brightness(0) invert(1);opacity:.66;height:28px;width:auto;max-width:none;object-fit:contain;display:block}
+main.au-page .au .au-lr li.is-word img{height:25px}
+
+/* covers + compare */
+main.au-page .au .au-rows-h{letter-spacing:.2em;text-transform:uppercase;font-size:12px;font-weight:700;color:var(--mute);padding-bottom:14px}
+main.au-page .au .au-dash{display:grid}
+main.au-page .au .au-dash li{border-top:1px solid var(--line);padding:16px 0 16px 26px;position:relative;font-size:18px}
+main.au-page .au .au-dash li:last-child{border-bottom:1px solid var(--line)}
+main.au-page .au .au-dash li:before{content:"";background:var(--ember);width:10px;height:2px;position:absolute;top:30px;left:0}
+main.au-page .au .au-note{color:var(--mute);font-size:15px;margin-top:20px}
+main.au-page .au .au-cmp-wrap{grid-column:1/-1;margin-top:40px}
+main.au-page .au .au-cmp-wrap h3{font-size:21px;line-height:1.25;max-width:40ch;letter-spacing:-.01em}
+main.au-page .au .au-cmp{margin-top:36px}
+main.au-page .au .au-cmp-h{display:grid;grid-template-columns:minmax(160px,.7fr) 1fr 1.2fr;column-gap:40px;padding-bottom:16px;letter-spacing:.2em;text-transform:uppercase;font-size:12px;font-weight:700;color:var(--mute)}
+main.au-page .au .au-cmp-h .au-cmp-geo{color:var(--cream)}
+main.au-page .au .au-cmp-h .au-cmp-geo:before{content:"";display:inline-block;width:10px;height:2px;background:var(--ember);vertical-align:middle;margin-right:10px;position:relative;top:-1px}
+main.au-page .au .au-cmp-r{display:grid;grid-template-columns:minmax(160px,.7fr) 1fr 1.2fr;column-gap:40px;border-top:1px solid var(--line);padding:26px 0}
+main.au-page .au .au-cmp-r:last-child{border-bottom:1px solid var(--line)}
+main.au-page .au .au-cmp-k{font-size:17px;font-weight:700;line-height:1.5}
+main.au-page .au .au-cmp-r p{font-size:17px;line-height:1.6}
+main.au-page .au .au-cmp-seo{color:var(--mute);font-weight:400}
+main.au-page .au .au-cmp-geo{font-weight:600;color:var(--cream)}
+
+/* listing cards */
+main.au-page .au .au-lrds{display:grid;gap:18px}
+main.au-page .au .au-lrds li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:30px 32px 32px}
+main.au-page .au .au-n{display:inline-grid;place-items:center;width:30px;height:30px;border:1px solid #f07c3273;border-radius:50%;color:var(--ember);font-size:13px;font-weight:700}
+main.au-page .au .au-lrds h3{font-size:21px;line-height:1.25;letter-spacing:-.01em;margin:18px 0 10px}
+main.au-page .au .au-lrds p{color:var(--mute);font-size:16px}
+
+/* who rail */
+main.au-page .au .au-cut{display:grid;grid-auto-flow:column;grid-auto-columns:min(420px,36vw);gap:24px;width:100%;min-width:0;max-width:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+main.au-page .au .au-cut::-webkit-scrollbar{display:none}
+main.au-page .au .au-seg{scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:28px 28px 30px;display:flex;flex-direction:column;min-width:0}
+main.au-page .au .au-tag{letter-spacing:.14em;text-transform:uppercase;color:var(--ember);font-size:12px;font-weight:700}
+main.au-page .au .au-seg h3{font-size:21px;line-height:1.3;letter-spacing:-.01em;margin:16px 0 12px;max-width:none}
+main.au-page .au .au-seg p{color:var(--mute);font-size:15px}
+
+/* map */
+main.au-page .au .au-pgrid{grid-template-columns:1fr 1.1fr;gap:100px;display:grid}
+main.au-page .au .au-psticky{align-self:start;position:sticky;top:140px}
+main.au-page .au .au-map-idx{position:relative;margin-top:48px;display:grid;gap:2px;padding-left:26px}
+main.au-page .au .au-map-idx:before{content:"";position:absolute;left:3px;top:14px;bottom:14px;width:1px;background:var(--line)}
+main.au-page .au .au-map-idx li{position:relative;display:flex;align-items:baseline;gap:16px;font-size:26px;font-weight:700;letter-spacing:-.02em;line-height:1.5;color:#f3f1ed80}
+main.au-page .au .au-map-idx li:before{content:"";position:absolute;left:-26px;top:16px;width:7px;height:7px;border-radius:50%;background:#2a2829;box-shadow:0 0 0 3px var(--ink)}
+main.au-page .au .au-map-idx li span{color:var(--ember);font-size:13px;letter-spacing:.1em;font-weight:700;min-width:22px}
+main.au-page .au .au-map-idx li.on{color:var(--cream)}
+main.au-page .au .au-map-idx li.on:before{background:var(--ember)}
+main.au-page .au .au-map-step{border:1px solid var(--line);background:var(--card2);border-radius:16px;padding:0 36px 34px;margin-bottom:18px;min-height:220px}
+main.au-page .au .au-map-step.on{border-color:#f07c3280}
+main.au-page .au .au-bar-top{display:block;letter-spacing:.18em;text-transform:uppercase;color:var(--ember);font-size:12px;font-weight:700;padding:20px 0 16px;border-bottom:1px solid var(--line)}
+main.au-page .au .au-map-step h3{letter-spacing:-.04em;margin:26px 0 10px;font-size:40px;line-height:1.05;max-width:none}
+main.au-page .au .au-map-step p{color:var(--mute);max-width:46ch}
+main.au-page .au .au-map-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+main.au-page .au .au-map-chips li{display:inline-flex;align-items:center;height:32px;padding:0 12px;border:1px solid #f3f1ed4d;border-radius:999px;font-size:14px;font-weight:600;line-height:1}
+main.au-page .au .au-map-cta{margin-top:30px;font-size:17px;font-weight:700}
+main.au-page .au .au-map-cta a{color:var(--ember);display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:4px}
+main.au-page .au .au-map-cta a:hover{text-decoration-color:currentColor}
+
+/* services */
+main.au-page .au .au-fits{grid-template-columns:repeat(3,1fr);gap:18px;display:grid}
+main.au-page .au .au-fit{border:1px solid var(--line);border-radius:14px;flex-direction:column;min-height:220px;padding:30px;display:flex;color:var(--cream)}
+main.au-page .au .au-fit:hover{border-color:#f3f1ed4d}
+main.au-page .au .au-fit b{font-size:26px}
+main.au-page .au .au-fit p{color:var(--mute);margin-top:10px;font-size:15px}
+main.au-page .au .au-fit span{color:var(--ember);margin-top:auto;font-size:22px}
+
+/* process */
+main.au-page .au .au-start{display:grid}
+main.au-page .au .au-start li{border-top:1px solid var(--line);gap:28px;padding:26px 0;display:flex}
+main.au-page .au .au-start li:last-child{border-bottom:1px solid var(--line)}
+main.au-page .au .au-start li>span{color:var(--ember);padding-top:6px;font-size:14px;font-weight:700}
+main.au-page .au .au-start li>div{display:grid;gap:6px}
+main.au-page .au .au-start b{font-size:22px;font-weight:700;letter-spacing:-.01em;line-height:1.3}
+main.au-page .au .au-start p{color:var(--mute);font-size:17px}
+
+/* prompts */
+main.au-page .au .au-pr{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start}
+main.au-page .au .au-plist li{display:flex;gap:22px;border-top:1px solid var(--line);padding:22px 0;font-size:20px;line-height:1.4}
+main.au-page .au .au-plist li:last-child{border-bottom:1px solid var(--line)}
+main.au-page .au .au-ix{color:var(--ember);font-size:14px;font-weight:700;padding-top:4px;flex:none}
+main.au-page .au .au-pr .au-ws{justify-self:end}
+
+/* 90 days */
+main.au-page .au .au-big{letter-spacing:-.06em;color:var(--ember);margin-top:30px;font-size:clamp(90px,11vw,170px);font-weight:700;line-height:.9}
+main.au-page .au .au-cad{border-left:2px solid var(--line);margin-top:8px;display:grid}
+main.au-page .au .au-cad li{padding:24px 0 24px 34px;position:relative}
+main.au-page .au .au-cad li:before{content:"";background:var(--ember);border-radius:50%;width:12px;height:12px;position:absolute;top:34px;left:-7px}
+main.au-page .au .au-cad li small{display:block;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);font-size:12px;font-weight:700;margin-bottom:6px}
+main.au-page .au .au-cad li b{display:block;font-size:22px;font-weight:700}
+main.au-page .au .au-cad li p{color:var(--mute);font-size:15px;margin-top:6px;max-width:48ch}
+
+/* fit */
+main.au-page .au .au-fl h3{font-size:21px;line-height:1.25;letter-spacing:-.01em}
+main.au-page .au .au-fl+.au-fl{border-top:1px solid var(--line);margin-top:40px;padding-top:40px}
+main.au-page .au .au-fl ul{display:grid;gap:12px;margin-top:20px}
+main.au-page .au .au-fl li{padding-left:22px;position:relative;max-width:60ch;font-size:17px;line-height:1.6}
+main.au-page .au .au-fl li:before{content:"";background:var(--ember);width:10px;height:2px;position:absolute;top:13px;left:0}
+main.au-page .au .au-fl-no li{color:var(--mute)}
+main.au-page .au .au-fl-no li:before{background:var(--mute)}
+
+/* faq */
+main.au-page .au .au-faqh{position:sticky;top:140px}
+main.au-page .au .au-faq details{border-top:1px solid var(--line)}
+main.au-page .au .au-faq details:last-child{border-bottom:1px solid var(--line)}
+main.au-page .au .au-faq summary{cursor:pointer;justify-content:space-between;align-items:center;gap:20px;min-height:48px;padding:20px 0;font-size:20px;font-weight:600;line-height:1.35;list-style:none;display:flex}
+main.au-page .au .au-faq summary::-webkit-details-marker{display:none}
+main.au-page .au .au-faq summary h3{font:inherit;letter-spacing:normal;margin:0;color:inherit;max-width:none}
+main.au-page .au .au-faq summary:after{content:"+";color:var(--ember);font-size:26px;line-height:1;flex:none}
+main.au-page .au .au-faq details[open] summary:after{content:"\2212"}
+main.au-page .au .au-faq p{color:var(--mute);max-width:60ch;padding-bottom:26px;margin-top:-4px;font-size:17px;line-height:1.6}
+main.au-page .au .au-faq p a{color:var(--cream);text-decoration:underline;text-underline-offset:3px;text-decoration-color:#f3f1ed4d}
+
+/* band + related */
+main.au-page .au .au-band{text-align:center;border-top:1px solid var(--line);padding:200px 40px;position:relative;overflow:hidden}
+main.au-page .au .au-key{position:absolute;inset:0;pointer-events:none;opacity:.12;background:radial-gradient(50% 70% at 50% 60%,#f1e4ce,#d3b58f 45%,#0000 72%)}
+main.au-page .au .au-band .au-chip{margin-bottom:56px;position:relative}
+main.au-page .au .au-band h2{max-width:22ch;margin:0 auto 24px;line-height:1.12;position:relative}
+main.au-page .au .au-band .au-lead{margin:0 auto 44px;position:relative}
+main.au-page .au .au-band .au-ctas{justify-content:center;gap:16px;margin-top:0;position:relative}
+main.au-page .au .au-relw{border-top:1px solid var(--line);padding:40px 120px 40px 160px}
+main.au-page .au .au-rel{font-size:15px;line-height:1.6;color:var(--mute);display:flex;gap:16px;flex-wrap:wrap;align-items:baseline}
+main.au-page .au .au-rel-l{font-weight:700;color:var(--cream);line-height:1.6}
+main.au-page .au .au-rel ul{display:flex;flex-wrap:wrap}
+main.au-page .au .au-rel li{display:inline-flex;align-items:center}
+main.au-page .au .au-rel li:not(:last-child):after{content:"\00b7" / "";margin:0 12px;color:#f3f1ed4d}
+main.au-page .au .au-rel a{display:inline-flex;align-items:center;min-height:44px;border-radius:4px;color:var(--mute);font-weight:400}
+main.au-page .au .au-rel a:hover{color:var(--cream);text-decoration:underline;text-underline-offset:4px}
+
+/* chapter rail. Last in the DOM so it does not lead the text extract. */
+main.au-page .au .au-rail{z-index:40;letter-spacing:.14em;text-transform:uppercase;flex-direction:column;gap:12px;font-size:11px;font-weight:700;display:flex;position:fixed;top:50%;left:22px;transform:translateY(-50%)}
+main.au-page .au .au-rail-bar{background:var(--line);width:1px;position:absolute;top:4px;bottom:4px;left:3px}
+main.au-page .au .au-rail a{color:#f3f1ed8c;align-items:center;gap:12px;display:flex;min-height:16px}
+main.au-page .au .au-rail a b{background:#2a2829;border-radius:50%;width:7px;height:7px;position:relative;flex:none}
+main.au-page .au .au-rail a span{opacity:0}
+main.au-page .au .au-rail a.on{color:var(--cream)}
+main.au-page .au .au-rail a.on b{background:var(--ember)}
+main.au-page .au .au-rail a.on span,main.au-page .au .au-rail a:hover span,main.au-page .au .au-rail a:focus-visible span{opacity:1}
+
+/* reveal: visible with JS off and under reduced motion. Hidden only when scripting is on and motion is allowed. */
+main.au-page .au .au-rv{opacity:1;transform:none}
+@media (scripting:enabled) and (prefers-reduced-motion:no-preference){
+ main.au-page .au .au-rv{transition:opacity .8s var(--ease),transform .8s var(--ease)}
+ main.au-page .au .au-rv:not(.au-in){opacity:0;transform:translateY(24px)}
+}
+@media (prefers-reduced-motion:no-preference){
+ html:has(main.au-page){scroll-behavior:smooth}
+}
+@media (prefers-reduced-motion:reduce){
+ main.au-page .au,main.au-page .au *,main.au-page .au *::before,main.au-page .au *::after{animation:none!important;transition:none!important}
+ main.au-page .au .au-rv,main.au-page .au .au-ws--hero.au-reveal :is(.au-ws-rows>*,.au-ws-eh,.au-ws-eng>*){opacity:1!important;transform:none!important}
+ html:has(main.au-page){scroll-behavior:auto}
+}
+
+@media (max-width:1100px){
+ main.au-page .au .au-rail{display:none}
+ main.au-page .au .au-sec{padding:80px 24px}
+ main.au-page .au .au-split,main.au-page .au .au-pgrid{grid-template-columns:1fr}
+ main.au-page .au .au-fits{grid-template-columns:1fr 1fr}
+ main.au-page .au .au-psticky{position:static}
+ main.au-page .au .au-map-idx{display:none}
+ main.au-page .au .au-map-step{min-height:0}
+ main.au-page .au .au-big{font-size:88px}
+ main.au-page .au .au-hero{min-height:0}
+ main.au-page .au .au-hero-in{grid-template-columns:1fr;grid-template-areas:"top" "copy" "ctas" "card";padding:120px 24px 80px}
+ main.au-page .au .au-hero-card{margin-top:96px;align-self:start}
+ main.au-page .au .au-cut{grid-auto-columns:minmax(260px,86vw)}
+ main.au-page .au .au-pr{grid-template-columns:1fr;gap:48px}
+ main.au-page .au .au-pr .au-ws{justify-self:start;max-width:560px}
+ main.au-page .au .au-faqh{position:static}
+ main.au-page .au .au-relw{padding:32px 24px}
+}
+@media (max-width:700px){
+ main.au-page .au .au-sec{padding:64px 20px}
+ main.au-page .au .au-fits{grid-template-columns:1fr}
+ main.au-page .au h1{font-size:clamp(40px,11vw,56px)}
+ main.au-page .au .au-band{padding:96px 20px}
+ main.au-page .au .au-hero-in{padding:112px 20px 64px}
+ main.au-page .au .au-hero-card{margin-top:48px}
+ main.au-page .au .au-hero .au-crumb{margin-bottom:22px}
+ main.au-page .au .au-hero h1{margin:16px 0 20px}
+ main.au-page .au .au-hero .au-sub,main.au-page .au .au-hero .au-lead{font-size:17px;line-height:1.55}
+ main.au-page .au .au-hero .au-ctas{margin-top:28px;gap:12px}
+ main.au-page .au .au-hero .au-ctas .au-btn{height:50px;padding:0 22px}
+ main.au-page .au .au-band .au-ctas{flex-direction:column;align-items:center}
+ main.au-page .au .au-plist li{font-size:18px;padding:16px 0}
+ main.au-page .au .au-start b,main.au-page .au .au-cad li b{font-size:20px}
+ main.au-page .au .au-lrds{gap:14px}
+ main.au-page .au .au-lrds li{padding:24px 22px 26px}
+ main.au-page .au .au-big{margin-top:20px}
+ main.au-page .au .au-ws{padding:18px 20px 16px}
+ main.au-page .au .au-ws-sheet{display:none}
+ main.au-page .au .au-ws-rows{grid-template-columns:84px 1fr}
+ main.au-page .au .au-ws-rows dd{font-size:16px;padding-left:14px}
+ main.au-page .au .au-map-step{padding:0 22px 26px;margin-bottom:14px}
+ main.au-page .au .au-map-step h3{font-size:32px;margin-top:20px}
+ main.au-page .au .au-relw{padding:28px 20px}
+ main.au-page .au .au-rel{display:block}
+ main.au-page .au .au-rel-l{display:block;margin-bottom:4px}
+ main.au-page .au .au-lr{display:grid;grid-template-columns:1fr 1fr;gap:18px 12px;justify-items:center}
+ main.au-page .au .au-lr li{justify-content:center;text-align:center}
+ main.au-page .au .au-lr li:last-child:nth-child(odd){grid-column:1/-1}
+ main.au-page .au .au-lr img{height:22px}
+ main.au-page .au .au-lr li.is-word img{height:19px}
+ main.au-page .au .au-lr li{font-size:15px}
+ main.au-page .au .au-chip{margin-bottom:28px}
+ main.au-page .au .au-split{row-gap:48px}
+ main.au-page .au .au-split>.au-chip{margin-bottom:-20px}
+ main.au-page .au .au-sh{margin-bottom:40px}
+ main.au-page .au .au-start li{padding:18px 0}
+ main.au-page .au .au-fl+.au-fl{margin-top:28px;padding-top:28px}
+ main.au-page .au .au-fl ul{margin-top:14px;gap:10px}
+ main.au-page .au .au-dash li{padding:12px 0 12px 26px;font-size:17px}
+ main.au-page .au .au-dash li:before{top:24px}
+ main.au-page .au .au-faq summary{padding:16px 0}
+ main.au-page .au .au-cad li{padding:18px 0 18px 30px}
+ main.au-page .au .au-cad li:before{top:26px}
+ /* compare: legend stays, GEO value first, SEO under it as the muted line */
+ main.au-page .au .au-cmp{margin-top:28px}
+ main.au-page .au .au-cmp-h{display:flex;flex-wrap:wrap;gap:6px 18px;padding-bottom:14px}
+ main.au-page .au .au-cmp-h span:first-child{display:none}
+ main.au-page .au .au-cmp-h span:nth-child(2){order:2}
+ main.au-page .au .au-cmp-h .au-cmp-geo{order:1}
+ main.au-page .au .au-cmp-r{grid-template-columns:1fr;row-gap:8px;padding:18px 0}
+ main.au-page .au .au-cmp-r .au-cmp-geo{order:1;padding-left:20px;position:relative}
+ main.au-page .au .au-cmp-r .au-cmp-geo:before{content:"";position:absolute;left:0;top:12px;width:10px;height:2px;background:var(--ember)}
+ main.au-page .au .au-cmp-r .au-cmp-seo{order:2;margin-left:20px;font-size:15px;line-height:1.5}
+}
+@media (max-width:360px){
+ main.au-page .au .au-hero .au-ctas{flex-direction:column;align-items:stretch}
+ main.au-page .au .au-hero .au-ctas .au-btn{width:100%}
+}
