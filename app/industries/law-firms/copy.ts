@@ -217,6 +217,7 @@ export const RELATED = [
  {label: 'GEO for ecommerce brands', href: '/industries/ecommerce'},
  {label: 'GEO for fintech brands', href: '/industries/fintech'},
  {label: 'AEO for real estate brokerages', href: '/industries/real-estate'},
+ {label: 'GEO for car dealerships', href: '/industries/automotive'},
  {label: 'See all industries', href: '/industries'},
  {label: 'GEO services', href: '/services/geo'},
  {label: 'AEO services', href: '/services/aeo'},
