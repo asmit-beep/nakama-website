@@ -3159,6 +3159,10 @@ html{overflow-x:clip;scroll-padding-top:110px}body{font-family:var(--sans);font-
 .ip-article-page .article-rich a:hover{color:#ffe2c9}
 .ip-article-page .article-rich ul,.ip-article-page .article-rich ol{margin:16px 0 0;padding-left:1.25em;color:#c9c8cf}
 .ip-article-page .article-rich li{margin:10px 0;font-size:16.5px;line-height:1.7}
+/* Opt-in checklist. Ordinary lists stay as they are. The mark sits on the first line, not the middle of a wrapped item. */
+.ip-article-page .article-rich ul.checklist{list-style:none;padding-left:0}
+.ip-article-page .article-rich ul.checklist li{position:relative;list-style:none;padding-left:28px}
+.ip-article-page .article-rich ul.checklist li svg{position:absolute;left:0;top:.42em;top:calc((1lh - 16px) / 2);width:16px;height:16px;color:var(--ip-ember,#f07c32)}
 .ip-article-page .article-rich h2#contents+ul{list-style:none;padding:0;margin-top:8px;border-top:1px solid rgba(255,255,255,.12)}
 .ip-article-page .article-rich h2#contents+ul li{margin:0;border-bottom:1px solid rgba(255,255,255,.08)}
 .ip-article-page .article-rich h2#contents+ul a{display:block;padding:13px 0;text-decoration:none;color:#f6f3ee}
