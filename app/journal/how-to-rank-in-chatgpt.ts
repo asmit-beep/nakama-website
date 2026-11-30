@@ -235,6 +235,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <p>In <a href="https://arxiv.org/abs/2610.15033">arXiv 2610.15033</a>, a University of Toronto preprint, the authors replayed 651 questions through ChatGPT's API (GPT-5.4 nano with web search) 13 times up to 7 Oct 2026. All 22,315 cited URLs came from ChatGPT's own searches, and ChatGPT consulted about 26 pages per question to cite about 3.</p>
 <p>In the preprint's replay, 97% of retrieved pages were absent from Google's top 50 for the same queries.</p>
 <p>OpenAI says it introduced the first GPT-6 models for paid customers in September; GPT-6 began rolling out as ChatGPT's Chat model on 7 Oct 2026. Most data here was collected before 7 Oct.</p>
+<p>When ChatGPT goes beyond answering and acts for a buyer in its cloud browser, the bar rises. See our guide to <a href="https://www.nakama.in/journal/agentic-search-optimization">optimizing your website for AI agents</a>.</p>
 <h2 id="how-to-get-cited-by-chatgpt-what-does-the-evidence-say">How to get cited by ChatGPT: what does the evidence say?</h2>
 <p>How to get cited by ChatGPT, on current evidence, is to make one page the closest match to how buyers phrase the question and put facts on it only you can publish. In a Toronto preprint on commercial questions about US home internet service, plus a small B2B niche, matching wording held up within websites.</p>
 <p>For ChatGPT alone, one standard deviation better best-paragraph match went with 9.5% more citations, and title match had no effect (0.2% fewer). Across ChatGPT, Gemini and Perplexity together the figures were 15.5% and 14.1%. All come from a 143,249-answer dataset (58,590 from ChatGPT) from 24 Jun to 21 Sep 2026, in English about the US market. They are associations, and the paper is a preprint.</p>
@@ -373,7 +374,8 @@ export const howToRankInChatgptArticle: Article = {
    "Search runs on a minority of free, logged-out chats. Of 66.6 million GPT-5.6 Luna responses in August and September 2026, 14.4% triggered a web search ( Ahrefs, 12 Oct 2026 ). OpenAI says GPT-6 \"makes better decisions about when to look something up\" ( OpenAI, 7 Oct 2026 ).",
    "In arXiv 2610.15033 , a University of Toronto preprint, the authors replayed 651 questions through ChatGPT's API (GPT-5.4 nano with web search) 13 times up to 7 Oct 2026. All 22,315 cited URLs came from ChatGPT's own searches, and ChatGPT consulted about 26 pages per question to cite about 3.",
    "In the preprint's replay, 97% of retrieved pages were absent from Google's top 50 for the same queries.",
-   "OpenAI says it introduced the first GPT-6 models for paid customers in September; GPT-6 began rolling out as ChatGPT's Chat model on 7 Oct 2026. Most data here was collected before 7 Oct."
+   "OpenAI says it introduced the first GPT-6 models for paid customers in September; GPT-6 began rolling out as ChatGPT's Chat model on 7 Oct 2026. Most data here was collected before 7 Oct.",
+   "When ChatGPT goes beyond answering and acts for a buyer in its cloud browser, the bar rises. See our guide to optimizing your website for AI agents."
   ]
  },
  {

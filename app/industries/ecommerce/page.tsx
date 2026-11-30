@@ -187,6 +187,7 @@ export default function EcommerceIndustry() {
       <h2 id="ec-why">{H2_WHY}</h2>
       <p className="ec-ans">{DAL_WHY}</p>
       <p className="ec-sub">{WHY_SHORT}</p>
+      <p className="ec-sub">AI agents now compare and buy on a shopper&apos;s behalf. Our guide to <Link href="/journal/agentic-search-optimization">agentic search optimization</Link> covers what they read and how to stay on the shortlist.</p>
       <div className="ec-g3 ec-pain">
        {PAINS.map(([kicker, title, body]) => (
         <div className="ec-card ec-rule" key={kicker}>

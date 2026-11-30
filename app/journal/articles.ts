@@ -1,3 +1,4 @@
+import {agenticSearchOptimizationArticle} from './agentic-search-optimization';
 import {isGeoWorthItArticle} from './is-geo-worth-it';
 import {nogoodAlternativesArticle} from './nogood-alternatives';
 import {minuttiaAlternativesArticle} from './minuttia-alternatives';
@@ -61,6 +62,7 @@ export type Article={
  coverImage?:{src:string,width:number,height:number,alt?:string},
 };
 export const articles:Article[]=[
+ agenticSearchOptimizationArticle,
  howToGetCitedByClaudeArticle,
  isGeoWorthItArticle,
  nogoodAlternativesArticle,

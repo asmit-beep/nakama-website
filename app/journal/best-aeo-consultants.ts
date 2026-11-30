@@ -406,7 +406,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <p><strong>Price (published):</strong> £450/day, £225 half day, multi-day projects and monthly retainers from £1,800.</p>
 <p><strong>Source:</strong> <a href="https://jasonburns.co.uk">jasonburns.co.uk</a></p>
 <h3 id="8-marie-haynes-best-for-google-ai-overviews-and-agentic-search">8. Marie Haynes: best for Google AI Overviews and agentic search</h3>
-<p>Dr. Marie Haynes has 16+ years of experience with Google's algorithms and wrote SEO in the Gemini Era. She focuses on AI Overviews, AI Mode and preparing for agentic search.</p>
+<p>Dr. Marie Haynes has 16+ years of experience with Google's algorithms and wrote SEO in the Gemini Era. She focuses on AI Overviews, AI Mode and preparing for <a href="https://www.nakama.in/journal/agentic-search-optimization">agentic search</a>.</p>
 <p>Her products are mostly diagnostic: $500 reports built from your Search Console and analytics data (traffic drop, post-update, spam recovery, helpfulness and AI search reviews), plus 1:1 consulting for a small client list.</p>
 <p><strong>Best for:</strong> sites that depend on Google and want to understand how AI features change their traffic.</p>
 <p><strong>Weakness:</strong> she is openly sceptical of chasing LLM mentions outside Google, and her site notes the $500 price may rise or orders may pause if demand grows, so confirm availability when you book. None of the work is done for you.</p>
