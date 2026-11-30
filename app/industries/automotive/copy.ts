@@ -182,7 +182,7 @@ export const FAQ: readonly Faq[] = [
  {id: 'faq-cost', q: 'How much does a GEO agency for car dealerships cost?', a: 'One plan, everything included, no tiers or add-ons. After a 15-minute pricing call, we send a written proposal within two business days, and the minimum commitment is three months. See pricing.', href: '/pricing', linkLabel: 'pricing'},
  {id: 'faq-guarantee', q: 'Can you guarantee ChatGPT will recommend our dealership?', a: 'No. No agency can guarantee that ChatGPT or any other AI answer will name or recommend a dealership, and OpenAI says claiming a business listing does not guarantee placement either.'},
  {id: 'faq-timeline', q: 'How long before we see movement in AI answers?', a: 'The first measured read comes at the day 61 to 90 rerun, compared with the day 1 to 30 baseline. Movement can follow once listing fixes are live. We do not promise a date.'},
- {id: 'faq-wrong-hours', q: 'Why does an AI answer show the wrong hours or rooftop for our dealership?', a: 'Usually because your listings disagree, for example a duplicate profile or department hours on the main profile. See Google\'s Business Profile rules for auto dealers. We then fix or flag each mismatch.', href: '#listing-rules', linkLabel: 'Business Profile rules for auto dealers'},
+ {id: 'faq-wrong-hours', q: 'Why does an AI answer show the wrong hours or rooftop for our dealership?', a: 'Usually because your listings disagree, for example a duplicate profile or department hours on the main profile. See the Google Business Profile rules above. We then fix or flag each mismatch.', href: '#listing-rules', linkLabel: 'See the Google Business Profile rules above.'},
  {id: 'faq-claim-chatgpt', q: 'Should we claim our dealership in ChatGPT?', a: 'If your rooftop is an eligible US listing, yes. OpenAI says claiming does not change visibility and ChatGPT can still use other sources. Our ChatGPT Business Hub guide covers the steps.', href: '/journal/chatgpt-business-hub', linkLabel: 'ChatGPT Business Hub guide'},
  {id: 'faq-provider-oem', q: 'Can you work with our website provider and manufacturer program?', a: 'Yes. If your site is run by a platform provider or follows manufacturer program rules, we work within those rules and send a fix list for the parts your provider controls.'},
  {id: 'faq-engines', q: 'Which AI engines do you cover?', a: 'Typical coverage includes ChatGPT, Perplexity, Gemini and Google AI Overviews. We add Google AI Mode, Claude or Copilot when your buyers use them, and every report names the engines and dates checked.'},
@@ -203,6 +203,8 @@ export const RELATED = [
  {label: 'GEO for law firms', href: '/industries/law-firms'},
  {label: 'AEO for real estate brokerages', href: '/industries/real-estate'},
  {label: 'GEO for ecommerce brands', href: '/industries/ecommerce'},
+ {label: 'GEO for healthcare brands', href: '/industries/healthcare'},
+ {label: 'GEO for fintech brands', href: '/industries/fintech'},
  {label: 'See all industries', href: '/industries'},
 ] as const;
 
