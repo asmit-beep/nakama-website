@@ -92,7 +92,7 @@ export const SEGMENTS: readonly (readonly [string, string, string])[] = [
 /* 06 Map */
 export const CHIP_MAP = '06 · Framework';
 export const H2_MAP = 'What is the Dealership AI Visibility Map?';
-export const MAP_LEAD = 'The Dealership AI Visibility Map is the six step framework Nakama Growth uses for dealership work. A cited page can still leave the recommendation to another dealer, so the Map counts citations and recommendations separately. It is our house label, not an industry score or ranking index.';
+export const MAP_LEAD = 'The Dealership AI Visibility Map is the six-step framework Nakama Growth uses for dealership work. A cited page can still leave the recommendation to another dealer, so the Map counts citations and recommendations separately. It is our house label, not an industry score or ranking index.';
 export const MAP_STEPS: readonly (readonly [string, string, string])[] = [
  ['01', 'Entity', 'Keep the dealership and group names consistent on your site, profiles and listings.'],
  ['02', 'Rooftops and departments', 'One correct profile per rooftop, department and eligible brand (new-car dealers only).'],
@@ -107,7 +107,7 @@ export const MAP_CTA = 'Book a call →';
 /* 07 Services */
 export const CHIP_SVC = '07 · Services';
 export const H2_SVC = 'How do GEO and AEO for car dealerships work together?';
-export const SVC_LEAD = 'Answer engine optimization sits in the same program as GEO, not as a separate add on. Nakama Growth runs GEO and AEO for car dealers so AI answers can name, cite and recommend the right rooftop. Method detail stays on the GEO, AEO and audit pages.';
+export const SVC_LEAD = 'Answer engine optimization sits in the same program as GEO, not as a separate add-on. Nakama Growth runs GEO and AEO for car dealers so AI answers can name, cite and recommend the right rooftop. Method detail stays on the GEO, AEO and audit pages.';
 export const SERVICES: readonly (readonly [string, string, string])[] = [
  ['GEO', '/services/geo', 'Get named in AI answers through the sources engines trust.'],
  ['AEO', '/services/aeo', 'Make your pages the clearest answer to real buyer and service questions.'],

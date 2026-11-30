@@ -10,10 +10,10 @@ import {
  CARD_ROOF_LABEL, CARD_TAG, CHIP_90, CHIP_DEF, CHIP_FAQ, CHIP_FIT, CHIP_LISTINGS, CHIP_MAP, CHIP_NEXT,
  CHIP_PROMPTS, CHIP_RULES, CHIP_SVC, CHIP_WHO, COVERS, COVERS_H, CTA_PRIMARY, CTA_PRIMARY_HREF,
  CTA_SECONDARY, CTA_SECONDARY_HREF, DEF_P1, DEF_P2, DIFF_HEADS, DIFF_LEAD, DIFF_ROWS, DMS_NOTE, EYEBROW,
- FAQ, FIT_LEAD, FIT_NO, FIT_NO_H, FIT_YES, FIT_YES_H, H1, H2_90, H2_DEF, H2_FAQ, H2_FIT, H2_LISTINGS,
+ FAQ, FIT_LEAD, FIT_NO, FIT_NO_H, FIT_YES, FIT_YES_H, GO_LIVE_DATE, H1, H2_90, H2_DEF, H2_FAQ, H2_FIT, H2_LISTINGS,
  H2_MAP, H2_NEXT, H2_PROMPTS, H2_RULES, H2_SVC, H2_WHO, H3_DIFF, HERO_ANSWER_LABEL, HERO_BACK_TAGS,
  HERO_PROMPT, HERO_PROMPT_LABEL, HERO_ROWS, HERO_TAG, LEAD, LISTING_CARDS, LISTINGS_P1, LISTINGS_P2,
- LOGOS, LOGOS_LABEL, MAP_CHIPS, MAP_CTA, MAP_LEAD, MAP_STEPS, META, NEXT_LEAD, NINETY_NOTE, PHASES, PREVIEW,
+ LOGOS, LOGOS_LABEL, MAP_CHIPS, MAP_CTA, MAP_LEAD, MAP_STEPS, META, MODIFIED_DATE, NEXT_LEAD, NINETY_NOTE, PHASES, PREVIEW,
  PROMPTS, PROMPTS_LEAD, RAIL, RELATED, RELATED_LABEL, RULES, RULES_LEAD, SEGMENTS, SERVICE_NAME,
  SERVICE_TYPE, SERVICES, SLUG, SUBLINE, SVC_LEAD, TITLE, WHO_LEAD,
 } from './copy';
@@ -55,6 +55,21 @@ const serviceLd = {
   {'@type': 'Place', name: 'APAC'},
   {'@type': 'Country', name: 'India'},
  ],
+};
+
+/** WebPage (law firms pattern). Dates only once GO_LIVE_DATE is set at the flip. */
+const webPageLd = {
+ '@context': 'https://schema.org',
+ '@type': 'WebPage',
+ '@id': abs(`${SLUG}#webpage`),
+ url: abs(SLUG),
+ name: TITLE,
+ description: META,
+ inLanguage: 'en',
+ isPartOf: {'@id': `${SITE_URL}/#website`},
+ publisher: {'@id': `${SITE_URL}/#organization`},
+ about: {'@id': abs(`${SLUG}#service`)},
+ ...(GO_LIVE_DATE ? {datePublished: GO_LIVE_DATE, dateModified: MODIFIED_DATE || GO_LIVE_DATE} : {}),
 };
 
 const faqLd = {
@@ -103,7 +118,7 @@ export default function AutomotiveIndustry() {
  return (
   <Shell className="au-page shell-cinema">
    <Crumbs trail={[{name: 'Industries', path: '/industries'}, {name: BREADCRUMB, path: SLUG}]} />
-   <JsonLd data={[serviceLd, faqLd]} />
+   <JsonLd data={[webPageLd, serviceLd, faqLd]} />
    <AutomotiveMotion />
    <div className="au">
     <section className="au-hero" id="au-top" aria-labelledby="h1">
