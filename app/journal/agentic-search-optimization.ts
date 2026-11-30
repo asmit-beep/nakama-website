@@ -196,7 +196,7 @@ const articleLd = {
    "mainEntityOfPage": {"@id": `${CANONICAL}#webpage`},
    "datePublished": PUBLISHED_AT,
    "dateModified": MODIFIED_AT,
-   "inLanguage": "en-US",
+   "inLanguage": "en",
    "author": {
     "@type": "Person",
     "@id": `${AUTHOR_URL}#person`,
@@ -229,8 +229,8 @@ const articleLd = {
    "@id": `${CANONICAL}#breadcrumb`,
    "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.nakama.in/"},
-    {"@type": "ListItem", "position": 2, "name": "Journal", "item": "https://www.nakama.in/journal"},
-    {"@type": "ListItem", "position": 3, "name": "Agentic Search Optimization", "item": CANONICAL}
+    {"@type": "ListItem", "position": 2, "name": "Resources", "item": "https://www.nakama.in/resources"},
+    {"@type": "ListItem", "position": 3, "name": "Agentic Search Optimization: How to Get AI Agents to Pick You", "item": CANONICAL}
    ]
   },
   {
