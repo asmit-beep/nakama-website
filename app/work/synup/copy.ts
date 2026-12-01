@@ -18,15 +18,6 @@ export const META =
 
 export const H1 = 'How Synup Became the Name AI Search Gives Multi-Location Brands';
 
-/** Lines still marked [CONFIRM] in the source copy. Wording stays exact. The badge renders only while PREVIEW is true. */
-export const CONFIRM_COMPANY =
-  'Company facts are from synup.com/about-us (fetched 1 Dec 2026). Ask Synup to approve the section and the logo.';
-export const CONFIRM_OFFSITE = 'Off-site only';
-export const CONFIRM_PRICING =
-  'Pricing matches synup.com ($49 Solo, $299 Premium, $499 and $899 tiers).';
-export const CONFIRM_PRICING_NOTE = 'tier names before listing all four';
-export const CONFIRM_TIMING = 'How long did it take to see results?';
-
 export const FAQ: {q: string; a: string; confirm?: boolean}[] = [
   {
     q: 'What did Nakama Growth do for Synup?',
@@ -49,8 +40,11 @@ export const FAQ: {q: string; a: string; confirm?: boolean}[] = [
     a: 'From dated screenshots captured weekly between 24 August and 29 November 2026. Each answer counts once, however many screenshots it took. Searches that contain "Synup" and plain blue links are not counted.',
   },
   {
-    q: CONFIRM_TIMING,
+    q: 'How long did it take to see results?',
     a: 'Synup partnered with Nakama Growth in August 2026. The first weekly report, for 24 to 28 August, already showed Synup named in 21 AI answers.',
-    confirm: true,
+  },
+  {
+    q: 'Does this kind of work apply to B2B SaaS?',
+    a: 'Yes. Synup is a B2B SaaS company for local listings and reputation. Between 24 August and 29 November 2026, Nakama Growth got Synup named in 95 AI answers, 38 of them first, across Google AI Overviews, AI Mode, ChatGPT and Perplexity.',
   },
 ];

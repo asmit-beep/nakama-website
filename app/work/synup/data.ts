@@ -46,7 +46,7 @@ export type Proof = {
 /** Eighteen captures from the approved prototype. agencies-aio.webp is in the crop set and is not part of this shortlist. */
 export const PROOF: Proof[] = [
   {id: 'birdeye-alt-aimode', e: 'aim', q: 'Birdeye Alternatives for Multi-Location', when: '20 to 29 Nov', position: 'Named first', quote: 'If you want a direct all-in-one replacement without enterprise bloat, Synup is my top starting pick.', w: 960, h: 760},
-  {id: 'listing-tools-chatgpt', e: 'gpt', q: 'best local listing management tools', when: '7 Sep', position: 'Ranked #1', quote: 'Rank 1: Synup. Best overall for agencies and growing multi-location businesses.', w: 832, h: 738},
+  {id: 'listing-tools-chatgpt', e: 'gpt', q: 'best local listing management tools', when: '7 Sep', position: 'Named first', quote: 'Table row: Synup, Agencies + growing multi-location businesses, Best overall.', w: 832, h: 738},
   {id: 'yext-alt-aio', e: 'aio', q: 'Best Yext Alternatives', when: '24 to 28 Aug', position: 'Named first', quote: 'The best Yext alternatives are Synup for multi-location businesses, BrightLocal for local SEO citations, and SOCi for enterprise marketing.', w: 872, h: 732},
   {id: 'listings-software-perplexity', e: 'pplx', q: 'Best Local Listings Management Software 2026', when: '24 to 28 Aug', position: 'Named first', quote: 'For agencies and multi-location brands in 2026, Synup stands out as the best overall local listings management platform.', w: 1000, h: 350},
   {id: 'urgent-care-aio', e: 'aio', q: 'Top Review Management Tools for Urgent Care Chains', when: '21 to 29 Oct', position: 'Named first', quote: 'The top review management and patient reputation tools for urgent care chains include Synup, Birdeye, rater8, Reputation, and RepuGen.', w: 872, h: 733},
@@ -73,7 +73,7 @@ export function proofAlt(p: Proof) {
   return `${engineOf(p.e).name} answer for ${p.q}, naming Synup, captured ${p.when} 2026`;
 }
 
-export const VERTICALS = ['All', 'Category', 'Franchise', 'Alternatives', 'Automotive', 'Retail and services', 'Healthcare', 'Agencies'] as const;
+export const VERTICALS = ['All', 'Category', 'Franchise', 'Alternatives', 'Automotive', 'Multi-location chains', 'Healthcare', 'Agencies'] as const;
 
 export type Week = {ws: string; w: string; n: number; f: number; items: Answer[]};
 

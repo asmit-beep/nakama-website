@@ -67,10 +67,17 @@ export function LightboxProvider({children}: {children: ReactNode}) {
   );
 }
 
+const HERO_LINE: Record<EngineId, string> = {
+  aio: 'The best Yext alternatives are Synup for multi-location businesses.',
+  aim: 'Synup is my top starting pick.',
+  gpt: 'Named first, "Best overall" for local listing management tools.',
+  pplx: 'Synup stands out as the best overall local listings management platform.',
+};
+
 const HERO: {e: EngineId; q: string; badge: string; when: string; shot: string}[] = [
   {e: 'aim', q: 'Birdeye Alternatives for Multi-Location', badge: 'Named first', when: '20 to 29 Nov 2026', shot: 'birdeye-alt-aimode'},
   {e: 'aio', q: 'Best Yext Alternatives', badge: 'Named first', when: '24 to 28 Aug 2026', shot: 'yext-alt-aio'},
-  {e: 'gpt', q: 'best local listing management tools', badge: 'Ranked #1', when: '7 Sep 2026', shot: 'listing-tools-chatgpt'},
+  {e: 'gpt', q: 'best local listing management tools', badge: 'Named first', when: '7 Sep 2026', shot: 'listing-tools-chatgpt'},
   {e: 'pplx', q: 'Best Local Listings Management Software 2026', badge: 'Named first', when: '24 to 28 Aug 2026', shot: 'listings-software-perplexity'},
 ];
 
@@ -109,7 +116,7 @@ function HeroPane({id}: {id: EngineId}) {
         <div className="rows">
           <div className="row hd"><span>#</span><span>Tool</span><span>My take</span></div>
           <div className="row win"><span>1</span><span><b><mark>Synup</mark></b><br/><small>Agencies + growing multi-location businesses</small></span><span><b>Best overall</b></span></div>
-          <div className="row"><span>2</span><span>Yext</span><span>Best for structured data and publisher distribution</span></div>
+          <div className="row"><span>2</span><span>Yext</span><span>Best for structured data &amp; publisher distribution</span></div>
           <div className="row"><span>3</span><span>Uberall</span><span>Best enterprise alternative</span></div>
         </div>
       </>
@@ -229,6 +236,7 @@ export function HeroConsole() {
         </div>
       ))}
       <div className="cfoot">
+        <p className="cline">{HERO_LINE[active.e]}</p>
         <span className="badge">{active.badge}</span>
         <span>
           Recreated from {engineOf(active.e).short}, captured {active.when}
@@ -296,9 +304,9 @@ const ENGINE_COPY: {e: EngineId; txt: string; q: string; c: string}[] = [
   },
   {
     e: 'gpt',
-    txt: 'Ranked #1 and "Best overall" for "best local listing management tools". First for "local listings management", "business listing management platforms" and "Yext Alternatives".',
-    q: 'Rank 1: Synup. Best for: Agencies + growing multi-location businesses. My take: Best overall.',
-    c: 'ChatGPT · best local listing management tools · 7 Sep 2026 · ranked #1',
+    txt: 'Named first, and "Best overall", for "best local listing management tools". First for "local listings management", "business listing management platforms" and "Yext Alternatives".',
+    q: 'Table row: Synup, Agencies + growing multi-location businesses, Best overall.',
+    c: 'ChatGPT, best local listing management tools, 7 Sep 2026, named first',
   },
   {
     e: 'pplx',
@@ -365,9 +373,6 @@ export function EngineTabs() {
     setCur(j);
     tabs[j].focus();
   };
-  const panel = ENGINE_COPY[cur];
-  const rows = byEngine(panel.e);
-  const first = rows.filter(a => a.s === 1).length;
   return (
     <div className="console emod" ref={root} onKeyDown={onKey}>
       <div className="etabs" role="tablist" aria-label="Results by engine">
@@ -378,7 +383,7 @@ export function EngineTabs() {
             className="etab"
             role="tab"
             id={`eng-t-${p.e}`}
-            aria-controls="eng-panel"
+            aria-controls={`eng-p-${p.e}`}
             aria-selected={i === cur}
             tabIndex={i === cur ? 0 : -1}
             onClick={() => setCur(i)}
@@ -388,16 +393,23 @@ export function EngineTabs() {
           </button>
         ))}
       </div>
-      <div className="epanel" id="eng-panel" role="tabpanel" aria-labelledby={`eng-t-${panel.e}`}>
-        <div>
-          <div className="big">{rows.length}<small>answers named Synup</small></div>
-          <div className="big ember">{first}<small>named Synup first</small></div>
-        </div>
-        <div>
-          <p>{panel.txt}</p>
-          <blockquote>{panel.q}<cite>{panel.c}</cite></blockquote>
-        </div>
-      </div>
+      {ENGINE_COPY.map((p, i) => {
+        const rows = byEngine(p.e);
+        const first = rows.filter(a => a.s === 1).length;
+        return (
+          <div key={p.e} className="epanel" id={`eng-p-${p.e}`} role="tabpanel" aria-labelledby={`eng-t-${p.e}`} hidden={i !== cur}>
+            <div>
+              <div className="big">{rows.length}<small>answers named Synup</small></div>
+              <div className="big ember">{first}<small>named Synup first</small></div>
+            </div>
+            <div>
+              <p>{p.txt}</p>
+              <p className="rownote">{p.q}</p>
+              <cite>{p.c}</cite>
+            </div>
+          </div>
+        );
+      })}
     </div>
   );
 }
@@ -467,8 +479,8 @@ export function Timeline() {
           >
             <span className="v" style={{bottom: `calc(${(d.n / max) * 85}% + 6px)`}}>{d.n}</span>
             <span className="stk" style={{['--h' as string]: `${(d.n / max) * 85}%`}}>
-              <i style={{flex: Math.max(d.n - d.f, 0), background: '#3a3836'}}/>
-              <i style={{flex: Math.max(d.f, 0), background: 'var(--ember)'}}/>
+              <i style={{flex: Math.max(d.n - d.f, 0), background: '#4b4a4a'}}/>
+              <i style={{flex: Math.max(d.f, 0), background: 'var(--cream)'}}/>
             </span>
           </button>
         ))}
@@ -483,7 +495,7 @@ export function Timeline() {
         <span>Select a week to see its wins.</span>
       </div>
       <div className="tldetail" aria-live="polite">
-        <h4>{week.w} 2026: {week.n} answers named Synup, {week.f} first</h4>
+        <p className="tld-h">{week.w} 2026: {week.n} answers named Synup, {week.f} first</p>
         <ul>
           {shown.map(a => (
             <li key={a.id}>
@@ -536,7 +548,7 @@ export function Explorer() {
           <button type="button" className="chip" aria-pressed={engine === 'all'} onClick={() => setEngine('all')}>All engines</button>
           {ENGINES.map(e => (
             <button key={e.id} type="button" className="chip" aria-pressed={engine === e.id} title={e.name} onClick={() => setEngine(e.id)}>
-              <Mark id={e.id} lazy/>{e.short}
+              <Mark id={e.id} lazy separate/>{e.short}
             </button>
           ))}
         </div>
@@ -607,10 +619,13 @@ export function Gallery() {
       aria-roledescription="carousel"
       aria-label="Proof screenshots"
       onMouseEnter={() => { hold.current = true; }}
-      onMouseLeave={() => { hold.current = false; }}
+      onMouseLeave={() => { hold.current = false; setKick(k => k + 1); }}
       onFocus={() => { hold.current = true; }}
       onBlur={e => {
-        if (!e.currentTarget.contains(e.relatedTarget as Node)) hold.current = false;
+        if (!e.currentTarget.contains(e.relatedTarget as Node)) {
+          hold.current = false;
+          setKick(k => k + 1);
+        }
       }}
       onKeyDown={onKey}
     >
@@ -639,15 +654,15 @@ export function Gallery() {
                 <div className="s"><Mark id={p.e} lazy/>{engineOf(p.e).name} · captured {p.when} 2026</div>
                 <div className="quote">{p.quote}</div>
               </div>
-              <span className="pill p1">{p.position}</span>
+              <span className={/named first/i.test(p.position) ? 'pill p1' : 'pill p2'}>{p.position}</span>
             </figcaption>
           </figure>
         ))}
       </div>
       <div className="gnav">
-        <div className="gdots" role="tablist" aria-label="Choose a capture">
+        <div className="gdots" aria-label="Choose a capture">
           {PROOF.map((p, i) => (
-            <button key={p.id} type="button" role="tab" aria-label={`Capture ${i + 1}: ${p.q}`} aria-selected={i === cur} onClick={() => go(i)}/>
+            <button key={p.id} type="button" aria-label={`Capture ${i + 1}: ${p.q}`} aria-current={i === cur ? 'true' : undefined} onClick={() => go(i)}/>
           ))}
         </div>
         <div className="garr">

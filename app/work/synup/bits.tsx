@@ -1,26 +1,15 @@
-import {PREVIEW} from './copy';
 import {LOGO, type EngineId, engineOf} from './data';
-
-export function Flag({note}: {note?: string}) {
-  if (!PREVIEW) return null;
-  return (
-    <span className="sy-flag">
-      CONFIRM
-      {note ? <span className="sy-flag-note">{note}</span> : null}
-    </span>
-  );
-}
 
 const AIM_MARK = '/work/engines/ai-sparkle.svg';
 
 export function Mark({id, lazy = false, separate = false}: {id: EngineId; lazy?: boolean; separate?: boolean}) {
   const eng = engineOf(id);
-  const spark = separate && id === 'aim';
+  const spark = id === 'aim';
   return (
     <img
       className={!spark && eng.logo !== 'google' ? 'mk lite' : 'mk'}
       src={spark ? AIM_MARK : LOGO[eng.logo]}
-      alt={separate ? eng.name : ''}
+      alt={spark || separate ? eng.name : ''}
       width={18}
       height={18}
       loading={lazy ? 'lazy' : undefined}

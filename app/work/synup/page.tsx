@@ -12,8 +12,6 @@ const robots: Metadata['robots'] = PREVIEW
   ? {index: false, follow: false, googleBot: {index: false, follow: false}}
   : {index: true, follow: true, googleBot: {index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1}};
 
-const OG = PROOF[0];
-
 export const metadata: Metadata = {
   ...pageMeta(SLUG, {
     title: TITLE,
@@ -22,11 +20,11 @@ export const metadata: Metadata = {
     publishedTime: PUBLISHED_AT,
     modifiedTime: MODIFIED_AT,
     image: {
-      url: shotSrc(OG.id),
-      width: OG.w,
-      height: OG.h,
-      alt: 'Recreated from Google AI Mode, captured 20 to 29 Nov 2026',
-      type: 'image/webp',
+      url: '/work/synup/og.jpg',
+      width: 1200,
+      height: 630,
+      alt: 'Synup and Nakama Growth. 95 AI answers, 38 named first, across Google AI Overviews, AI Mode, ChatGPT and Perplexity.',
+      type: 'image/jpeg',
     },
   }),
   robots,
@@ -79,8 +77,6 @@ const faqLd = {
 
 export default function SynupCaseStudy() {
   preload('/fonts/manrope-700.woff2', {as: 'font', type: 'font/woff2', crossOrigin: 'anonymous'});
-  preload('/fonts/manrope-600.woff2', {as: 'font', type: 'font/woff2', crossOrigin: 'anonymous'});
-  preload('/fonts/manrope-500.woff2', {as: 'font', type: 'font/woff2', crossOrigin: 'anonymous'});
   preload('/fonts/manrope-400.woff2', {as: 'font', type: 'font/woff2', crossOrigin: 'anonymous'});
   return (
     <Shell className="sy-page">

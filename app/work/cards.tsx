@@ -3,7 +3,7 @@ import {PREVIEW as SYNUP_PREVIEW} from './synup/copy';
 
 /** Cover reels and card copy, carried over from the approved hub prototype. */
 export function WorkGrid(){
-  const synupStudy = SYNUP_PREVIEW && process.env.VERCEL_ENV !== 'production';
+  const synupStudy = !SYNUP_PREVIEW || process.env.VERCEL_ENV !== 'production';
   return (
   <>
     <svg width="0" height="0" style={{position:"absolute"}} aria-hidden="true" focusable="false">
@@ -172,7 +172,7 @@ export function WorkGrid(){
           </div>
         </article>
         {/* 2. Synup */}
-        <article className="wk-card place synup rv" id="tile-synup" data-client="synup" data-reel="synup">
+        <article className={synupStudy ? 'wk-card synup rv' : 'wk-card place synup rv'} id="tile-synup" data-client="synup" data-reel="synup">
           <div className="wk-body">
             <div className="wk-top">
               <span className="wk-logo">
@@ -191,9 +191,15 @@ export function WorkGrid(){
                 </span>
               )}
             </div>
+            {synupStudy ? (
+              <div className="wk-metric">
+                <b>{"38"}</b>
+                <span>{"named first, of 95 AI answers"}</span>
+              </div>
+            ) : null}
             <p className="wk-desc">
               {synupStudy
-                ? "Comparison and alternatives content where agencies and franchisors research local listings software. Named across Google AI Overviews, Google AI Mode, ChatGPT and Perplexity."
+                ? "Google's AI Overview named Synup for this comparison search."
                 : "Comparisons and videos placed where agencies and franchisors research local marketing platforms. Local listings software, on Google AI Overviews, Google AI Mode, ChatGPT and YouTube."}
             </p>
             {synupStudy ? (
@@ -401,7 +407,7 @@ export function WorkGrid(){
                 {"Google · AI Overview"}
               </strong>
               <span>
-                {"Recreated from capture, 31 Oct 2026"}
+                {synupStudy ? "Recreated from capture, 21 to 29 Oct 2026" : "Recreated from capture, 31 Oct 2026"}
               </span>
             </p>
           </div>
