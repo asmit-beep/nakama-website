@@ -1,7 +1,15 @@
+import {PREVIEW as SYNUP_PREVIEW} from './work/synup/copy';
+
+/** Preview builds show the case-study line. Production keeps the shipped line until PREVIEW is false. */
+const synupYextDescription =
+  !SYNUP_PREVIEW || process.env.VERCEL_ENV !== 'production'
+    ? 'Google\'s AI Overview named Synup for this comparison search.'
+    : 'Google\u2019s AI Overview drew on our content when answering this Synup comparison search.';
+
 // Client query portfolio. Queries supplied by Nakama (client query sheet, 4 Nov 2026). Not live ranking data.
 export const proofClients = [
  {name:'Synup',description:'Comparisons and videos placed where agencies and franchisors research local marketing platforms.',entries:[
- {platform:'Google · AI Overview',query:'Best yext alternative',description:'Google\'s AI Overview named Synup for this comparison search.'},
+ {platform:'Google · AI Overview',query:'Best yext alternative',description:synupYextDescription},
  {platform:'Google · AI Mode',query:'Best White-Label Local Marketing Platforms for Franchisors',description:'AI Mode cited our content in its answer on white-label platforms for franchisors.'},
  {platform:'ChatGPT · Sources',query:'Best Local SEO Platforms for Agencies',description:'ChatGPT listed our content among its sources for local SEO platforms for agencies.'},
  {platform:'YouTube · Search',query:'Best Local Listing Management Software',description:'Our video on listing management software surfaced in YouTube search.'}]},

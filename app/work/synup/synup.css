@@ -374,6 +374,14 @@ html:has(.sy-page){scroll-padding-top:0}
 .sy-page .sy .xsearch:focus-within{border-color:var(--ember);box-shadow:0 0 0 2px rgba(240,124,50,.35)}
 .sy-page .sy .gcard .shot img{object-fit:cover;object-position:top center}
 .sy-page .sy .box{border:2px solid var(--cream);background:var(--card)}
+/* Closing CTA. Dark card, local to this page. Primary matches the footer Book a call pill. */
+.sy-page .sy .ctab{background:var(--ink);color:var(--cream);border:1px solid var(--line);box-shadow:none}
+.sy-page .sy .ctab h2{color:var(--cream)}
+.sy-page .sy .ctab p{color:var(--text)}
+.sy-page .sy .ctab .btn.btn-ink{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:44px;min-height:44px;padding:0 18px;border:0;border-radius:999px;background:linear-gradient(180deg,#ffe2c9,#f4a06a);color:#1a120c;font-weight:700;font-size:14px;box-shadow:0 10px 24px -12px rgba(240,124,50,.8);transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s}
+.sy-page .sy .ctab .btn.btn-ink:hover{transform:translateY(-2px);box-shadow:0 14px 30px -12px rgba(240,124,50,.9);color:#1a120c}
+.sy-page .sy .ctab .btn.btn-line{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:44px;min-height:44px;padding:0 18px;border-radius:999px;background:transparent;border:1px solid var(--cream);color:var(--cream);font-weight:700;font-size:14px;box-shadow:none}
+.sy-page .sy .ctab .btn.btn-line:hover{transform:none;background:transparent;color:var(--cream);border-color:var(--cream)}
 @media (max-width:760px){
  .sy-page .sy .band{padding-bottom:36px}
  .sy-page .sy .sy-sig{padding:0 16px;font-size:clamp(40px,12vw,72px)}

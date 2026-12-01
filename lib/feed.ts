@@ -12,6 +12,7 @@ import {META as AIA_META, PREVIEW as AIA_PREVIEW, SLUG as AIA_SLUG} from '@/app/
 import {META as DPR_META, PREVIEW as DPR_PREVIEW, SLUG as DPR_SLUG} from '@/app/services/digital-pr/copy';
 import {META as WORK_META, PREVIEW as WORK_PREVIEW, SLUG as WORK_SLUG, TITLE as WORK_TITLE} from '@/app/work/copy';
 import {H1 as SA_H1, META as SA_META, MODIFIED_AT as SA_MODIFIED, PREVIEW as SA_PREVIEW, PUBLISHED_AT as SA_PUBLISHED, SLUG as SA_SLUG, TITLE as SA_TITLE} from '@/app/work/staragile/copy';
+import {H1 as SY_H1, META as SY_META, MODIFIED_AT as SY_MODIFIED, PREVIEW as SY_PREVIEW, PUBLISHED_AT as SY_PUBLISHED, SLUG as SY_SLUG, TITLE as SY_TITLE} from '@/app/work/synup/copy';
 
 /** The original article library shipped on 28 Sep 2026; admin posts carry their own date. */
 export const LIBRARY_DATE='2026-09-28';
@@ -53,8 +54,11 @@ export const corePages:{path:string;title:string;summary:string;priority:number;
  {path:'/privacy',title:'Privacy',summary:'Privacy policy.',priority:.2,freq:'yearly',modified:registeredDate('/privacy')},
  {path:'/terms',title:'Terms',summary:'Terms of service.',priority:.2,freq:'yearly',modified:registeredDate('/terms')},
 ];
-/** Shipped case-study pages that are not rows in content/case-studies.json. */
-export const shippedCasePages=SA_PREVIEW?[]:[{path:SA_SLUG,title:SA_TITLE,headline:SA_H1,summary:SA_META,date:dayOf(SA_PUBLISHED)!,publishedAt:SA_PUBLISHED,modifiedAt:SA_MODIFIED}];
+/** Shipped case-study pages that are not rows in content/case-studies.json. Each stays out until its PREVIEW flag is false. */
+export const shippedCasePages=[
+ ...(SA_PREVIEW?[]:[{path:SA_SLUG,title:SA_TITLE,headline:SA_H1,summary:SA_META,date:dayOf(SA_PUBLISHED)!,publishedAt:SA_PUBLISHED,modifiedAt:SA_MODIFIED,client:'StarAgile'}]),
+ ...(SY_PREVIEW?[]:[{path:SY_SLUG,title:SY_TITLE,headline:SY_H1,summary:SY_META,date:dayOf(SY_PUBLISHED)!,publishedAt:SY_PUBLISHED,modifiedAt:SY_MODIFIED,client:'Synup'}]),
+];
 
 export {caseStudies,openings};
 
