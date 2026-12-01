@@ -85,6 +85,7 @@ export function CaseStudy() {
                 <p>Nakama Growth counts every result from dated screenshots of real AI answers, captured weekly between 24 August and 29 November 2026, across Google AI Overviews, Google AI Mode, ChatGPT and Perplexity.</p>
                 <p>An answer counts once, however many screenshots it took. &quot;Named first&quot; means Synup is the first platform in the answer&apos;s list, table or lead sentence.</p>
                 <p>Searches that already contain &quot;Synup&quot; are left out, and so are plain blue links. AI answers change by user, location and day, so treat each one as a dated capture, not a permanent ranking.</p>
+                <p>Near-identical wordings of the same buyer question, such as &quot;Yext alternatives&quot; and &quot;Best Yext Alternatives in 2026&quot;, count as one search. That is how the 62 distinct buyer searches, and the 27 where Synup was first, are counted.</p>
               </div>
             </Sec>
 
@@ -122,7 +123,7 @@ export function CaseStudy() {
                 <p style={{marginTop: 28}}><b>Across 95 AI answers that named Synup:</b></p>
                 <ul>
                   <li><b>38</b> named Synup first, <b>28</b> put Synup second or third, and <b>29</b> named Synup lower in the list.</li>
-                  <li>The 95 answers cover 62 distinct searches. Synup was first in 27 of them. Filter the list below by industry to see the buyer search types.</li>
+                  <li>The 95 answers cover 62 distinct searches, after merging near-identical wordings of the same question, such as &quot;Yext alternatives&quot; and &quot;Best Yext Alternatives in 2026&quot;. Synup was first in 27 of them. Filter the list below by industry to see the buyer search types.</li>
                   <li>The AI Overview for &quot;Review Management Software for Painting Franchises&quot; quoted Synup&apos;s current pricing: $49 a month for Solo and $299 a month for Premium, up to 10 locations. Pricing matches synup.com.</li>
                 </ul>
               </div>

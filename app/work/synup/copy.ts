@@ -37,7 +37,7 @@ export const FAQ: {q: string; a: string; confirm?: boolean}[] = [
   },
   {
     q: 'Which searches did the work cover?',
-    a: '62 distinct buyer searches: category searches like "local listings management", competitor alternatives such as Yext, Birdeye and Widewail, and industry searches for healthcare, automotive, franchises, hotels and retail chains.',
+    a: '62 distinct buyer searches, after merging near-identical wordings of the same question, such as "Yext alternatives" and "Best Yext Alternatives in 2026": category searches like "local listings management", competitor alternatives such as Yext, Birdeye and Widewail, and industry searches for healthcare, automotive, franchises, hotels and retail chains.',
   },
   {
     q: 'How did Nakama Growth count the results?',
