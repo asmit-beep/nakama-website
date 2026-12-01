@@ -145,8 +145,12 @@ export function HubMotion() {
     window.addEventListener('resize', onResize);
     cleanups.push(() => window.removeEventListener('resize', onResize));
 
+    const narrow = window.matchMedia('(max-width: 768px)');
+    const holdSynup = (card: HTMLElement | null) =>
+      !!card && card.classList.contains('synup') && (reduce.matches || narrow.matches);
     const play = (card: HTMLElement | null) => {
       if (!card || reduce.matches || card.classList.contains('is-playing')) return;
+      if (holdSynup(card)) return;
       card.classList.add('is-playing', 'is-hover');
     };
     const stop = (card: HTMLElement | null) => {
@@ -183,6 +187,10 @@ export function HubMotion() {
           entries.forEach(e => {
             if (fine.matches) return;
             const card = (e.target as HTMLElement).closest<HTMLElement>('.wk-card');
+            if (reduce.matches || holdSynup(card)) {
+              stop(card);
+              return;
+            }
             if (e.isIntersecting && e.intersectionRatio >= 0.6) play(card);
             else stop(card);
           });
