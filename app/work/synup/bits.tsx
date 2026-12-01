@@ -11,13 +11,16 @@ export function Flag({note}: {note?: string}) {
   );
 }
 
-export function Mark({id, lazy = false}: {id: EngineId; lazy?: boolean}) {
+const AIM_MARK = '/work/engines/ai-sparkle.svg';
+
+export function Mark({id, lazy = false, separate = false}: {id: EngineId; lazy?: boolean; separate?: boolean}) {
   const eng = engineOf(id);
+  const spark = separate && id === 'aim';
   return (
     <img
-      className={eng.logo === 'google' ? 'mk' : 'mk lite'}
-      src={LOGO[eng.logo]}
-      alt=""
+      className={!spark && eng.logo !== 'google' ? 'mk lite' : 'mk'}
+      src={spark ? AIM_MARK : LOGO[eng.logo]}
+      alt={separate ? eng.name : ''}
       width={18}
       height={18}
       loading={lazy ? 'lazy' : undefined}

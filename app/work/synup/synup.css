@@ -227,11 +227,11 @@ html:has(.sy-page){scroll-padding-top:0}
 .sy-page .sy .grp h3::after{display:none}
 .sy-page .sy .grp h3 span{font-size:12px;font-weight:800;color:var(--eyebrow);letter-spacing:.06em;white-space:nowrap}
 .sy-page .sy .grp p{margin-top:8px;font-size:14.5px;line-height:1.55;color:#cfcdd4}
-.sy-page .sy .faq{margin-top:30px;display:grid;gap:12px}
-.sy-page .sy .faq details{border:1.5px solid #3a3836;border-radius:16px;background:#141317;overflow:hidden}
-.sy-page .sy .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:18px 22px}
+.sy-page .sy .faq{margin-top:30px;display:flex;flex-direction:column;gap:12px;padding:0;width:100%;min-width:0;grid-template-columns:minmax(0,1fr)}
+.sy-page .sy .faq details{border:1.5px solid #3a3836;border-radius:16px;background:#141317;overflow:hidden;width:100%;min-width:0;max-width:none}
+.sy-page .sy .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:18px 22px;width:100%;min-width:0}
 .sy-page .sy .faq summary::-webkit-details-marker{display:none}
-.sy-page .sy .faq summary h3{margin:0;font:700 17px/1.4 Manrope,system-ui,sans-serif;color:var(--cream)}
+.sy-page .sy .faq summary h3{margin:0;flex:1 1 auto;min-width:0;max-width:none;width:auto;font:700 17px/1.4 Manrope,system-ui,sans-serif;color:var(--cream)}
 .sy-page .sy .faq summary h3::after{display:none}
 .sy-page .sy .faq summary i{flex:none;width:28px;height:28px;border-radius:8px;border:1.5px solid var(--cream);display:grid;place-items:center;font-style:normal;transition:transform .3s}
 .sy-page .sy .faq details[open] summary i{transform:rotate(45deg);background:var(--cream);color:var(--ink)}
@@ -307,11 +307,18 @@ html:has(.sy-page){scroll-padding-top:0}
  .sy-page .sy .gcard .cap .pill{justify-self:start}
  .sy-page .sy .gcard .shot img{object-fit:contain;object-position:top center}
  .sy-page .sy .groups{grid-template-columns:1fr}
+ .sy-page .sy .faq{display:flex;flex-direction:column;grid-template-columns:minmax(0,1fr);width:100%}
+ .sy-page .sy .faq details,.sy-page .sy .faq summary,.sy-page .sy .faq summary h3{width:100%;max-width:none;min-width:0}
  .sy-page .sy .steps li{padding:62px 18px 18px}
  .sy-page .sy .steps li::before{top:16px}
  .sy-page .sy .cta{padding:0 12px;margin-top:80px}
  .sy-page .sy .ctab{grid-template-columns:1fr;padding:36px 24px;border-radius:28px}
  .sy-page .sy-lb-x{top:8px;right:8px}
+}
+@media (max-width:480px){
+ .sy-page .sy .etabs{display:grid;grid-template-columns:1fr 1fr;overflow:visible;scrollbar-width:auto}
+ .sy-page .sy .etab{justify-content:center;min-width:0;font-size:12px;padding:8px 6px;gap:6px}
+ .sy-page .sy .etab .mk{width:14px;height:14px}
 }
 @media (prefers-reduced-motion:reduce){
  .sy-page .sy *{animation:none!important;transition:none!important;scroll-behavior:auto!important}

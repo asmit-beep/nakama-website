@@ -487,7 +487,7 @@ export function Timeline() {
         <ul>
           {shown.map(a => (
             <li key={a.id}>
-              <Mark id={a.e} lazy/>
+              <Mark id={a.e} lazy separate/>
               <span className="q">{a.q}</span>
               {a.s === 1 ? <span className="pill p1">1st</span> : null}
             </li>
@@ -550,7 +550,7 @@ export function Explorer() {
           const tag = pill(a);
           return (
             <li key={a.id}>
-              <Mark id={a.e} lazy/>
+              <Mark id={a.e} lazy separate/>
               <span className="q">{a.q}</span>
               <span className="w">{a.w}</span>
               <span className={`pill ${tag.k}`}>{tag.t}</span>
