@@ -11,7 +11,7 @@ import styles from './is-geo-worth-it.module.css';
  * Set PREVIEW to false only on a merge GO.
  */
 const PUBLISHED_AT = '2026-11-26T09:00:00+05:30';
-const MODIFIED_AT = PUBLISHED_AT;
+const MODIFIED_AT = '2026-12-02T00:17:57+05:30';
 const PREVIEW = false;
 
 const dayOf = (iso: string) => iso.slice(0, 10);
@@ -549,8 +549,8 @@ ${h2('What proof should you ask for before you pay?')}
 <li>Gaps reported next to wins.</li>
 <li>Live placements you can open today.</li>
 </ul>
-<p>Our ${link('https://www.nakama.in/work', 'case studies')} page lists live placements for B2B SaaS clients that you can check today: Synup (local listings software, 4), Inventive AI (AI RFP software, 4), HubEngage (internal communications, 4) and BacklinkOS (backlink management, 3). Each comes with the query, so you can copy it and run it on the engine that recorded it. They are documented AI answer placements, not pipeline or revenue figures. Live answers vary by account, location and date.</p>
-<p>For named first, named and cited counted separately, with gaps next to wins, see the ${link('https://www.nakama.in/work/staragile', 'StarAgile case study')}.</p>
+<p>Our ${link('https://www.nakama.in/work', 'case studies')} page lists live placements for B2B SaaS clients that you can check today: ${link('https://www.nakama.in/work/synup', 'Synup')} (local listings software), Inventive AI (AI RFP software, 4), HubEngage (internal communications, 4) and BacklinkOS (backlink management, 3). Each comes with the query, so you can copy it and run it on the engine that recorded it. They are documented AI answer placements, not pipeline or revenue figures. Live answers vary by account, location and date.</p>
+<p>For named first, named and cited counted separately, with gaps next to wins, see the ${link('https://www.nakama.in/work/staragile', 'StarAgile case study')} and the ${link('https://www.nakama.in/work/synup', 'Synup case study')}.</p>
 <p>Want to see where you stand before you ask anyone for proof? Get a ${link(CHECK_URL, 'free AI visibility check')}.</p>
 ${h2('Is it worth hiring a GEO agency?')}
 <p>Hiring a GEO agency is worth it when your 90-day test points to an off-site gap and nobody in-house owns AI visibility. An agency suits teams whose gap is off-site reach and who need work live this quarter. It is not worth it if you only need monitoring, which a tool covers.</p>

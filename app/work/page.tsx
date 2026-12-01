@@ -31,7 +31,7 @@ export const metadata: Metadata = {
 };
 
 /** Same ship instant as the StarAgile case study. Both pages went live together. */
-const SHIPPED_AT = '2026-11-26T04:55:00+05:30';
+const SHIPPED_AT = '2026-12-02T00:17:57+05:30';
 
 const collectionLd = {
   '@context': 'https://schema.org',
@@ -69,7 +69,7 @@ export default function Work() {
           accent="in AI Answers"
           lead={<>Nakama Growth helps B2B SaaS and edtech brands earn citations and first-row placements across Google AI Overviews, Google AI Mode, ChatGPT, Perplexity and YouTube. {synupStudy
             ? <>This portfolio covers two published case studies, StarAgile (45 first-named AI answers of 89 captured) and Synup (38 first of 95 AI answers), plus live placements for Inventive AI, HubEngage and BacklinkOS.</>
-            : <>This portfolio covers one full case study for StarAgile (45 first-named AI answers of 89 captured) and live placements for Synup, Inventive AI, HubEngage and BacklinkOS.</>} <span className="ip-meta">Updated <time dateTime="2026-11-26">26 November 2026</time></span></>}
+            : <>This portfolio covers one full case study for StarAgile (45 first-named AI answers of 89 captured) and live placements for Synup, Inventive AI, HubEngage and BacklinkOS.</>} <span className="ip-meta">Updated <time dateTime="2026-12-02">2 December 2026</time></span></>}
         >
           <LinkBtn href="/resources#articles" ghost>Read the field notes</LinkBtn>
         </IpHero>

@@ -371,7 +371,7 @@ export function HomeProof({clients}:{clients:ProofClient[]}){
      <span className="eyebrow">Client work</span>
      <h2 id="proof-title">Real queries.<br/><span>Real placements.</span></h2>
     </div>
-    <p>Pick a client, copy a query and check it yourself. Captured when each piece went live; answers shift over time. Read the <Link href="/work/staragile">StarAgile case study</Link>{!SYNUP_PREVIEW ? <> and the <Link href="/work/synup">Synup case study</Link></> : null}.</p>
+    <p>Pick a client, copy a query and check it yourself. Captured when each piece went live; answers shift over time. Read the <Link href="/work/staragile">StarAgile case study</Link>{!SYNUP_PREVIEW || process.env.VERCEL_ENV !== 'production' ? <> and the <Link href="/work/synup">Synup case study</Link></> : null}.</p>
    </Reveal>
    <div className="evidence-shell">
     <div className="evidence-rail" role="tablist" aria-label="Select a client">
@@ -390,7 +390,7 @@ export function HomeProof({clients}:{clients:ProofClient[]}){
      </div>
      <header className="evidence-case">
       <div><span className="evidence-case-label">Casefile {String(clients.indexOf(active)+1).padStart(2,'0')} · {entry.platform}</span><h3>{active.name}</h3><p>{active.description}</p></div>
-      <Link className="evidence-case-link" href={active.name === 'Synup' && !SYNUP_PREVIEW ? '/work/synup' : `/work?client=${clientSlug(active.name)}#proof-${clientSlug(active.name)}`}>Full client record<ArrowUpRight size={17}/></Link>
+      <Link className="evidence-case-link" href={active.name === 'Synup' && (!SYNUP_PREVIEW || process.env.VERCEL_ENV !== 'production') ? '/work/synup' : `/work?client=${clientSlug(active.name)}#proof-${clientSlug(active.name)}`}>Full client record<ArrowUpRight size={17}/></Link>
      </header>
      <div className="evidence-grid" key={active.name}>
       {active.entries.map((e,i)=><EvidenceCard key={`${active.name}-${i}`} entry={e} index={i} brand={active.name} active={i===pick} onPick={()=>setPick(i)}/>)}

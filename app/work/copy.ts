@@ -7,7 +7,7 @@ export const PREVIEW = false;
 export const SLUG = '/work';
 export const TITLE = 'Case Studies: AI Search Results for Clients | Nakama Growth';
 export const META =
-  'One published case study and four more clients with live, verifiable placements across Google AI Overviews, AI Mode, ChatGPT, Perplexity and YouTube.';
+  'Two published case studies, StarAgile and Synup, and three more clients with live, verifiable placements across Google AI Overviews, AI Mode, ChatGPT and Perplexity.';
 
 /** Sector labels shown on the live proof board. */
 export const SECTOR: Record<string, string> = {

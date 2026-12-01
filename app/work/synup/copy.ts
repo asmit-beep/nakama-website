@@ -2,11 +2,11 @@
  * Synup case study, preview only.
  * PREVIEW true: robots noindex,nofollow. The URL stays off the sitemap, llms files and RSS.
  */
-export const PREVIEW = true;
+export const PREVIEW = false;
 
-/** Preview timestamp, 1 Dec 2026, IST. Capture dates in the study are measurement dates, not this date. */
-export const PUBLISHED_AT = '2026-12-01T09:00:00+05:30';
-export const MODIFIED_AT = '2026-12-01T09:00:00+05:30';
+/** Ship timestamp, 2 Dec 2026, IST. Capture dates in the study are measurement dates, not this date. */
+export const PUBLISHED_AT = '2026-12-02T00:17:57+05:30';
+export const MODIFIED_AT = '2026-12-02T00:17:57+05:30';
 
 export const SLUG = '/work/synup';
 
