@@ -199,7 +199,7 @@ export function WorkGrid(){
             ) : null}
             <p className="wk-desc">
               {synupStudy
-                ? "Google's AI Overview named Synup for this comparison search."
+                ? "Google's AI Overview named Synup for urgent care review management tools."
                 : "Comparisons and videos placed where agencies and franchisors research local marketing platforms. Local listings software, on Google AI Overviews, Google AI Mode, ChatGPT and YouTube."}
             </p>
             {synupStudy ? (

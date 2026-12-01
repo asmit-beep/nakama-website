@@ -16,7 +16,7 @@ export const TITLE = 'How Synup Got Named in 95 AI Search Answers | Nakama Growt
 export const META =
   'Nakama Growth got Synup named in 95 AI answers, 38 of them first, across Google AI Overviews, AI Mode, ChatGPT and Perplexity for listings and review searches.';
 
-export const H1 = 'How Synup Became the Name AI Search Gives Multi-Location Brands';
+export const H1 = 'How Synup Became a Name AI Search Gives Multi-Location Brands';
 
 export const FAQ: {q: string; a: string; confirm?: boolean}[] = [
   {

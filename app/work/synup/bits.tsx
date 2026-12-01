@@ -2,14 +2,14 @@ import {LOGO, type EngineId, engineOf} from './data';
 
 const AIM_MARK = '/work/engines/ai-sparkle.svg';
 
-export function Mark({id, lazy = false, separate = false}: {id: EngineId; lazy?: boolean; separate?: boolean}) {
+export function Mark({id, lazy = false, separate = false, named = false}: {id: EngineId; lazy?: boolean; separate?: boolean; named?: boolean}) {
   const eng = engineOf(id);
   const spark = id === 'aim';
   return (
     <img
       className={!spark && eng.logo !== 'google' ? 'mk lite' : 'mk'}
       src={spark ? AIM_MARK : LOGO[eng.logo]}
-      alt={spark || separate ? eng.name : ''}
+      alt={named ? '' : (spark || separate ? eng.name : '')}
       width={18}
       height={18}
       loading={lazy ? 'lazy' : undefined}

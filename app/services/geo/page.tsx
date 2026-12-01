@@ -5,6 +5,9 @@ import {Shell} from '../../site';
 import {BookCallButton} from '@/components/booking/BookCall';
 import {ModIcon, type ModIconName} from './icons';
 import './geo.css';
+import {PREVIEW as SYNUP_PREVIEW} from '@/app/work/synup/copy';
+
+const synupStudy = !SYNUP_PREVIEW || process.env.VERCEL_ENV !== 'production';
 
 const TITLE = 'Generative Engine Optimization Services for SaaS, Tech & AI | Nakama Growth';
 const DESCRIPTION = 'Generative engine optimization services for SaaS, tech and AI. We audit where AI names your competitors, then build product context and sources ChatGPT, Perplexity, Gemini and Google AI Overviews cite.';
@@ -249,7 +252,7 @@ export default function GeoServices() {
        </li>
       ))}
      </ul>
-     <p>Read <Link href="/work/staragile">how StarAgile became AI search&apos;s first pick</Link>.</p>
+     <p>Read <Link href="/work/staragile">how StarAgile became AI search&apos;s first pick</Link>{synupStudy ? <> and <Link href="/work/synup">how Synup was named in 95 AI answers</Link></> : null}.</p>
      <p className="geo-scents">
       <Link className="geo-scent" href="/work">See our case studies →</Link>
       <Link className="geo-scent" href="/journal/best-generative-engine-optimization-agencies">Compare agencies →</Link>

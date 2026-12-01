@@ -1,7 +1,13 @@
 import Link from 'next/link';
 import type {ReactNode} from 'react';
-import {FAQ, PUBLISHED_AT} from './copy';
+import {FAQ, H1, PUBLISHED_AT} from './copy';
 import {CountUp, EngineBars, EngineTabs, Explorer, Gallery, HeroConsole, LightboxProvider, PageMotion, Timeline} from './ui';
+
+function visibleDate(iso: string) {
+  const [y, m, d] = iso.slice(0, 10).split('-');
+  const months = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  return `${Number(d)} ${months[Number(m) - 1]} ${y}`;
+}
 
 function Sec({n, id, title, children}: {n: string; id: string; title: string; children: ReactNode}) {
   return (
@@ -17,7 +23,7 @@ function Sec({n, id, title, children}: {n: string; id: string; title: string; ch
 }
 
 const TOC = [
-  ['01', 'counted', 'How we counted'],
+  ['01', 'counted', 'Counting the results'],
   ['02', 'tldr', 'TL;DR'],
   ['03', 'company', 'Company'],
   ['04', 'results', 'Results'],
@@ -43,15 +49,15 @@ export function CaseStudy() {
           <div className="band">
             <div>
               <p className="eyebrow">Case study · B2B SaaS · Generative engine optimization</p>
-              <h1 id="h-hero">How Synup Became the Name AI Search Gives Multi-Location Brands</h1>
+              <h1 id="h-hero">{H1}</h1>
               <p className="lead">Between 24 August and 29 November 2026, Nakama Growth got Synup named in <b>95 AI answers</b> across Google AI Overviews, Google AI Mode, ChatGPT and Perplexity. <b>38 of them named Synup first.</b> That covered <b>62 distinct buyer searches</b>, from &quot;Yext alternatives&quot; to listings software for urgent care chains, truck dealers and franchisors.</p>
               <dl className="meta">
                 <div><dt>Agency</dt><dd>Nakama Growth</dd></div>
                 <div><dt>Client</dt><dd className="client-line"><img src="/work/clients/synup.svg" alt="Synup" width={90} height={26}/> <span>(synup.com)</span></dd></div>
                 <div><dt>Industry</dt><dd>B2B SaaS, local listings and reputation management</dd></div>
                 <div><dt>Engagement</dt><dd>August 2026 to present</dd></div>
-                <div><dt>Results window</dt><dd>24 August to 29 November 2026 (14 weekly reports)</dd></div>
-                <div><dt>Published and updated</dt><dd><time dateTime={PUBLISHED_AT}>1 December 2026</time></dd></div>
+                <div><dt>Results window</dt><dd>24 August to 29 November 2026 (14 reporting periods)</dd></div>
+                <div><dt>Published and updated</dt><dd><time dateTime={PUBLISHED_AT}>{visibleDate(PUBLISHED_AT)}</time></dd></div>
               </dl>
             </div>
             <div>
@@ -74,7 +80,7 @@ export function CaseStudy() {
             </ul>
           </aside>
           <div className="col">
-            <Sec n="01" id="counted" title="How we counted">
+            <Sec n="01" id="counted" title="How did Nakama Growth count the results?">
               <div className="body">
                 <p>Nakama Growth counts every result from dated screenshots of real AI answers, captured weekly between 24 August and 29 November 2026, across Google AI Overviews, Google AI Mode, ChatGPT and Perplexity.</p>
                 <p>An answer counts once, however many screenshots it took. &quot;Named first&quot; means Synup is the first platform in the answer&apos;s list, table or lead sentence.</p>
@@ -94,6 +100,7 @@ export function CaseStudy() {
 
             <Sec n="03" id="company" title="Who is Synup?">
               <div className="body">
+                <p className="answerfirst">Synup is a local listings and reputation platform for agencies and multi-location brands. Founded in 2013, Synup reports 3.5M+ locations managed across 3 offices, and partnered with Nakama Growth in August 2026.</p>
                 <div className="co">
                   <img src="/work/clients/synup.svg" alt="Synup" width={132} height={38}/>
                   <p>Synup is a local listings and reputation platform for agencies and multi-location brands. It manages Google Business Profiles and directory listings, reviews, and local pages from one place, and includes the Sydekick AI agent. Founded in 2013, Synup reports 3.5M+ locations managed across 3 offices. Synup partnered with Nakama Growth in August 2026.</p>
@@ -102,7 +109,7 @@ export function CaseStudy() {
                   <div><dt>Founded</dt><dd>2013</dd></div>
                   <div><dt>Locations managed</dt><dd>3.5M+</dd></div>
                   <div><dt>Offices</dt><dd>3 (New York, Berlin, Bengaluru)</dd></div>
-                  <div><dt>Services</dt><dd><Link href="/services/geo">GEO</Link>, <Link href="/services/aeo">AEO</Link>, answer-first comparison content, weekly AI visibility tracking</dd></div>
+                  <div><dt>Services</dt><dd><Link href="/services/geo">GEO services</Link>, <Link href="/services/aeo">AEO services</Link>, answer-first comparison content, weekly AI visibility tracking</dd></div>
                 </dl>
               </div>
             </Sec>
@@ -130,7 +137,7 @@ export function CaseStudy() {
 
             <Sec n="06" id="timeline" title="How fast did the results build?">
               <div className="body">
-                <p className="answerfirst">The first weekly report, for 24 to 28 August, already showed 21 answers naming Synup, mostly category and Yext alternative searches on ChatGPT and Perplexity. The industry phase from late October added 50 more, with the biggest week, 20 to 29 November, at 15.</p>
+                <p className="answerfirst">The first weekly report, for 24 to 28 August, already showed 21 answers naming Synup, mostly category and Yext alternative searches on ChatGPT and Perplexity. That is still the largest report. The industry phase from late October added 50 answers, and the 20 to 29 November report was the largest of that phase, at 15.</p>
               </div>
               <Timeline/>
             </Sec>
@@ -144,7 +151,7 @@ export function CaseStudy() {
 
             <Sec n="08" id="proof" title="The proof: real AI answers naming Synup">
               <div className="body">
-                <p className="answerfirst">Eighteen of the strongest captures across Google AI Overviews, AI Mode, ChatGPT and Perplexity. Each card shows the exact search, the engine, the capture dates and where Synup appeared, quoting the answer. Fourteen of the eighteen name Synup first. Select any screenshot to see the full original capture.</p>
+                <p className="answerfirst">Eighteen of the strongest captures across Google AI Overviews, AI Mode, ChatGPT and Perplexity. Each card shows the exact search, the engine, the capture dates and where Synup appeared, quoting the answer. Sixteen of the eighteen name Synup first. Select any screenshot to see the full original capture.</p>
               </div>
               <Gallery/>
             </Sec>
@@ -168,7 +175,7 @@ export function CaseStudy() {
                   <li><b>Map the question tree.</b> Three layers: category searches (&quot;local listings management&quot;, &quot;best review management tools&quot;), competitor alternatives (Yext, Birdeye, BrightLocal, Moz Local, SOCi, Widewail, Kenect, Scorpion, Customer Lobby, RepuGen) and industry long tail (healthcare, automotive, franchise, home services, retail chains).</li>
                   <li><b>Publish answer-first comparison content.</b> Listicles, alternatives guides and how-to explainers, each opening with a direct answer and a clear &quot;best for&quot; line per platform, published on third-party platforms that AI engines already cite.</li>
                   <li><b>One accurate product story.</b> The same positioning everywhere: agencies and multi-location brands, white-label controls, bulk listing updates, review management, and the Sydekick AI agent. Pricing matches synup.com.</li>
-                  <li><b>Go deep on industries.</b> From October the focus moved to long-tail industry searches, where buyers are specific and incumbents are thin. The reports from 21 October onward hold 50 of the 95 answers. See the <Link href="/industries/healthcare">healthcare</Link> and <Link href="/industries/automotive">automotive</Link> pages for how Nakama Growth works in those industries, and the <Link href="/work/staragile">StarAgile case study</Link> for a second published example.</li>
+                  <li><b>Go deep on industries.</b> From October the focus moved to long-tail industry searches, where buyers are specific and incumbents are thin. The reports from 21 October onward hold 50 of the 95 answers. See the <Link href="/industries/healthcare">healthcare industry</Link> and <Link href="/industries/automotive">automotive industry</Link> pages for how Nakama Growth works in those industries, and the <Link href="/work/staragile">StarAgile case study</Link> for a second published example.</li>
                   <li><b>Check every week and add to what works.</b> Weekly captures across Google AI Overviews, AI Mode, ChatGPT and Perplexity. Searches that started naming Synup got more supporting content; searches that did not got a new angle.</li>
                 </ol>
               </div>
@@ -185,6 +192,7 @@ export function CaseStudy() {
                 <div className="grp"><h3>Competitor alternatives <span>12 answers, 6 first</span></h3><p>Yext alternatives first on Google AI Overviews, ChatGPT and Perplexity. Birdeye alternatives first on AI Mode.</p></div>
                 <div className="grp"><h3>Multi-location chains <span>11 answers, 6 first</span></h3><p>Hotels, laundromats, pawn shops, dollar stores and rent-to-own stores: first in each.</p></div>
                 <div className="grp"><h3>Category searches <span>28 answers, 10 first</span></h3><p>&quot;Local listings management&quot; and &quot;best local listing management tools&quot; ranked first on ChatGPT. &quot;Best local listings management software&quot; named first on Perplexity.</p></div>
+                <div className="grp"><h3>Agencies <span>5 answers, 2 first</span></h3><p>Local listings platforms for agencies named first on Google AI Overviews and on Perplexity. Agency workflow searches put Synup second. A white-label local marketing platform search named Synup third.</p></div>
               </div>
             </Sec>
 

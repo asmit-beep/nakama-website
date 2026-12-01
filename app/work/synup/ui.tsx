@@ -213,7 +213,7 @@ export function HeroConsole() {
             tabIndex={i === cur ? 0 : -1}
             onClick={() => select(i)}
           >
-            <Mark id={h.e} separate/>
+            <Mark id={h.e} separate named/>
             {engineOf(h.e).short}
             <span className="bar" aria-hidden="true"><i style={{width: i === cur ? `${progress * 100}%` : '0%'}}/></span>
           </button>
@@ -230,7 +230,7 @@ export function HeroConsole() {
         >
           <div className="pane">
             <div className="qline"><SearchIcon/>{h.q}</div>
-            <div className="alabel"><Mark id={h.e}/>{engineOf(h.e).name}</div>
+            <div className="alabel"><Mark id={h.e} named/>{engineOf(h.e).name}</div>
             <div className="answer"><HeroPane id={h.e}/></div>
           </div>
         </div>
@@ -344,7 +344,7 @@ export function EngineBars() {
         const other = rows.length - first - top;
         return (
           <div className="ebar" key={e.id}>
-            <span className="nm"><Mark id={e.id} lazy/>{e.name}</span>
+            <span className="nm"><Mark id={e.id} lazy named/>{e.name}</span>
             <span className="tr" role="img" aria-label={`${e.name}: ${rows.length} answers, ${first} first, ${top} second or third`}>
               <i className="f" style={{['--w' as string]: `${(first / max) * 100}%`}}/>
               <i className="t" style={{['--w' as string]: `${(top / max) * 100}%`}}/>
@@ -388,7 +388,7 @@ export function EngineTabs() {
             tabIndex={i === cur ? 0 : -1}
             onClick={() => setCur(i)}
           >
-            <Mark id={p.e} lazy separate/>
+            <Mark id={p.e} lazy separate named/>
             {engineOf(p.e).short}
           </button>
         ))}
@@ -548,7 +548,7 @@ export function Explorer() {
           <button type="button" className="chip" aria-pressed={engine === 'all'} onClick={() => setEngine('all')}>All engines</button>
           {ENGINES.map(e => (
             <button key={e.id} type="button" className="chip" aria-pressed={engine === e.id} title={e.name} onClick={() => setEngine(e.id)}>
-              <Mark id={e.id} lazy separate/>{e.short}
+              <Mark id={e.id} lazy separate named/>{e.short}
             </button>
           ))}
         </div>
@@ -651,7 +651,7 @@ export function Gallery() {
             <figcaption className="cap">
               <div>
                 <div className="t">{p.q}</div>
-                <div className="s"><Mark id={p.e} lazy/>{engineOf(p.e).name} · captured {p.when} 2026</div>
+                <div className="s"><Mark id={p.e} lazy named/>{engineOf(p.e).name} · captured {p.when} 2026</div>
                 <div className="quote">{p.quote}</div>
               </div>
               <span className={/named first/i.test(p.position) ? 'pill p1' : 'pill p2'}>{p.position}</span>
