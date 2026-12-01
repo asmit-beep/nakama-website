@@ -146,7 +146,7 @@ const faqLd = {
    "name": "Does a SaaS GEO agency need access to our website?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "It depends on scope. Arobis AI and DerivateX include on-site work such as schema and llms.txt, and Rock The Rankings expects your team to make technical and on-page edits. Nakama works only off-site, so your team or another agency keeps the website. Settle who publishes changes before you sign."
+    "text": "It depends on scope. Arobis AI and DerivateX include on-site work such as schema and llms.txt, and Rock The Rankings expects your team to make technical and on-page edits. Nakama Growth works off-site first and adds answer-first pages on your own site through AEO, so your team or another agency keeps the rest of the website. Settle who publishes changes before you sign."
    }
   },
   {
@@ -240,7 +240,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <ul>
 <li><strong>Based in:</strong> Delhi (founded in 2026).</li>
 <li><strong>SaaS focus:</strong> its pricing page lists "SaaS and software companies" first under good fit.</li>
-<li><strong>Services:</strong> buyer prompt map, tracking across four engines, YouTube, disclosed Reddit and Quora answers, Medium, Substack and LinkedIn articles, digital PR, G2, all published off your website (<a href="https://www.nakama.in/services/geo">GEO services</a>).</li>
+<li><strong>Services:</strong> buyer prompt map, tracking across four engines, YouTube, disclosed Reddit and Quora answers, Medium, Substack and LinkedIn articles, digital PR, G2, all published off your website (<a href="https://www.nakama.in/services/geo">GEO services</a>), plus AEO answer pages on your own site.</li>
 <li><strong>SaaS proof:</strong> named clients include Synup, Inventive AI, HubEngage and StarAgile (see the <a href="https://www.nakama.in/work">case studies</a>).</li>
 <li><strong>Pricing:</strong> one plan, quoted after a 15-minute call (<a href="https://www.nakama.in/pricing">get a GEO quote</a>).</li>
 <li><strong>Weakness:</strong> Nakama Growth leads with off-site sources and handles on-site answer pages through AEO. It publishes no prices, and its <a href="https://www.nakama.in/work">Work page</a> has only two full dated case studies so far.</li>
@@ -336,7 +336,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <h3 id="can-one-geo-agency-handle-product-led-and-sales-led-saas">Can one GEO agency handle product-led and sales-led SaaS?</h3>
 <p>Yes, if it measures the outcome that fits your motion. Product-led teams should ask for sign-ups from LLM referrals, as Graphite reports for Webflow. Sales-led teams should ask for pipeline tied to AI search, as Rock The Rankings and DerivateX report. Rock The Rankings says it takes both models.</p>
 <h3 id="does-a-saas-geo-agency-need-access-to-our-website">Does a SaaS GEO agency need access to our website?</h3>
-<p>It depends on scope. Arobis AI and DerivateX include on-site work such as schema and llms.txt, and Rock The Rankings expects your team to make technical and on-page edits. Nakama works only off-site, so your team or another agency keeps the website. Settle who publishes changes before you sign.</p>
+<p>It depends on scope. Arobis AI and DerivateX include on-site work such as schema and llms.txt, and Rock The Rankings expects your team to make technical and on-page edits. Nakama Growth works off-site first and adds answer-first pages on your own site through AEO, so your team or another agency keeps the rest of the website. Settle who publishes changes before you sign.</p>
 <h3 id="should-a-saas-startup-hire-a-geo-agency-or-do-it-in-house">Should a SaaS startup hire a GEO agency or do it in-house?</h3>
 <p>A seed-stage team with a writer can start in-house with a tracking tool and a short prompt list. An agency makes more sense once you need placements, PR and community work at a steady pace. Published entry retainers on our list start at $2,500 a month, as of Oct 2026. Not sure GEO is worth funding yet? Start with <a href="https://www.nakama.in/journal/is-geo-worth-it">is GEO worth it for a B2B SaaS company</a>.</p>
 <h3 id="can-a-geo-agency-for-saas-guarantee-chatgpt-citations">Can a GEO agency for SaaS guarantee ChatGPT citations?</h3>
@@ -456,7 +456,7 @@ export const bestGeoAgenciesForSaasArticle: Article = {
    "Nakama works only on AEO and GEO, and focuses on the outside sources AI engines draw on: Reddit, YouTube, Quora and publishing platforms.",
    "Based in: Delhi (founded in 2026).",
    "SaaS focus: its pricing page lists \"SaaS and software companies\" first under good fit.",
-   "Services: buyer prompt map, tracking across four engines, YouTube, disclosed Reddit and Quora answers, Medium, Substack and LinkedIn articles, digital PR, G2, all published off your website ( GEO services ).",
+   "Services: buyer prompt map, tracking across four engines, YouTube, disclosed Reddit and Quora answers, Medium, Substack and LinkedIn articles, digital PR, G2, all published off your website ( GEO services ), plus AEO answer pages on your own site.",
    "SaaS proof: named clients include Synup, Inventive AI, HubEngage and StarAgile (see the case studies).",
    "Pricing: one plan, quoted after a 15-minute call ( get a GEO quote ).",
    "Weakness: Nakama Growth leads with off-site sources and handles on-site answer pages through AEO. It publishes no prices, and its Work page has only two full dated case studies so far.",
@@ -593,7 +593,7 @@ export const bestGeoAgenciesForSaasArticle: Article = {
  {
   "heading": "Does a SaaS GEO agency need access to our website?",
   "paragraphs": [
-   "It depends on scope. Arobis AI and DerivateX include on-site work such as schema and llms.txt, and Rock The Rankings expects your team to make technical and on-page edits. Nakama works only off-site, so your team or another agency keeps the website. Settle who publishes changes before you sign."
+   "It depends on scope. Arobis AI and DerivateX include on-site work such as schema and llms.txt, and Rock The Rankings expects your team to make technical and on-page edits. Nakama Growth works off-site first and adds answer-first pages on your own site through AEO, so your team or another agency keeps the rest of the website. Settle who publishes changes before you sign."
   ]
  },
  {
