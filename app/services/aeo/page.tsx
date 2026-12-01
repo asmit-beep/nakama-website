@@ -144,7 +144,7 @@ export default function AeoServices() {
       </article>
       <article className="aeo-card is-out">
        <span className="aeo-tag">Not for</span>
-       <p>Local businesses, hotels, ecommerce, or teams that want backlinks only.</p>
+       <p>Teams that want backlinks only.</p>
       </article>
      </div>
      <p className="aeo-scene">A buyer asks how your product handles SSO for teams over 200 seats. Your answer sits in a help doc three clicks deep, so the pricing page and the AI answer both come from someone else&apos;s page.</p>
