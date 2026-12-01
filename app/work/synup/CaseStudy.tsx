@@ -74,14 +74,13 @@ export function CaseStudy() {
             </ul>
           </aside>
           <div className="col">
-            <section id="counted" className="sy-rv">
-              <div className="box">
-                <p className="lbl">How we counted</p>
+            <Sec n="01" id="counted" title="How we counted">
+              <div className="body">
                 <p>Nakama Growth counts every result from dated screenshots of real AI answers, captured weekly between 24 August and 29 November 2026, across Google AI Overviews, Google AI Mode, ChatGPT and Perplexity.</p>
                 <p>An answer counts once, however many screenshots it took. &quot;Named first&quot; means Synup is the first platform in the answer&apos;s list, table or lead sentence.</p>
                 <p>Searches that already contain &quot;Synup&quot; are left out, and so are plain blue links. AI answers change by user, location and day, so treat each one as a dated capture, not a permanent ranking.</p>
               </div>
-            </section>
+            </Sec>
 
             <Sec n="02" id="tldr" title="What changed for Synup?">
               <div className="body"><ul>
