@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import {PREVIEW as SYNUP_PREVIEW} from './synup/copy';
 
 /** Cover reels and card copy, carried over from the approved hub prototype. */
 export function WorkGrid(){
@@ -186,7 +187,7 @@ export function WorkGrid(){
             <p className="wk-desc">
               {"Comparisons and videos placed where agencies and franchisors research local marketing platforms. Local listings software, on Google AI Overviews, Google AI Mode, ChatGPT and YouTube."}
             </p>
-            <Link className="wk-go" href="/work?client=synup#proof-synup">
+            <Link className="wk-go" href={SYNUP_PREVIEW && process.env.VERCEL_ENV !== 'production' ? '/work/synup' : '/work?client=synup#proof-synup'}>
               {"See 4 live queries "}
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                 <path d="M12 5v14"/>
