@@ -50,7 +50,7 @@ export default function About(){
      <Reveal className="ip-prose">
       <p>Today’s buyer researches in Reddit threads, YouTube comparisons, review sites, newsletters and, more and more, in the answers ChatGPT, Perplexity, Gemini and Google write for them. <strong>By the time they book a demo, the shortlist is usually already made.</strong></p>
       <p>Ads can’t buy a place in those conversations. Trust has to be earned, with useful content in the places buyers already look, and sources credible enough that AI engines quote them back.</p>
-      <p>So we work off-site, in the places that shape the answer, and every placement we report comes with a link you can open.</p>
+      <p>So we work off-site first, in the places that shape the answer, and add answer-first pages on your own site. Every placement we report comes with a link you can open.</p>
      </Reveal>
     </div>
    </IpSection>
