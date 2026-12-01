@@ -32,7 +32,7 @@ export const FIT_YES = [
 ] as const;
 export const FIT_NO_H3 = 'Not a fit';
 export const FIT_NO = [
- 'Local businesses, hotels and ecommerce',
+ 'Local businesses and hotels',
  'Casino, CBD, adult and crypto-pump sites',
  'Buyers who want promised DR or link counts',
  'PBN or marketplace shoppers',
