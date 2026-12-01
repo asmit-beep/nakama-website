@@ -206,7 +206,7 @@ export function HeroConsole() {
             tabIndex={i === cur ? 0 : -1}
             onClick={() => select(i)}
           >
-            <Mark id={h.e}/>
+            <Mark id={h.e} separate/>
             {engineOf(h.e).short}
             <span className="bar" aria-hidden="true"><i style={{width: i === cur ? `${progress * 100}%` : '0%'}}/></span>
           </button>
