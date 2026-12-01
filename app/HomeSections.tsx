@@ -5,8 +5,9 @@ import {ArrowUpRight,Sparkles,Check,ThumbsUp,MessageSquare,Share2,Play,Eye,Chevr
 import {Reveal,Logo} from './site';
 import {BookCallButton} from '@/components/booking/BookCall';
 import './presence-polish.css';
-import {proofClients} from './proof-data';
+type ProofClient={name:string;description:string;entries:{platform:string;query:string;description:string}[]};
 import {clientSlug} from './work/copy';
+import {PREVIEW as SYNUP_PREVIEW} from './work/synup/copy';
 import {engineMarks,sourceMarks} from './hero-marks';
 
 const clients=[
@@ -354,11 +355,11 @@ function EvidenceCard({entry,index,brand,active,onPick}:{entry:{platform:string;
 }
 
 /** Documented presence: pick a client, watch the query run, see where they were cited. */
-export function HomeProof(){
- const [client,setClient]=useState(proofClients[0].name);
+export function HomeProof({clients}:{clients:ProofClient[]}){
+ const [client,setClient]=useState(clients[0].name);
  const [pick,setPick]=useState(0);
  const [copied,setCopied]=useState(false);
- const active=proofClients.find(c=>c.name===client)??proofClients[0];
+ const active=clients.find(c=>c.name===client)??clients[0];
  const entry=active.entries[Math.min(pick,active.entries.length-1)];
  const typed=useTyped(entry.query);
  const color=clientMarks[active.name].color;
@@ -370,11 +371,11 @@ export function HomeProof(){
      <span className="eyebrow">Client work</span>
      <h2 id="proof-title">Real queries.<br/><span>Real placements.</span></h2>
     </div>
-    <p>Pick a client, copy a query and check it yourself. Captured when each piece went live; answers shift over time. Read the <Link href="/work/staragile">StarAgile case study</Link>.</p>
+    <p>Pick a client, copy a query and check it yourself. Captured when each piece went live; answers shift over time. Read the <Link href="/work/staragile">StarAgile case study</Link>{!SYNUP_PREVIEW || process.env.VERCEL_ENV !== 'production' ? <> and the <Link href="/work/synup">Synup case study</Link></> : null}.</p>
    </Reveal>
    <div className="evidence-shell">
     <div className="evidence-rail" role="tablist" aria-label="Select a client">
-     {proofClients.map(c=>(
+     {clients.map(c=>(
       <button key={c.name} role="tab" aria-selected={client===c.name} aria-controls="proof-client-record" style={{'--brand-color':clientMarks[c.name].color} as CSSProperties} type="button" onClick={()=>{setClient(c.name);setPick(0);}}>
        <span className={`evidence-rail-logo ${c.name==='Synup'?'is-wordmark':''}`}><img src={clientMarks[c.name].src} alt="" width="28" height="28" loading="lazy"/></span>
        <span className="evidence-rail-name">{c.name}</span>
@@ -388,8 +389,8 @@ export function HomeProof(){
       <button type="button" className="evidence-copy" onClick={copy}>{copied?<><Check size={14}/>Copied</>:<>Copy query</>}</button>
      </div>
      <header className="evidence-case">
-      <div><span className="evidence-case-label">Casefile {String(proofClients.indexOf(active)+1).padStart(2,'0')} · {entry.platform}</span><h3>{active.name}</h3><p>{active.description}</p></div>
-      <Link className="evidence-case-link" href={`/work?client=${clientSlug(active.name)}#proof-${clientSlug(active.name)}`}>Full client record<ArrowUpRight size={17}/></Link>
+      <div><span className="evidence-case-label">Casefile {String(clients.indexOf(active)+1).padStart(2,'0')} · {entry.platform}</span><h3>{active.name}</h3><p>{active.description}</p></div>
+      <Link className="evidence-case-link" href={active.name === 'Synup' && (!SYNUP_PREVIEW || process.env.VERCEL_ENV !== 'production') ? '/work/synup' : `/work?client=${clientSlug(active.name)}#proof-${clientSlug(active.name)}`}>Full client record<ArrowUpRight size={17}/></Link>
      </header>
      <div className="evidence-grid" key={active.name}>
       {active.entries.map((e,i)=><EvidenceCard key={`${active.name}-${i}`} entry={e} index={i} brand={active.name} active={i===pick} onPick={()=>setPick(i)}/>)}

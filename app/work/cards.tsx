@@ -1,7 +1,9 @@
 import Link from 'next/link';
+import {PREVIEW as SYNUP_PREVIEW} from './synup/copy';
 
 /** Cover reels and card copy, carried over from the approved hub prototype. */
 export function WorkGrid(){
+  const synupStudy = !SYNUP_PREVIEW || process.env.VERCEL_ENV !== 'production';
   return (
   <>
     <svg width="0" height="0" style={{position:"absolute"}} aria-hidden="true" focusable="false">
@@ -170,7 +172,7 @@ export function WorkGrid(){
           </div>
         </article>
         {/* 2. Synup */}
-        <article className="wk-card place synup rv" id="tile-synup" data-client="synup" data-reel="synup">
+        <article className={synupStudy ? 'wk-card synup rv' : 'wk-card place synup rv'} id="tile-synup" data-client="synup" data-reel="synup">
           <div className="wk-body">
             <div className="wk-top">
               <span className="wk-logo">
@@ -179,20 +181,44 @@ export function WorkGrid(){
               <h3>
                 {"Synup"}
               </h3>
-              <span className="wk-pill live">
-                {"Live placements"}
-              </span>
+              {synupStudy ? (
+                <span className="wk-pill study">
+                  {"Case study"}
+                </span>
+              ) : (
+                <span className="wk-pill live">
+                  {"Live placements"}
+                </span>
+              )}
             </div>
+            {synupStudy ? (
+              <div className="wk-metric">
+                <b>{"38"}</b>
+                <span>{"named first, of 95 AI answers"}</span>
+              </div>
+            ) : null}
             <p className="wk-desc">
-              {"Comparisons and videos placed where agencies and franchisors research local marketing platforms. Local listings software, on Google AI Overviews, Google AI Mode, ChatGPT and YouTube."}
+              {synupStudy
+                ? "Google's AI Overview named Synup for urgent care review management tools."
+                : "Comparisons and videos placed where agencies and franchisors research local marketing platforms. Local listings software, on Google AI Overviews, Google AI Mode, ChatGPT and YouTube."}
             </p>
-            <Link className="wk-go" href="/work?client=synup#proof-synup">
-              {"See 4 live queries "}
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                <path d="M12 5v14"/>
-                <path d="m6 13 6 6 6-6"/>
-              </svg>
-            </Link>
+            {synupStudy ? (
+              <Link className="wk-go" href="/work/synup">
+                {"Read the case study "}
+                <svg className="arrow-go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M7 7h10v10"/>
+                  <path d="M7 17 17 7"/>
+                </svg>
+              </Link>
+            ) : (
+              <Link className="wk-go" href="/work?client=synup#proof-synup">
+                {"See 4 live queries "}
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M12 5v14"/>
+                  <path d="m6 13 6 6 6-6"/>
+                </svg>
+              </Link>
+            )}
           </div>
           <div className="wk-media" aria-hidden="true">
             <div className="reel reel-sy">
@@ -381,7 +407,7 @@ export function WorkGrid(){
                 {"Google · AI Overview"}
               </strong>
               <span>
-                {"Recreated from capture, 31 Oct 2026"}
+                {synupStudy ? "Recreated from capture, 21 to 29 Oct 2026" : "Recreated from capture, 31 Oct 2026"}
               </span>
             </p>
           </div>

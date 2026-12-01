@@ -6,6 +6,7 @@ import {shippedCasePages} from '@/lib/feed';
 import {Shell} from '../site';
 import {IpAtmos, IpHero, IpSection, IpHead, LinkBtn} from '../inner/kit';
 import {META, PREVIEW, SLUG, TITLE} from './copy';
+import {PREVIEW as SYNUP_PREVIEW} from './synup/copy';
 import {WorkGrid} from './cards';
 import {ProofBoard} from './proof';
 import {HubMotion} from './hub-motion';
@@ -30,7 +31,7 @@ export const metadata: Metadata = {
 };
 
 /** Same ship instant as the StarAgile case study. Both pages went live together. */
-const SHIPPED_AT = '2026-11-26T04:55:00+05:30';
+const SHIPPED_AT = '2026-12-02T00:17:57+05:30';
 
 const collectionLd = {
   '@context': 'https://schema.org',
@@ -54,6 +55,7 @@ const collectionLd = {
 };
 
 export default function Work() {
+  const synupStudy = !SYNUP_PREVIEW || process.env.VERCEL_ENV !== 'production';
   return (
     <Shell className="work-page shell-cinema ip-page work-hub">
       <div id="work-hub">
@@ -65,7 +67,9 @@ export default function Work() {
           eyebrow="Nakama Growth case studies"
           title={<>Case Studies: How Nakama Growth Gets Brands Named </>}
           accent="in AI Answers"
-          lead={<>Nakama Growth helps B2B SaaS and edtech brands earn citations and first-row placements across Google AI Overviews, Google AI Mode, ChatGPT, Perplexity and YouTube. This portfolio covers one full case study for StarAgile (45 first-named AI answers of 89 captured) and live placements for Synup, Inventive AI, HubEngage and BacklinkOS. <span className="ip-meta">Updated <time dateTime="2026-11-26">26 November 2026</time></span></>}
+          lead={<>Nakama Growth helps B2B SaaS and edtech brands earn citations and first-row placements across Google AI Overviews, Google AI Mode, ChatGPT, Perplexity and YouTube. {synupStudy
+            ? <>This portfolio covers two published case studies, StarAgile (45 first-named AI answers of 89 captured) and Synup (38 first of 95 AI answers), plus live placements for Inventive AI, HubEngage and BacklinkOS.</>
+            : <>This portfolio covers one full case study for StarAgile (45 first-named AI answers of 89 captured) and live placements for Synup, Inventive AI, HubEngage and BacklinkOS.</>} <span className="ip-meta">Updated <time dateTime="2026-12-02">2 December 2026</time></span></>}
         >
           <LinkBtn href="/resources#articles" ghost>Read the field notes</LinkBtn>
         </IpHero>
@@ -78,7 +82,9 @@ export default function Work() {
         <section className="ip-section" id="client-summary" aria-labelledby="h-client-summary">
           <div className="ip-wrap">
             <h2 id="h-client-summary">What results has Nakama Growth documented by client?</h2>
-            <p className="wk-sum-lead">Across five client engagements, Nakama Growth has documented one full 89-answer study for StarAgile and live checkable placements for Synup, Inventive AI, HubEngage and BacklinkOS. Every placement links to a tracked query you can test directly on the engine that recorded it.</p>
+            <p className="wk-sum-lead">{synupStudy
+              ? 'Across five client engagements, Nakama Growth has documented two published case studies, StarAgile and Synup, and live checkable placements for Inventive AI, HubEngage and BacklinkOS. Every placement links to a tracked query you can test directly on the engine that recorded it.'
+              : 'Across five client engagements, Nakama Growth has documented one full 89-answer study for StarAgile and live checkable placements for Synup, Inventive AI, HubEngage and BacklinkOS. Every placement links to a tracked query you can test directly on the engine that recorded it.'}</p>
             <div className="wk-table-scroll">
               <table className="wk-sum">
                 <caption>Client results documented by Nakama Growth</caption>
@@ -100,11 +106,11 @@ export default function Work() {
                     <td>Named first in 45 of 89 captured answers across 23 of 48 tracked queries (19 Aug to 9 Nov 2026)</td>
                   </tr>
                   <tr>
-                    <td><a href="#proof-synup">Synup</a></td>
+                    <td>{synupStudy ? <Link href="/work/synup">Synup</Link> : <a href="#proof-synup">Synup</a>}</td>
                     <td>Local listings software</td>
-                    <td>Comparisons and videos for agencies and franchisors</td>
-                    <td>Google AI Overviews, Google AI Mode, ChatGPT, YouTube</td>
-                    <td>4 documented live placements</td>
+                    <td>{synupStudy ? 'Answer-first comparisons for agencies and franchisors' : 'Comparisons and videos for agencies and franchisors'}</td>
+                    <td>{synupStudy ? 'Google AI Overviews, Google AI Mode, ChatGPT, Perplexity' : 'Google AI Overviews, Google AI Mode, ChatGPT, YouTube'}</td>
+                    <td>{synupStudy ? 'Named first in 38 of 95 AI answers (24 Aug to 29 Nov 2026)' : '4 documented live placements'}</td>
                   </tr>
                   <tr>
                     <td><a href="#proof-inventive-ai">Inventive AI</a></td>

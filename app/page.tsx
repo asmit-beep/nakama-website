@@ -4,6 +4,7 @@ import {Shell,BOOKING} from './site';
 import {HeroRuntime} from './HeroRuntime';
 import {FeaturesSection} from '@/components/cardboard-features/FeaturesSection';
 import {HomeProof,HomeFaqLite,HomeContact} from './HomeSections';
+import {proofClients} from './proof-data';
 import {PromptDirector} from '@/components/prompt-director';
 import {SequenceShowcase} from '@/components/sequence';
 import {Toolkit} from '@/components/Toolkit';
@@ -17,7 +18,7 @@ export default function Home(){
    <FeaturesSection/>
    <PromptDirector/>
    <SequenceShowcase/>
-   <HomeProof/>
+   <HomeProof clients={proofClients}/>
    <Toolkit/>
    <HomeFaqLite/>
    <HomeContact/>

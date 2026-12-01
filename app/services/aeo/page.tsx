@@ -5,6 +5,9 @@ import {Shell} from '../../site';
 import {BookCallButton} from '@/components/booking/BookCall';
 import {ModIcon, type ModIconName} from './icons';
 import './aeo.css';
+import {PREVIEW as SYNUP_PREVIEW} from '@/app/work/synup/copy';
+
+const synupStudy = !SYNUP_PREVIEW || process.env.VERCEL_ENV !== 'production';
 
 const TITLE = 'AEO Agency for SaaS, Tech & AI | Nakama Growth';
 const DESCRIPTION = 'AEO agency for SaaS, tech and AI. Nakama Growth maps the questions your buyers ask and builds answer-first pages, FAQs and site structure that answer them.';
@@ -212,7 +215,7 @@ export default function AeoServices() {
       ))}
      </ul>
      <p className="aeo-scents">
-      See <Link className="aeo-scent" href="/work/staragile">how StarAgile was named first in 45 AI answers</Link> across ChatGPT, Perplexity and Google.
+      See <Link className="aeo-scent" href="/work/staragile">how StarAgile was named first in 45 AI answers</Link>{synupStudy ? <> and <Link className="aeo-scent" href="/work/synup">how Synup was named in 95 AI answers</Link></> : null} across ChatGPT, Perplexity and Google.
      </p>
      <p className="aeo-scents">
       <Link className="aeo-scent" href="/work">See our case studies →</Link>

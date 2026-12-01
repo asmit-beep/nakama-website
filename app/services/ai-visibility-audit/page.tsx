@@ -3,6 +3,7 @@ import Link from 'next/link';
 import {pageMeta, Crumbs, JsonLd, abs, SITE_URL} from '@/lib/seo';
 import {Shell} from '../../site';
 import {ReportScene} from './scene';
+import {PREVIEW as SYNUP_PREVIEW} from '@/app/work/synup/copy';
 import {FreeCheckRequest} from './FreeCheckForm';
 import {
  ANNS, BOOK, CMP, CMP_H2, CTA_H2, CTA_P, DEF_H2, DEF_P, ENG_LINE, EYEBROW, FAQ, FAQ_H2, FIT_NO,
@@ -53,6 +54,8 @@ function Bar({size}: {size?: 's' | 'l'}) {
 function Dots({bits}: {bits: string}) {
  return <p>{bits.split('').map((bit, i) => <i key={i} className={bit === '1' ? 'on' : undefined} />)}</p>;
 }
+
+const synupStudy = !SYNUP_PREVIEW || process.env.VERCEL_ENV !== 'production';
 
 export default function AiVisibilityAuditPage() {
  return (
@@ -197,7 +200,7 @@ export default function AiVisibilityAuditPage() {
     <section className="s s-alt rscene" id="report">
      <div className="wrap">
       <h2>{REPORT_H2}</h2>
-      <p className="sublead">See what this looks like in practice in Nakama Growth&apos;s <Link href="/work/staragile">StarAgile case study</Link>.</p>
+      <p className="sublead">See what this looks like in practice in Nakama Growth&apos;s <Link href="/work/staragile">StarAgile case study</Link>{synupStudy ? <> and <Link href="/work/synup">Synup case study</Link></> : null}.</p>
       <ReportScene>
        <ol className="anns">
         {ANNS.map(([key, title, body], i) => (

@@ -5,6 +5,9 @@ import {Check} from 'lucide-react';
 import {Shell,Reveal} from '../site';
 import {IpAtmos,IpHero,IpSection,BookBtn,LinkBtn,FitSplit,IpFaq} from '../inner/kit';
 import {QuoteForm} from './QuoteForm';
+import {PREVIEW as SYNUP_PREVIEW} from '@/app/work/synup/copy';
+
+const synupStudy = !SYNUP_PREVIEW || process.env.VERCEL_ENV !== 'production';
 
 export const metadata:Metadata=pageMeta('/pricing',{title:'Pricing: One All-Inclusive Plan | Nakama Growth',description:'One Nakama plan with every AI visibility service included, with no tiers or add-ons. Need enterprise scope or custom pricing? Book a call and we will scope it.'});
 
@@ -58,7 +61,7 @@ export default function Pricing(){
      <ul className="pr-feats">
       {features.map(([t,d])=><li key={t}><span className="pr-tick"><Check size={14}/></span><span><b>{t}</b>: {d}</span></li>)}
      </ul>
-     <p>For a worked example, <Link href="/work/staragile">see how we did it for StarAgile</Link>.</p>
+     <p>For a worked example, <Link href="/work/staragile">see how we did it for StarAgile</Link>{synupStudy ? <> or <Link href="/work/synup">see how we did it for Synup</Link></> : null}.</p>
     </Reveal>
 
     <Reveal className="pr-ent">

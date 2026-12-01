@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import type {ReactNode} from 'react';
 import {FAQ} from './copy';
+import {PREVIEW as SYNUP_PREVIEW} from '../synup/copy';
 import {Cap, Tag, shot} from './bits';
 import {QueryWall} from './Wall';
 import {CountUp, PageMotion} from './motion';
@@ -535,7 +536,7 @@ export function CaseStudy() {
                   <li><b>Keep your facts identical across every source.</b> The same inclusions, credentials and guarantees, word for word.</li>
                   <li><b>Count honestly.</b> Report &quot;named first&quot;, &quot;named&quot; and &quot;cited&quot; separately, never count a citation of your own guide as a brand win, test without the year, and show the gaps.</li>
                 </ol>
-                <p>See more client results in <Link href="/work">Nakama Growth&apos;s case studies</Link>.</p>
+                <p>See more client results in <Link href="/work">Nakama Growth&apos;s case studies</Link>{!SYNUP_PREVIEW || process.env.VERCEL_ENV !== 'production' ? <>, including the <Link href="/work/synup">Synup case study</Link></> : null}.</p>
               </div>
             </Open>
 
