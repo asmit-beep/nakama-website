@@ -26,7 +26,7 @@ export const feedArticles=articles.filter(a=>!a.noindex).map(a=>({...a,date:arti
 for(const a of feedArticles){if(!/^\d{4}-\d{2}-\d{2}$/.test(a.date)||(a.publishedAt&&!dayOf(a.publishedAt))||(a.modifiedAt&&!dayOf(a.modifiedAt)))throw new Error(`journal ${a.slug}: invalid date/publishedAt/modifiedAt`);}
 
 export const corePages:{path:string;title:string;summary:string;priority:number;freq:'weekly'|'monthly'|'yearly';modified:string}[]=[
- {path:'/',title:'Home',summary:'What Nakama does: gets brands named in AI answers through earned, off-site sources.',priority:1,freq:'weekly',modified:registeredDate('/')},
+ {path:'/',title:'Home',summary:'What Nakama Growth does: gets brands named in AI answers through earned off-site sources and answer-first pages.',priority:1,freq:'weekly',modified:registeredDate('/')},
  {path:'/services',title:'Services',summary:'AEO, GEO, Reddit and community, content and editorial, YouTube and video, digital PR, plus measurement.',priority:.9,freq:'monthly',modified:registeredDate('/services')},
  {path:'/services/geo',title:'GEO services',summary:'Generative engine optimization services for SaaS, tech and AI. We audit where AI names your competitors, then build product context and sources ChatGPT, Perplexity, Gemini and Google AI Overviews cite.',priority:.8,freq:'monthly',modified:registeredDate('/services/geo')},
  {path:'/services/aeo',title:'AEO services',summary:'AEO agency for SaaS, tech and AI. Nakama Growth maps the questions your buyers ask and builds answer-first pages, FAQs and site structure that answer them.',priority:.8,freq:'monthly',modified:registeredDate('/services/aeo')},
@@ -45,10 +45,10 @@ export const corePages:{path:string;title:string;summary:string;priority:number;
  {path:'/white-label',title:'White label',summary:'White label YouTube production plus AEO, GEO, Reddit and Quora, content, digital PR and link building for agencies, delivered under the agency brand.',priority:.8,freq:'monthly',modified:registeredDate('/white-label')},
  ...(WORK_PREVIEW?[]:[{path:WORK_SLUG,title:WORK_TITLE,summary:WORK_META,priority:.9,freq:'weekly' as const,modified:newest(registeredDate(WORK_SLUG),...caseStudies.map(c=>dayOf(c.date)))}]),
  {path:'/process',title:'Process',summary:'Understand, create, place, prove: the monthly cycle and working cadence.',priority:.8,freq:'monthly',modified:registeredDate('/process')},
- {path:'/pricing',title:'Pricing',summary:'One all-inclusive Nakama plan, enterprise and custom pricing, and a quote form.',priority:.8,freq:'monthly',modified:registeredDate('/pricing')},
- {path:'/about',title:'About',summary:'Who Nakama is and the principles behind the work.',priority:.7,freq:'monthly',modified:registeredDate('/about')},
+ {path:'/pricing',title:'Pricing',summary:'One all-inclusive Nakama Growth plan, enterprise and custom pricing, and a quote form.',priority:.8,freq:'monthly',modified:registeredDate('/pricing')},
+ {path:'/about',title:'About',summary:'Who Nakama Growth is and the principles behind the work.',priority:.7,freq:'monthly',modified:registeredDate('/about')},
  {path:'/resources',title:'Resources',summary:'Field notes on AI visibility and an index of client work.',priority:.7,freq:'weekly',modified:newest(registeredDate('/resources'),...feedArticles.map(publishedDay))},
- {path:'/careers',title:'Careers',summary:'Open roles at Nakama.',priority:.5,freq:'weekly',modified:newest(registeredDate('/careers'),...openings.map(o=>dayOf(o.date)))},
+ {path:'/careers',title:'Careers',summary:'Open roles at Nakama Growth.',priority:.5,freq:'weekly',modified:newest(registeredDate('/careers'),...openings.map(o=>dayOf(o.date)))},
  ...authors.map(a=>({path:authorPath(a.slug),title:a.name,summary:articlesBy(a).length?`${jobTitleText(a)} of Nakama Growth, and author of the Nakama guides to AEO and GEO agencies.`:`${jobTitleText(a)} of Nakama Growth.`,priority:.5,freq:'monthly' as const,modified:newest(registeredDate(authorPath(a.slug)),...articlesBy(a).map(publishedDay))})),
  {path:'/contact',title:'Contact',summary:'Book a call, request a quote or email contact@nakama.in.',priority:.6,freq:'yearly',modified:registeredDate('/contact')},
  {path:'/privacy',title:'Privacy',summary:'Privacy policy.',priority:.2,freq:'yearly',modified:registeredDate('/privacy')},

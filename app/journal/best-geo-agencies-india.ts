@@ -254,7 +254,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <p>As of 19 Oct 2026, Nakama is our first pick among GEO and AEO agencies in India for off-site AI visibility work, followed by Unveilr for dated proof and Infidigit for enterprise ecommerce. We ordered nine India-based agencies on six published criteria, using facts from each agency's own site.</p>
 <figure><img src="/journal/best-geo-agencies-india/best-geo-agencies-india-hero.png" alt="Nakama journal cover: best GEO agencies in India 2026, services and city teams compared" width="1600" height="900" fetchpriority="high" decoding="async"></figure>
 <ul>
-<li><strong>Nakama</strong> names the widest set of off-site channels of the nine, from Reddit to G2, but publishes no price or dated metrics.</li>
+<li><strong>Nakama</strong> names the widest set of off-site channels of the nine, from Reddit to G2, but publishes no price and only two full dated case studies so far.</li>
 <li><strong>Unveilr</strong> shows the only named client result we found on these nine sites with a prompt count, engines and a date window.</li>
 <li><strong>Social Beat</strong> publishes the most detailed measurement method and tracks Hindi and regional-language prompts.</li>
 </ul>
@@ -265,7 +265,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <caption style="caption-side:top;text-align:left;color:#8e8a84;font-size:13px;line-height:1.5;padding:0 0 10px">Nine GEO agencies in India compared. Agency sites checked 19 Oct 2026.</caption>
 <thead><tr><th scope="col">Agency and base city</th><th scope="col">Best for</th><th scope="col">Services and evidence</th><th scope="col">Weakness</th></tr></thead>
 <tbody>
-<tr><th scope="row">1. Nakama, Delhi</th><td>SaaS brands; agencies wanting white-label</td><td>AEO and GEO only; Reddit, YouTube, PR, G2; named clients with live queries</td><td>No public price; no on-site work; Work page has no metrics or dates</td></tr>
+<tr><th scope="row">1. Nakama, Delhi</th><td>SaaS brands; agencies wanting white-label</td><td>AEO and GEO only; Reddit, YouTube, PR, G2; named clients with live queries</td><td>No public price; off-site first, on-site through AEO; two full dated case studies (StarAgile and Synup)</td></tr>
 <tr><th scope="row">2. Unveilr, India (city not stated)</th><td>Considered purchases: B2B SaaS, fintech, legal, D2C</td><td>SEO and AEO; Care Dale, 38 prompts, April to July 2026</td><td>HQ city and founding year not stated; several case windows are one month</td></tr>
 <tr><th scope="row">3. Infidigit, Mumbai</th><td>Mid-market and enterprise ecommerce</td><td>GEO in SEO plans; Dun &amp; Bradstreet AI Overview result</td><td>GEO sits inside page-count SEO plans</td></tr>
 <tr><th scope="row">4. Qoulomb, Indore and Bengaluru</th><td>B2B SaaS, AI, fintech, healthcare</td><td>AI SEO and GEO; Zetwerk AI traffic case</td><td>B2B only; no published price</td></tr>
@@ -312,7 +312,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <li><strong>Services:</strong> prompt map, four-engine tracking, disclosed Reddit and Quora work, YouTube, digital PR, G2, white-label (<a href="https://www.nakama.in/services/geo">GEO services</a>, <a href="https://www.nakama.in/pricing">pricing</a>).</li>
 <li><strong>Evidence:</strong> the <a href="https://www.nakama.in/work">case studies</a> name clients such as Synup, Inventive AI, HubEngage and StarAgile, with queries like "Top Internal Communication Platforms in 2026" and "Best KnowledgeHut Alternatives".</li>
 <li><strong>Pricing:</strong> "One plan. Everything included." Proposal in two business days.</li>
-<li><strong>Weakness:</strong> no public price, and Nakama does not work on your website itself, so on-page SEO stays with you. It takes "a small number of partners at a time". The Work page shows no metrics or dates.</li>
+<li><strong>Weakness:</strong> no public price. Nakama Growth leads with off-site sources, and its AEO work covers answer pages on your site; your SEO team keeps the rest of the site. It takes "a small number of partners at a time". The <a href="https://www.nakama.in/work">Work page</a> shows two full dated case studies (StarAgile and Synup) and live placements for three other clients.</li>
 <li><strong>Choose it if:</strong> you want off-site AI visibility and have on-page SEO covered.</li>
 </ul>
 <h2 id="unveilr">2. Who should choose Unveilr?</h2>
@@ -478,7 +478,7 @@ export const bestGeoAgenciesIndiaArticle: Article = {
    `Last updated ${modifiedDate}. Agency sites checked 19 Oct 2026.`,
    "By Yash Kumar , Co-founder and CEO, Nakama Growth",
    "As of 19 Oct 2026, Nakama is our first pick among GEO and AEO agencies in India for off-site AI visibility work, followed by Unveilr for dated proof and Infidigit for enterprise ecommerce. We ordered nine India-based agencies on six published criteria, using facts from each agency's own site.",
-   "Nakama names the widest set of off-site channels of the nine, from Reddit to G2, but publishes no price or dated metrics.",
+   "Nakama names the widest set of off-site channels of the nine, from Reddit to G2, but publishes no price and only two full dated case studies so far.",
    "Unveilr shows the only named client result we found on these nine sites with a prompt count, engines and a date window.",
    "Social Beat publishes the most detailed measurement method and tracks Hindi and regional-language prompts.",
    "Buying for the US or global market? See our global GEO agency comparison and our AEO agency guide for US buyers ."
@@ -488,7 +488,7 @@ export const bestGeoAgenciesIndiaArticle: Article = {
   "heading": "Which are the best GEO agencies in India in 2026?",
   "paragraphs": [
    "Our order is Nakama, Unveilr, Infidigit, Qoulomb, Social Beat, TripleDart, Pepper, Techmagnate and PageTraffic. Every cell comes from that agency's own pages, checked on 19 Oct 2026.",
-   "Nine GEO agencies in India compared. Agency sites checked 19 Oct 2026. Agency and base city | Best for | Services and evidence | Weakness 1. Nakama, Delhi | SaaS brands; agencies wanting white-label | AEO and GEO only; Reddit, YouTube, PR, G2; named clients with live queries | No public price; no on-site work; Work page has no metrics or dates 2. Unveilr, India (city not stated) | Considered purchases: B2B SaaS, fintech, legal, D2C | SEO and AEO; Care Dale, 38 prompts, April to July 2026 | HQ city and founding year not stated; several case windows are one month 3. Infidigit, Mumbai | Mid-market and enterprise ecommerce | GEO in SEO plans; Dun & Bradstreet AI Overview result | GEO sits inside page-count SEO plans 4. Qoulomb, Indore and Bengaluru | B2B SaaS, AI, fintech, healthcare | AI SEO and GEO; Zetwerk AI traffic case | B2B only; no published price 5. Social Beat, Chennai | Indian consumer and regulated brands | GEO in a full-service agency; dated, unnamed results | Cases unnamed; no GEO page in its menu 6. TripleDart, Bengaluru and Plano, Texas | Series A to growth-stage B2B SaaS | SEO and AEO; Signeasy and Meegle cases | No community or video channels named; results undated 7. Pepper (Pepper Content), India (founded in Mumbai) | Enterprises | AI-agent platform plus strategists; Apollo 24/7 case | Flagship case has no AI metrics 8. Techmagnate, New Delhi | Enterprise BFSI, healthcare, education | AEO practice; anonymised bank and NBFC cases | Client names withheld; page still says \"Google SGE\" 9. PageTraffic, New Delhi | Startups to large enterprises | AI SEO page; unnamed SaaS and legal cases | Cases unnamed; page still cites \"Bard\""
+   "Nine GEO agencies in India compared. Agency sites checked 19 Oct 2026. Agency and base city | Best for | Services and evidence | Weakness 1. Nakama, Delhi | SaaS brands; agencies wanting white-label | AEO and GEO only; Reddit, YouTube, PR, G2; named clients with live queries | No public price; off-site first, on-site through AEO; two full dated case studies (StarAgile and Synup) 2. Unveilr, India (city not stated) | Considered purchases: B2B SaaS, fintech, legal, D2C | SEO and AEO; Care Dale, 38 prompts, April to July 2026 | HQ city and founding year not stated; several case windows are one month 3. Infidigit, Mumbai | Mid-market and enterprise ecommerce | GEO in SEO plans; Dun & Bradstreet AI Overview result | GEO sits inside page-count SEO plans 4. Qoulomb, Indore and Bengaluru | B2B SaaS, AI, fintech, healthcare | AI SEO and GEO; Zetwerk AI traffic case | B2B only; no published price 5. Social Beat, Chennai | Indian consumer and regulated brands | GEO in a full-service agency; dated, unnamed results | Cases unnamed; no GEO page in its menu 6. TripleDart, Bengaluru and Plano, Texas | Series A to growth-stage B2B SaaS | SEO and AEO; Signeasy and Meegle cases | No community or video channels named; results undated 7. Pepper (Pepper Content), India (founded in Mumbai) | Enterprises | AI-agent platform plus strategists; Apollo 24/7 case | Flagship case has no AI metrics 8. Techmagnate, New Delhi | Enterprise BFSI, healthcare, education | AEO practice; anonymised bank and NBFC cases | Client names withheld; page still says \"Google SGE\" 9. PageTraffic, New Delhi | Startups to large enterprises | AI SEO page; unnamed SaaS and legal cases | Cases unnamed; page still cites \"Bard\""
   ]
  },
  {
@@ -520,7 +520,7 @@ export const bestGeoAgenciesIndiaArticle: Article = {
    "Services: prompt map, four-engine tracking, disclosed Reddit and Quora work, YouTube, digital PR, G2, white-label ( GEO services , pricing ).",
    "Evidence: the Work page names clients such as Synup, Inventive AI, HubEngage and StarAgile, with queries like \"Top Internal Communication Platforms in 2026\" and \"Best KnowledgeHut Alternatives\".",
    "Pricing: \"One plan. Everything included.\" Proposal in two business days.",
-   "Weakness: no public price, and Nakama does not work on your website itself, so on-page SEO stays with you. It takes \"a small number of partners at a time\". The Work page shows no metrics or dates.",
+   "Weakness: no public price. Nakama Growth leads with off-site sources, and its AEO work covers answer pages on your site; your SEO team keeps the rest of the site. It takes \"a small number of partners at a time\". The Work page shows two full dated case studies (StarAgile and Synup) and live placements for three other clients.",
    "Choose it if: you want off-site AI visibility and have on-page SEO covered."
   ]
  },

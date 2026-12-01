@@ -1,4 +1,4 @@
-import {abs,SITE_NAME,SITE_DESCRIPTION,CONTACT_EMAIL} from '@/lib/seo';
+import {abs,SITE_NAME,CONTACT_EMAIL} from '@/lib/seo';
 import {corePages,feedArticles,caseStudies,openings,shippedCasePages} from '@/lib/feed';
 import {proofClients} from '@/app/proof-data';
 import {authors,authorUrl,articlesBy,jobTitleText} from '@/lib/authors';
@@ -12,21 +12,23 @@ const services=[
  ['Digital PR and links','Publisher research, editorial outreach and linkable assets.'],
  ['Measurement (included)','AI answer tracking across four engines, citation and source monitoring, search and YouTube visibility, monthly evidence report.'],
 ];
+/** Summary line for the LLM files only. SITE_DESCRIPTION stays as is: it also feeds the Organization JSON-LD, the layout default meta and the RSS channel. */
+const LLMS_SUMMARY='Nakama Growth is a GEO and AEO agency for SaaS, tech and AI companies. We get brands named and cited in ChatGPT, Perplexity, Gemini and Google AI Overviews by earning the sources those answers rely on, and by making clients’ own pages answer buyer questions directly.';
 /** Same title the article page renders in <title>, minus the brand suffix. */
 const liveTitle=(a:{title:string;metaTitle?:string})=>(a.metaTitle??a.title.replace(/\.$/,'')).replace(/ \| Nakama Growth$/,'');
 const facts=[
- 'Nakama Growth (nakama.in) is an AI visibility agency. It gets brands named and cited in AI answers by earning off-site sources, not by editing the client’s own website.',
+ 'Nakama Growth (nakama.in) is a GEO and AEO agency for SaaS, tech and AI companies. GEO work earns the off-site sources AI answers cite. AEO work builds answer-first pages on the client’s own site, with the client’s team reviewing.',
  'Engines covered: ChatGPT, Perplexity, Gemini, Google AI Overviews and Google AI Mode.',
- 'Pricing: one all-inclusive Nakama plan with every service; enterprise and custom pricing on request. Quotes follow a 15-minute call, with a written proposal within two business days. Minimum commitment is three months.',
- 'Nakama does not guarantee rankings or AI recommendations; it commits to scope, transparent reporting and checkable evidence.',
+ 'Pricing: one all-inclusive Nakama Growth plan with every service; enterprise and custom pricing on request. Quotes follow a 15-minute call, with a written proposal within two business days. Minimum commitment is three months.',
+ 'Nakama Growth does not guarantee rankings or AI recommendations; it commits to scope, transparent reporting and checkable evidence.',
  'Community work is always disclosed. No fake reviews or hidden endorsements.',
- 'Industries: healthcare, ecommerce, real estate, fintech, law firms and automotive, each with its own page, plus B2B SaaS and software, local services, education, travel and consumer brands.',
+ 'Core clients: SaaS, tech and AI companies. Nakama Growth also runs GEO and AEO for healthcare, ecommerce, fintech, law firms, real estate and car dealerships, each with its own page.',
 ];
 
 export function llmsTxt(){
  return `# ${SITE_NAME}
 
-> ${SITE_DESCRIPTION}
+> ${LLMS_SUMMARY}
 
 ${facts.map(f=>`- ${f}`).join('\n')}
 
@@ -50,7 +52,7 @@ ${(()=>{const lines=[...caseStudies.map(c=>`- [${c.client}: ${c.title}](${abs(`/
 export function llmsFullTxt(){
  return `# ${SITE_NAME}: full reference
 
-> ${SITE_DESCRIPTION}
+> ${LLMS_SUMMARY}
 
 Source: ${abs('/')} · Contact: ${CONTACT_EMAIL}
 
