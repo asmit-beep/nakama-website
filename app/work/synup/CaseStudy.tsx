@@ -83,7 +83,9 @@ export function CaseStudy() {
             </Sec>
 
             <Sec n="02" id="tldr" title="What changed for Synup?">
-              <div className="body"><ul>
+              <div className="body">
+                <p>Synup&apos;s main goal was to be named in Google AI Overviews when multi-location buyers compare listings and review tools. AI Overviews ended up as its biggest channel: 50 of the 95 answers, 17 of them first.</p>
+                <ul>
                 <li><b>The problem:</b> Buyers of listings and review software now ask AI for a shortlist. In this category the same incumbents (Yext, BrightLocal, Birdeye, Uberall, SOCi, Podium) fill most of those shortlists.</li>
                 <li><b>What Nakama Growth did:</b> Mapped the questions buyers ask, from category terms to competitor alternatives to industry-specific searches. Then published answer-first comparison content where AI engines already look, with one consistent product story, and checked four engines every week.</li>
                 <li><b>The result:</b> Over 14 weeks, AI engines named Synup in 95 answers and put it first in 38. In the last five weekly reports alone, Synup was named in 50 answers and first in 22, mostly for franchise, automotive, retail chain and healthcare searches.</li>

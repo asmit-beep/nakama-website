@@ -20,6 +20,10 @@ export const H1 = 'How Synup Became the Name AI Search Gives Multi-Location Bran
 
 export const FAQ: {q: string; a: string; confirm?: boolean}[] = [
   {
+    q: 'What was Synup\'s main goal?',
+    a: 'Synup\'s main goal was to be named in Google AI Overviews for multi-location listings and review searches. AI Overviews became its biggest channel, with 50 of the 95 answers that named Synup and 17 of them naming it first.',
+  },
+  {
     q: 'What did Nakama Growth do for Synup?',
     a: 'Nakama Growth ran generative engine optimization for Synup. The team mapped buyer questions, published answer-first comparison content where AI engines look, kept Synup\'s facts consistent, and tracked Google AI Overviews, AI Mode, ChatGPT and Perplexity weekly. Between 24 August and 29 November 2026, Synup was named in 95 AI answers.',
   },
