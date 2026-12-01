@@ -383,7 +383,7 @@ export function EngineTabs() {
             tabIndex={i === cur ? 0 : -1}
             onClick={() => setCur(i)}
           >
-            <Mark id={p.e} lazy/>
+            <Mark id={p.e} lazy separate/>
             {engineOf(p.e).short}
           </button>
         ))}
@@ -680,15 +680,17 @@ export function PageMotion() {
     };
     const spy = () => {
       const nav = document.querySelector('.site-nav');
-      const navH = nav ? nav.getBoundingClientRect().height : 96;
-      const y = navH + 24;
+      const headerBottom = nav ? nav.getBoundingClientRect().bottom : 96;
+      const sample = document.getElementById(SECTIONS[0]);
+      const parked = sample ? parseFloat(getComputedStyle(sample).scrollMarginTop) || 0 : 0;
+      const y = Math.max(headerBottom + 16, parked);
       const atEnd = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
       let current = SECTIONS[0];
       if (atEnd) current = SECTIONS[SECTIONS.length - 1];
       else {
         for (const id of SECTIONS) {
           const el = document.getElementById(id);
-          if (el && el.getBoundingClientRect().top <= y) current = id;
+          if (el && el.getBoundingClientRect().top <= y + 1) current = id;
         }
       }
       mark(current);

@@ -258,6 +258,11 @@ html:has(.sy-page){scroll-padding-top:0}
  .sy-page .sy .sy-rv.sy-prep{opacity:0;transform:translateY(18px)}
  .sy-page .sy .sy-rv.sy-in{opacity:1;transform:none;transition:opacity .7s ease,transform .7s ease}
 }
+@media (min-width:1181px){
+ .sy-page .sy .hero{max-width:none;width:100%;margin:0;text-align:left}
+ .sy-page .sy .band,.sy-page .sy .lead,.sy-page .sy .meta,.sy-page .sy h1,.sy-page .sy .eyebrow{text-align:left}
+ .sy-page .sy .eyebrow{display:inline-flex;flex-wrap:nowrap;white-space:nowrap;width:max-content;max-width:100%;justify-content:flex-start}
+}
 @media (max-width:1360px) and (min-width:1181px){
  .sy-page .sy .band{grid-template-columns:minmax(0,1fr) minmax(320px,500px);gap:28px;padding:56px 36px 120px}
  .sy-page .sy h1{font-size:clamp(34px,3.2vw,50px)}

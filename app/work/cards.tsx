@@ -192,7 +192,9 @@ export function WorkGrid(){
               )}
             </div>
             <p className="wk-desc">
-              {"Comparisons and videos placed where agencies and franchisors research local marketing platforms. Local listings software, on Google AI Overviews, Google AI Mode, ChatGPT and YouTube."}
+              {synupStudy
+                ? "Comparisons and videos placed where agencies and franchisors research local marketing platforms. Local listings software, on Google AI Overviews, Google AI Mode, ChatGPT and Perplexity."
+                : "Comparisons and videos placed where agencies and franchisors research local marketing platforms. Local listings software, on Google AI Overviews, Google AI Mode, ChatGPT and YouTube."}
             </p>
             {synupStudy ? (
               <Link className="wk-go" href="/work/synup">
