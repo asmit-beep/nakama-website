@@ -67,7 +67,7 @@ export default function Work() {
           eyebrow="Nakama Growth case studies"
           title={<>Case Studies: How Nakama Growth Gets Brands Named </>}
           accent="in AI Answers"
-          lead={<>Nakama Growth helps B2B SaaS and edtech brands earn citations and first-row placements across Google AI Overviews, Google AI Mode, ChatGPT, Perplexity and YouTube. {synupStudy
+          lead={<>Nakama Growth helps SaaS, tech and AI companies earn citations and first-row placements across Google AI Overviews, Google AI Mode, ChatGPT, Perplexity and YouTube. {synupStudy
             ? <>This portfolio covers two published case studies, StarAgile (45 first-named AI answers of 89 captured) and Synup (38 first of 95 AI answers), plus live placements for Inventive AI, HubEngage and BacklinkOS.</>
             : <>This portfolio covers one full case study for StarAgile (45 first-named AI answers of 89 captured) and live placements for Synup, Inventive AI, HubEngage and BacklinkOS.</>} <span className="ip-meta">Updated <time dateTime="2026-12-02">2 December 2026</time></span></>}
         >
