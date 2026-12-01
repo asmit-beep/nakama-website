@@ -93,7 +93,8 @@ html:has(.sy-page){scroll-padding-top:0}
 .sy-page .sy .toc a:hover{color:var(--cream)}
 .sy-page .sy .toc a.on{color:var(--cream);border-left-color:var(--ember);background:rgba(243,241,237,.04)}
 .sy-page .sy .col{border:3px solid var(--line);border-top:0;border-radius:0 0 28px 28px;padding:8px 60px 96px;min-width:0}
-.sy-page .sy section{scroll-margin-top:120px;padding-top:72px}
+.sy-page .sy section,.sy-page .sy .sy-h,.sy-page .sy .sy-h h2{scroll-margin-top:104px}
+.sy-page .sy section{padding-top:72px}
 .sy-page .sy .blk{position:relative;border-radius:var(--r)}
 .sy-page .sy .blk::after{content:"";position:absolute;inset:-3px;transform:translate(6px,6px);border:2px solid var(--cream);border-radius:inherit;pointer-events:none;z-index:-1}
 .sy-page .sy .is-dark{background:var(--card);border:var(--out);color:var(--cream)}
@@ -402,6 +403,7 @@ html:has(.sy-page){scroll-padding-top:0}
 .sy-page .sy .badge,
 .sy-page .sy .answer .row.hd,
 .sy-page .sy .sy-flag{font-size:12px}
+.sy-page .sy .xtools .chip small{font-size:12px}
 @media (max-width:640px){
  .sy-page .sy .eyebrow{font-size:13px!important}
  .sy-page .sy .toc a span,
@@ -424,4 +426,7 @@ html:has(.sy-page){scroll-padding-top:0}
  .sy-page .sy .etab,
  .sy-page .sy .legend,
  .sy-page .sy .xmeta{font-size:13px}
+ .sy-page .sy .xtools .chip small,
+ .sy-page .sy .tlbar span.v{font-size:13px}
+ .sy-page .sy section,.sy-page .sy .sy-h,.sy-page .sy .sy-h h2{scroll-margin-top:88px}
 }
