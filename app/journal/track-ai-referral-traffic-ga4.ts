@@ -152,7 +152,7 @@ const h2 = (text: string) => `<h2 id="${faqId(text)}">${text}</h2>`;
 const h3 = (text: string) => `<h3 id="${faqId(text)}">${text}</h3>`;
 const link = (href: string, text: string) => `<a href="${href}">${text}</a>`;
 const code = (text: string) => `<code>${text.replace(/&/g, '&amp;').replace(/</g, '&lt;')}</code>`;
-const pre = (text: string) => `<pre style="display:block;max-width:100%;overflow-x:auto;white-space:pre;box-sizing:border-box"><code>${text.replace(/&/g, '&amp;').replace(/</g, '&lt;')}</code></pre>`;
+const pre = (text: string) => `<pre style="display:block;max-width:100%;box-sizing:border-box;margin:22px 0;padding:16px 20px;white-space:pre-wrap;word-break:break-all;overflow-wrap:anywhere;overflow-x:visible;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.12);border-radius:16px;color:#c9c8cf;font-size:20px;line-height:1.45"><code style="white-space:inherit;word-break:inherit;overflow-wrap:inherit">${text.replace(/&/g, '&amp;').replace(/</g, '&lt;')}</code></pre>`;
 const ul = (items: string[]) => `<ul>${items.map(item => `<li>${item}</li>`).join('')}</ul>`;
 const ol = (items: string[]) => `<ol>${items.map(item => `<li>${item}</li>`).join('')}</ol>`;
 const table = (headers: string[], rows: string[][]) =>
