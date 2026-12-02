@@ -47,13 +47,16 @@
 }
 
 :global(.ip-article-page) :global(.article-rich) .copy svg {
-  display: block;
   width: 16px;
   height: 16px;
   flex: none;
 }
 
-:global(.ip-article-page) :global(.article-rich) .check {
+:global(.ip-article-page) :global(.article-rich) .copy .icon {
+  display: block;
+}
+
+:global(.ip-article-page) :global(.article-rich) .copy .check {
   display: none;
   color: #f07c32;
 }
