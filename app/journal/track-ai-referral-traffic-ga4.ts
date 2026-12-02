@@ -204,7 +204,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <p>By <a href="${AUTHOR_URL}" rel="author">Yash Kumar</a>, Co-founder and CEO, Nakama Growth</p>
 ${figure(`${SLUG}-cover`, COVER_ALT, 1920, 1080, true)}
 ${h2('How do you track AI referral traffic in GA4?')}
-<p>How to track AI referral traffic in GA4: add a custom channel group in <strong>Admin &gt; Data display &gt; Channel groups</strong> with a Source regex for ChatGPT, Perplexity, Claude, Gemini and Copilot, placed above Referral so tagged visits are not Unassigned. Nakama Growth treats it as a floor: some clicks are Direct; AI Overviews stay in google / organic in Search Console.</p>
+<p>How to track AI referral traffic in GA4: add a custom channel group in <strong>Admin &gt; Data display &gt; Channel groups</strong> with a Source regex for ChatGPT, Perplexity, Claude, Gemini and Copilot, placed above Referral so tagged visits are not Unassigned. Nakama Growth treats it as a floor: some clicks are Direct; AI Overviews stay in google / organic in GA4.</p>
 <p>This is the starting point for tracking AI traffic. The second half of this guide turns that floor into a pipeline report a revenue team will trust: tracked AI as a floor, and tracked plus self-reported AI as a range.</p>
 ${h2('Key takeaways')}
 ${ul([
@@ -225,13 +225,12 @@ ${ul([
  `<strong>An AI crawler hit.</strong> OAI-SearchBot or ChatGPT-User fetching a page is a bot request in your server logs, not a human visit in GA4. ${link('https://developers.openai.com/api/docs/bots', "OpenAI's crawler page")} lists its user agents.`,
 ])}
 ${h2('How to identify LLM-referred traffic before you change any settings')}
-<p>To identify LLM-referred traffic, look first and build second. Five minutes in a standard report shows which assistants already send visits and how GA4 labels them, which decides how your channel group should look. Use the last 90 days so small numbers are visible.</p>
+<p>To identify LLM-referred traffic, look first and build second. Five minutes in a standard report shows which assistants already send visits and how GA4 labels them, which decides how your channel group should look.</p>
 ${ol([
- `Go to <strong>Reports &gt; Acquisition &gt; Traffic acquisition</strong>. The table's default dimension is Session default channel group. Look for an <strong>AI Assistant</strong> row.`,
+ `Go to <strong>Reports &gt; Acquisition &gt; Traffic acquisition</strong>. Set the date range to the last 90 days so small numbers are visible. The table's default dimension is Session default channel group. Look for an <strong>AI Assistant</strong> row.`,
  `Change the primary dimension to <strong>Session source / medium</strong>.`,
  `Type each name into the table's search box: chatgpt, openai, perplexity, claude, gemini, copilot, deepseek, grok. Write down every source / medium pair you find. To check ChatGPT traffic, search Session source for chatgpt.`,
  `Note the medium on each. You will usually see three kinds: <strong>ai-assistant</strong> (GA4 recognized the referrer), <strong>referral</strong> (a referrer GA4 did not recognize as an assistant) and <strong>(not set)</strong> (a UTM source with no medium, which is common for ChatGPT).`,
- `Set the date range to the last 90 days so small numbers are visible.`,
 ])}
 <p>LLM-referred traffic leaves three signals in total, and GA4 reads only the first two:</p>
 ${table(
@@ -336,8 +335,7 @@ ${ol([
 <p><strong>Comparisons in standard reports:</strong> in Traffic acquisition or Pages and screens, click <strong>Add comparison</strong>, set one comparison to your AI channel and one to Organic Search. You get AI and organic side by side on engagement rate and key events without building anything else.</p>
 <p><strong>What to watch each month:</strong></p>
 ${ul([
- 'To monitor ChatGPT traffic, save the exploration as AI landing pages.',
- 'Which pages AI sends people to, and whether they are pages you would choose.',
+ 'To monitor ChatGPT traffic, open the AI landing pages exploration and check which pages AI sends people to, and whether they are pages you would choose.',
  'Engagement rate and key event rate against organic, read with the volume next to it. A few dozen sessions can swing a rate a long way.',
  'New Source values that look like assistants. Google itself says to "update your regex expression if URLs or the list of assistants you wish to measure change."',
 ])}
@@ -405,9 +403,9 @@ ${table(
  [
   ['GA4 custom channel group plus Search Console', "Your own AI sessions, plus Google's AI Overviews and AI Mode clicks in Search Console", 'Cannot see visits with no referrer, which land in Direct. AI Overviews and AI Mode clicks stay inside google / organic in GA4'],
   [link('https://www.semrush.com/free-tools/ai-traffic-checker/', 'Semrush AI Traffic Checker'), 'Estimated AI visits, platform split and top pages for any site, competitors included', 'Modeled from partner and browsing data, not measured on your site. Semrush calls its numbers directional rather than exact, so it cannot replace GA4 for your own reporting'],
-  [link('https://ahrefs.com/web-analytics', 'Ahrefs Web Analytics'), 'A built-in AI search channel with no custom group, and unknown traffic separated from Direct', "Still relies on referrers, so Ahrefs' own AEO lesson tells you to treat AI numbers as an undercount. Its setup page offers a JavaScript snippet or a GA4 import"],
+  [link('https://ahrefs.com/web-analytics', 'Ahrefs Web Analytics'), 'A built-in AI search channel with no custom group, and unknown traffic separated from Direct', "Still relies on referrers, so Ahrefs' own AEO lesson tells you to treat AI numbers as an undercount. Its setup page offers a JavaScript snippet"],
   [link('https://www.ansvisor.com/features/ai-traffic-analytics', 'Ansvisor'), 'AI referrals by platform, from a tracking snippet or a GA4 connection, plus Search Console', 'Per its own page, the AI crawler view needs the Growth plan or above and a Cloudflare, Vercel, Fastly or server log connection'],
-  [link('https://rankprompt.com/analytics/', 'Rank Prompt'), 'AI referrals from many assistants, next to GA4 and Search Console data', 'Its own FAQ says Google AI Mode clicks still arrive as google / organic and sends you to Search Console for them. Crawler logs need its Pro plan'],
+  [link('https://rankprompt.com/analytics/', 'Rank Prompt'), 'AI referrals from many assistants, next to GA4 and Search Console data', 'Its own page says Google AI Mode clicks still arrive as google / organic and sends you to Search Console for them. Crawler logs need its Pro plan'],
  ],
 )}
 <p>If you mean ChatGPT source tracking tools, meaning trackers that record which sources ChatGPT cites, that is a different job, covered in our ${link('https://www.nakama.in/journal/best-ai-visibility-tools', 'roundup of AI visibility tools')}. Whatever you buy, ask how it counts a ChatGPT click with no referrer, and how many prompt runs sit behind each visibility number.</p>
