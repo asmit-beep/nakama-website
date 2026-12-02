@@ -119,7 +119,7 @@ export const FIT_NO = 'Not a fit';
 export const FIT_NO_ITEMS = [
  'Anyone who wants a guaranteed rank or an instant score',
  'Buyers looking for a single blended visibility number',
- 'Local, hotel and ecommerce stores outside SaaS',
+ 'Local and hotel businesses outside SaaS',
 ] as const;
 
 export const PRICE_H2 = 'AI visibility audit pricing';

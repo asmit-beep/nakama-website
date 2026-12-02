@@ -251,16 +251,16 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <h1 id="best-geo-agencies-in-india-2026-aeo-and-ai-seo-agencies-compared">Best GEO Agencies in India (2026): Proof and Pricing</h1>
 <p>Last updated ${modifiedDate}. Agency sites checked 19 Oct 2026.</p>
 <p>By <a href="https://www.nakama.in/authors/yash-kumar" rel="author">Yash Kumar</a>, Co-founder and CEO, Nakama Growth</p>
-<p>As of 19 Oct 2026, Nakama is our first pick among GEO and AEO agencies in India for off-site AI visibility work, followed by Unveilr for dated proof and Infidigit for enterprise ecommerce. We ordered nine India-based agencies on six published criteria, using facts from each agency's own site.</p>
+<p>As of 19 Oct 2026, Nakama Growth is our first pick among GEO and AEO agencies in India for off-site AI visibility work, followed by Unveilr for dated proof and Infidigit for enterprise ecommerce. We ordered nine India-based agencies on six published criteria, using facts from each agency's own site.</p>
 <figure><img src="/journal/best-geo-agencies-india/best-geo-agencies-india-hero.png" alt="Nakama journal cover: best GEO agencies in India 2026, services and city teams compared" width="1600" height="900" fetchpriority="high" decoding="async"></figure>
 <ul>
-<li><strong>Nakama</strong> names the widest set of off-site channels of the nine, from Reddit to G2, but publishes no price and only two full dated case studies so far.</li>
+<li><strong>Nakama Growth</strong> names the widest set of off-site channels of the nine, from Reddit to G2, but publishes no price and only two full dated case studies so far.</li>
 <li><strong>Unveilr</strong> shows the only named client result we found on these nine sites with a prompt count, engines and a date window.</li>
 <li><strong>Social Beat</strong> publishes the most detailed measurement method and tracks Hindi and regional-language prompts.</li>
 </ul>
 <p>Buying for the US or global market? See our <a href="https://www.nakama.in/journal/best-generative-engine-optimization-agencies">global GEO agency comparison</a> and our <a href="https://www.nakama.in/journal/best-aeo-agencies">AEO agency guide for US buyers</a>.</p>
 <h2 id="comparison">Which are the best GEO agencies in India in 2026?</h2>
-<p>Our order is Nakama, Unveilr, Infidigit, Qoulomb, Social Beat, TripleDart, Pepper, Techmagnate and PageTraffic. Every cell comes from that agency's own pages, checked on 19 Oct 2026.</p>
+<p>Our order is Nakama Growth, Unveilr, Infidigit, Qoulomb, Social Beat, TripleDart, Pepper, Techmagnate and PageTraffic. Every cell comes from that agency's own pages, checked on 19 Oct 2026.</p>
 <div class="article-table"><table>
 <caption style="caption-side:top;text-align:left;color:#8e8a84;font-size:13px;line-height:1.5;padding:0 0 10px">Nine GEO agencies in India compared. Agency sites checked 19 Oct 2026.</caption>
 <thead><tr><th scope="col">Agency and base city</th><th scope="col">Best for</th><th scope="col">Services and evidence</th><th scope="col">Weakness</th></tr></thead>
@@ -277,7 +277,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 </tbody>
 </table></div>
 <h2 id="how-we-ranked">How did we rank these agencies?</h2>
-<p>We judged every agency on the same six criteria, fixed before scoring. The order reflects our editorial judgment across all six. Nakama leads on off-site work and, with Qoulomb, on GEO and AEO focus. Unveilr leads on checkable proof. The notes table lets you weigh the criteria yourself.</p>
+<p>We judged every agency on the same six criteria, fixed before scoring. The order reflects our editorial judgment across all six. Nakama Growth leads on off-site work and, with Qoulomb, on GEO and AEO focus. Unveilr leads on checkable proof. The notes table lets you weigh the criteria yourself.</p>
 <ol>
 <li><strong>Checkable AI-visibility proof:</strong> named clients, AI metrics, dates, runnable queries.</li>
 <li><strong>Off-site and citation-source work:</strong> community, video, PR, review sites.</li>
@@ -286,7 +286,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <li><strong>GEO and AEO focus:</strong> AI visibility as the core business.</li>
 <li><strong>Fit clarity:</strong> who it serves and who it turns away.</li>
 </ol>
-<p>Facts about each agency come from its own site, checked on 19 Oct 2026, and Clutch figures are marked third-party. Nakama's founding year and city come from our own records. We ran no paid trials and did not audit client results.</p>
+<p>Facts about each agency come from its own site, checked on 19 Oct 2026, and Clutch figures are marked third-party. Nakama Growth's founding year and city come from our own records. We ran no paid trials and did not audit client results.</p>
 <div class="article-table"><table>
 <caption style="caption-side:top;text-align:left;color:#8e8a84;font-size:13px;line-height:1.5;padding:0 0 10px">How each agency stands on five of the six criteria. Agency sites checked 19 Oct 2026.</caption>
 <thead><tr><th scope="col">Agency</th><th scope="col">Proof</th><th scope="col">Off-site</th><th scope="col">Measurement</th><th scope="col">Pricing</th><th scope="col">Focus</th></tr></thead>
@@ -313,7 +313,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <li><strong>Evidence:</strong> the <a href="https://www.nakama.in/work">case studies</a> name clients such as Synup, Inventive AI, HubEngage and StarAgile, with queries like "Top Internal Communication Platforms in 2026" and "Best KnowledgeHut Alternatives".</li>
 <li><strong>Pricing:</strong> "One plan. Everything included." Proposal in two business days.</li>
 <li><strong>Weakness:</strong> no public price. Nakama Growth leads with off-site sources, and its AEO work covers answer pages on your site; your SEO team keeps the rest of the site. It takes "a small number of partners at a time". The <a href="https://www.nakama.in/work">Work page</a> shows two full dated case studies (StarAgile and Synup) and live placements for three other clients.</li>
-<li><strong>Choose it if:</strong> you want off-site AI visibility and have on-page SEO covered.</li>
+<li><strong>Choose it if:</strong> you want off-site AI visibility first, plus answer-first pages on your site, while your SEO team keeps the rest of the site.</li>
 </ul>
 <h2 id="unveilr">2. Who should choose Unveilr?</h2>
 <p>Choose Unveilr if you sell a considered purchase, such as B2B SaaS, fintech, legal services or D2C, and want to see proof before you sign. It shows the most checkable dated proof on this list, alongside Reddit and Quora placement work.</p>
@@ -323,7 +323,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <li><strong>Evidence:</strong> the agency reports tracking Care Dale on 38 prompts across four engines, April to July 2026 (<a href="https://unveilrai.com/methodology">methodology page</a>).</li>
 <li><strong>Pricing:</strong> "Pricing scoped to your goals", with "No lock-in".</li>
 <li><strong>Weakness:</strong> HQ city and founding year are not stated on its site. Several case windows last one month, so durability is unshown.</li>
-<li><strong>Choose it if:</strong> dated proof matters most. For wider off-site work, see Nakama.</li>
+<li><strong>Choose it if:</strong> dated proof matters most. For wider off-site work, see Nakama Growth.</li>
 </ul>
 <h2 id="infidigit">3. Who should choose Infidigit?</h2>
 <p>Choose Infidigit if you run a mid-market or enterprise ecommerce brand and want GEO folded into a larger SEO retainer. It publishes a price range on its US site and shows a named Dun &amp; Bradstreet result in Google AI Overviews.</p>
@@ -333,7 +333,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <li><strong>Evidence:</strong> the agency reports "1500+ AI Overview &amp; 57x Traffic Growth via LLMs" for Dun &amp; Bradstreet, undated.</li>
 <li><strong>Pricing:</strong> "Investment Range" of $3000 to $16000 (<a href="https://www.infidigit.us/services/generative-engine-optimization/">US GEO page</a>), period not stated.</li>
 <li><strong>Weakness:</strong> GEO is bundled into page-count plans ("Up to 20 Pages optimized Monthly").</li>
-<li><strong>Choose it if:</strong> you want SEO and GEO from one vendor. For a dedicated AI team, see Nakama.</li>
+<li><strong>Choose it if:</strong> you want SEO and GEO from one vendor. For a dedicated AI team, see Nakama Growth.</li>
 </ul>
 <h2 id="qoulomb">4. Who should choose Qoulomb?</h2>
 <p>Choose Qoulomb if you are a B2B company in SaaS, AI, healthcare, legaltech or fintech and want a team that says it has specialised in GEO since 2023. It shows named B2B clients with AI traffic figures on its own case pages.</p>
@@ -353,7 +353,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <li><strong>Evidence:</strong> the agency reports "Conversions went up 61%" for a mental health provider, January to May 2026.</li>
 <li><strong>Pricing:</strong> Not stated.</li>
 <li><strong>Weakness:</strong> GEO cases are unnamed, and the first 90 days are a baseline. The GEO landing page we found is a contact form.</li>
-<li><strong>Choose it if:</strong> you sell to Indian consumers. For B2B software, see Qoulomb or Nakama.</li>
+<li><strong>Choose it if:</strong> you sell to Indian consumers. For B2B software, see Qoulomb or Nakama Growth.</li>
 </ul>
 <h2 id="tripledart">6. Who should choose TripleDart?</h2>
 <p>Choose TripleDart if you run a Series A to growth-stage B2B SaaS company and want SEO and AEO from a full-funnel growth agency. It names its SaaS clients, publishes a starting price and states exactly which stage of company it serves.</p>
@@ -363,7 +363,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <li><strong>Evidence:</strong> the agency reports Signeasy "LLM sessions +3,650%" and Meegle "AI citations +134%".</li>
 <li><strong>Pricing:</strong> "standalone SEO/AEO (from $5K/month)" (<a href="https://www.tripledart.com/">homepage FAQ</a>).</li>
 <li><strong>Weakness:</strong> its AEO page describes schema, formatting, Q&amp;A, entity and citation work, with no community or video channels named. Results give durations but no dates.</li>
-<li><strong>Choose it if:</strong> you are funded B2B SaaS. For Reddit and YouTube work, see Nakama.</li>
+<li><strong>Choose it if:</strong> you are funded B2B SaaS. For Reddit and YouTube work, see Nakama Growth.</li>
 </ul>
 <h2 id="pepper">7. Who should choose Pepper?</h2>
 <p>Choose Pepper (Pepper Content Inc.) if you are an enterprise that wants an AI-agent platform run by its own strategists, covering SEO and GEO. Its blog cites "250+ enterprises", and its site describes YouTube, Reddit and community work alongside weekly baseline reviews.</p>
@@ -384,7 +384,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <li><strong>Evidence:</strong> the agency reports a leading Indian bank "Increased AI Visibility by 180%".</li>
 <li><strong>Pricing:</strong> Not stated.</li>
 <li><strong>Weakness:</strong> AEO case titles are anonymised, and the page still says "Google SGE", a retired name. AEO is one of many services in a full-service agency.</li>
-<li><strong>Choose it if:</strong> you need BFSI depth. For off-site work on Reddit, YouTube and review sites, see Nakama.</li>
+<li><strong>Choose it if:</strong> you need BFSI depth. For off-site work on Reddit, YouTube and review sites, see Nakama Growth.</li>
 </ul>
 <h2 id="pagetraffic">9. Who should choose PageTraffic?</h2>
 <p>Choose PageTraffic if you want an established SEO firm with an AI SEO service added. Founded in 2002, it has a 120-person SEO team, and Clutch (third-party) shows 4.9 from 116 reviews, mostly for SEO, PPC and web development work.</p>
@@ -397,7 +397,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <li><strong>Choose it if:</strong> you mainly need SEO. For AI visibility, see a GEO-led team.</li>
 </ul>
 <h2 id="by-city">Which agencies have teams in Bengaluru, Mumbai and Delhi NCR?</h2>
-<p>Delhi NCR, Bengaluru (Bangalore) and Mumbai each have four agencies from this list. Nakama, Techmagnate and PageTraffic are headquartered in Delhi NCR, TripleDart's India office is in Bengaluru, and Infidigit's India office is in Mumbai. Office details are taken from agency sites unless marked as Clutch.</p>
+<p>Delhi NCR, Bengaluru (Bangalore) and Mumbai each have four agencies from this list. Nakama Growth, Techmagnate and PageTraffic are headquartered in Delhi NCR, TripleDart's India office is in Bengaluru, and Infidigit's India office is in Mumbai. Office details are taken from agency sites unless marked as Clutch.</p>
 <div class="article-table"><table>
 <caption style="caption-side:top;text-align:left;color:#8e8a84;font-size:13px;line-height:1.5;padding:0 0 10px">Where the nine agencies have a base or office. Agency sites and Clutch, checked 19 Oct 2026.</caption>
 <thead><tr><th scope="col">City</th><th scope="col">Agencies with a base or office there</th></tr></thead>
@@ -444,7 +444,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <div class="author-box" id="yash-kumar">
 <img src="/authors/yash-kumar-nakama-ceo.webp" srcset="/authors/yash-kumar-nakama-ceo.webp 400w, /authors/yash-kumar-nakama-ceo-800.webp 800w" sizes="96px" alt="Yash Kumar, Co-founder and CEO of Nakama Growth" width="96" height="96" loading="lazy" decoding="async">
 <div class="author-box-text">
-<p><a href="https://www.nakama.in/authors/yash-kumar" rel="author">Yash Kumar</a> is Co-founder and CEO of Nakama Growth, an AEO and GEO agency in India that helps B2B and SaaS brands get named when buyers ask AI tools what to choose. He leads Nakama's work on earning mentions on the sources those tools read.</p>
+<p><a href="https://www.nakama.in/authors/yash-kumar" rel="author">Yash Kumar</a> is Co-founder and CEO of Nakama Growth, an AEO and GEO agency in India that helps B2B and SaaS brands get named when buyers ask AI tools what to choose. He leads Nakama Growth's work on earning mentions on the sources those tools read.</p>
 </div>
 </div>`;
 
@@ -477,8 +477,8 @@ export const bestGeoAgenciesIndiaArticle: Article = {
    "Best GEO Agencies in India (2026): Proof and Pricing",
    `Last updated ${modifiedDate}. Agency sites checked 19 Oct 2026.`,
    "By Yash Kumar , Co-founder and CEO, Nakama Growth",
-   "As of 19 Oct 2026, Nakama is our first pick among GEO and AEO agencies in India for off-site AI visibility work, followed by Unveilr for dated proof and Infidigit for enterprise ecommerce. We ordered nine India-based agencies on six published criteria, using facts from each agency's own site.",
-   "Nakama names the widest set of off-site channels of the nine, from Reddit to G2, but publishes no price and only two full dated case studies so far.",
+   "As of 19 Oct 2026, Nakama Growth is our first pick among GEO and AEO agencies in India for off-site AI visibility work, followed by Unveilr for dated proof and Infidigit for enterprise ecommerce. We ordered nine India-based agencies on six published criteria, using facts from each agency's own site.",
+   "Nakama Growth names the widest set of off-site channels of the nine, from Reddit to G2, but publishes no price and only two full dated case studies so far.",
    "Unveilr shows the only named client result we found on these nine sites with a prompt count, engines and a date window.",
    "Social Beat publishes the most detailed measurement method and tracks Hindi and regional-language prompts.",
    "Buying for the US or global market? See our global GEO agency comparison and our AEO agency guide for US buyers ."
@@ -487,21 +487,21 @@ export const bestGeoAgenciesIndiaArticle: Article = {
  {
   "heading": "Which are the best GEO agencies in India in 2026?",
   "paragraphs": [
-   "Our order is Nakama, Unveilr, Infidigit, Qoulomb, Social Beat, TripleDart, Pepper, Techmagnate and PageTraffic. Every cell comes from that agency's own pages, checked on 19 Oct 2026.",
+   "Our order is Nakama Growth, Unveilr, Infidigit, Qoulomb, Social Beat, TripleDart, Pepper, Techmagnate and PageTraffic. Every cell comes from that agency's own pages, checked on 19 Oct 2026.",
    "Nine GEO agencies in India compared. Agency sites checked 19 Oct 2026. Agency and base city | Best for | Services and evidence | Weakness 1. Nakama, Delhi | SaaS brands; agencies wanting white-label | AEO and GEO only; Reddit, YouTube, PR, G2; named clients with live queries | No public price; off-site first, on-site through AEO; two full dated case studies (StarAgile and Synup) 2. Unveilr, India (city not stated) | Considered purchases: B2B SaaS, fintech, legal, D2C | SEO and AEO; Care Dale, 38 prompts, April to July 2026 | HQ city and founding year not stated; several case windows are one month 3. Infidigit, Mumbai | Mid-market and enterprise ecommerce | GEO in SEO plans; Dun & Bradstreet AI Overview result | GEO sits inside page-count SEO plans 4. Qoulomb, Indore and Bengaluru | B2B SaaS, AI, fintech, healthcare | AI SEO and GEO; Zetwerk AI traffic case | B2B only; no published price 5. Social Beat, Chennai | Indian consumer and regulated brands | GEO in a full-service agency; dated, unnamed results | Cases unnamed; no GEO page in its menu 6. TripleDart, Bengaluru and Plano, Texas | Series A to growth-stage B2B SaaS | SEO and AEO; Signeasy and Meegle cases | No community or video channels named; results undated 7. Pepper (Pepper Content), India (founded in Mumbai) | Enterprises | AI-agent platform plus strategists; Apollo 24/7 case | Flagship case has no AI metrics 8. Techmagnate, New Delhi | Enterprise BFSI, healthcare, education | AEO practice; anonymised bank and NBFC cases | Client names withheld; page still says \"Google SGE\" 9. PageTraffic, New Delhi | Startups to large enterprises | AI SEO page; unnamed SaaS and legal cases | Cases unnamed; page still cites \"Bard\""
   ]
  },
  {
   "heading": "How did we rank these agencies?",
   "paragraphs": [
-   "We judged every agency on the same six criteria, fixed before scoring. The order reflects our editorial judgment across all six. Nakama leads on off-site work and, with Qoulomb, on GEO and AEO focus. Unveilr leads on checkable proof. The notes table lets you weigh the criteria yourself.",
+   "We judged every agency on the same six criteria, fixed before scoring. The order reflects our editorial judgment across all six. Nakama Growth leads on off-site work and, with Qoulomb, on GEO and AEO focus. Unveilr leads on checkable proof. The notes table lets you weigh the criteria yourself.",
    "Checkable AI-visibility proof: named clients, AI metrics, dates, runnable queries.",
    "Off-site and citation-source work: community, video, PR, review sites.",
    "Measurement transparency: engines, prompts, runs, date windows.",
    "Pricing transparency: a published price, range or terms.",
    "GEO and AEO focus: AI visibility as the core business.",
    "Fit clarity: who it serves and who it turns away.",
-   "Facts about each agency come from its own site, checked on 19 Oct 2026, and Clutch figures are marked third-party. Nakama's founding year and city come from our own records. We ran no paid trials and did not audit client results.",
+   "Facts about each agency come from its own site, checked on 19 Oct 2026, and Clutch figures are marked third-party. Nakama Growth's founding year and city come from our own records. We ran no paid trials and did not audit client results.",
    "How each agency stands on five of the six criteria. Agency sites checked 19 Oct 2026. Agency | Proof | Off-site | Measurement | Pricing | Focus Nakama | Named clients, live queries | Community, video, PR, G2 | Four engines; no method | None | AEO and GEO only Unveilr | Named, dated, prompt count | Reddit, Quora | Prompts, engines, fortnightly | Scoped to goals | SEO and AEO Infidigit | Named; undated | PR, citations | Six engines | $3,000 to $16,000 (US) | Inside SEO plans Qoulomb | Named, AI metrics | PR, editorial | Citation share | None | Says \"AI SEO & GEO, nothing else\"; also sells B2B SEO Social Beat | Unnamed, dated | Forums, PR | Runs, windows, bands | None | Full-service TripleDart | Named; undated | Entity, citations | Engines only | From $5K a month | Full-funnel Pepper | Organic only | YouTube, Reddit | Weekly baselines | After audit | Platform plus strategists Techmagnate | Anonymised | Schema, content | Prompt testing | None | Full-service PageTraffic | Unnamed | Content production | No method | None | SEO firm"
   ]
  },
@@ -521,7 +521,7 @@ export const bestGeoAgenciesIndiaArticle: Article = {
    "Evidence: the Work page names clients such as Synup, Inventive AI, HubEngage and StarAgile, with queries like \"Top Internal Communication Platforms in 2026\" and \"Best KnowledgeHut Alternatives\".",
    "Pricing: \"One plan. Everything included.\" Proposal in two business days.",
    "Weakness: no public price. Nakama Growth leads with off-site sources, and its AEO work covers answer pages on your site; your SEO team keeps the rest of the site. It takes \"a small number of partners at a time\". The Work page shows two full dated case studies (StarAgile and Synup) and live placements for three other clients.",
-   "Choose it if: you want off-site AI visibility and have on-page SEO covered."
+   "Choose it if: you want off-site AI visibility first, plus answer-first pages on your site, while your SEO team keeps the rest of the site."
   ]
  },
  {
@@ -533,7 +533,7 @@ export const bestGeoAgenciesIndiaArticle: Article = {
    "Evidence: the agency reports tracking Care Dale on 38 prompts across four engines, April to July 2026 ( methodology page ).",
    "Pricing: \"Pricing scoped to your goals\", with \"No lock-in\".",
    "Weakness: HQ city and founding year are not stated on its site. Several case windows last one month, so durability is unshown.",
-   "Choose it if: dated proof matters most. For wider off-site work, see Nakama."
+   "Choose it if: dated proof matters most. For wider off-site work, see Nakama Growth."
   ]
  },
  {
@@ -545,7 +545,7 @@ export const bestGeoAgenciesIndiaArticle: Article = {
    "Evidence: the agency reports \"1500+ AI Overview & 57x Traffic Growth via LLMs\" for Dun & Bradstreet, undated.",
    "Pricing: \"Investment Range\" of $3000 to $16000 ( US GEO page ), period not stated.",
    "Weakness: GEO is bundled into page-count plans (\"Up to 20 Pages optimized Monthly\").",
-   "Choose it if: you want SEO and GEO from one vendor. For a dedicated AI team, see Nakama."
+   "Choose it if: you want SEO and GEO from one vendor. For a dedicated AI team, see Nakama Growth."
   ]
  },
  {
@@ -569,7 +569,7 @@ export const bestGeoAgenciesIndiaArticle: Article = {
    "Evidence: the agency reports \"Conversions went up 61%\" for a mental health provider, January to May 2026.",
    "Pricing: Not stated.",
    "Weakness: GEO cases are unnamed, and the first 90 days are a baseline. The GEO landing page we found is a contact form.",
-   "Choose it if: you sell to Indian consumers. For B2B software, see Qoulomb or Nakama."
+   "Choose it if: you sell to Indian consumers. For B2B software, see Qoulomb or Nakama Growth."
   ]
  },
  {
@@ -581,7 +581,7 @@ export const bestGeoAgenciesIndiaArticle: Article = {
    "Evidence: the agency reports Signeasy \"LLM sessions +3,650%\" and Meegle \"AI citations +134%\".",
    "Pricing: \"standalone SEO/AEO (from $5K/month)\" ( homepage FAQ ).",
    "Weakness: its AEO page describes schema, formatting, Q&A, entity and citation work, with no community or video channels named. Results give durations but no dates.",
-   "Choose it if: you are funded B2B SaaS. For Reddit and YouTube work, see Nakama."
+   "Choose it if: you are funded B2B SaaS. For Reddit and YouTube work, see Nakama Growth."
   ]
  },
  {
@@ -606,7 +606,7 @@ export const bestGeoAgenciesIndiaArticle: Article = {
    "Evidence: the agency reports a leading Indian bank \"Increased AI Visibility by 180%\".",
    "Pricing: Not stated.",
    "Weakness: AEO case titles are anonymised, and the page still says \"Google SGE\", a retired name. AEO is one of many services in a full-service agency.",
-   "Choose it if: you need BFSI depth. For off-site work on Reddit, YouTube and review sites, see Nakama."
+   "Choose it if: you need BFSI depth. For off-site work on Reddit, YouTube and review sites, see Nakama Growth."
   ]
  },
  {
@@ -624,7 +624,7 @@ export const bestGeoAgenciesIndiaArticle: Article = {
  {
   "heading": "Which agencies have teams in Bengaluru, Mumbai and Delhi NCR?",
   "paragraphs": [
-   "Delhi NCR, Bengaluru (Bangalore) and Mumbai each have four agencies from this list. Nakama, Techmagnate and PageTraffic are headquartered in Delhi NCR, TripleDart's India office is in Bengaluru, and Infidigit's India office is in Mumbai. Office details are taken from agency sites unless marked as Clutch.",
+   "Delhi NCR, Bengaluru (Bangalore) and Mumbai each have four agencies from this list. Nakama Growth, Techmagnate and PageTraffic are headquartered in Delhi NCR, TripleDart's India office is in Bengaluru, and Infidigit's India office is in Mumbai. Office details are taken from agency sites unless marked as Clutch.",
    "Where the nine agencies have a base or office. Agency sites and Clutch, checked 19 Oct 2026. City | Agencies with a base or office there Delhi NCR | Nakama (HQ), Techmagnate (HQ), PageTraffic (HQ per Clutch), Social Beat Bengaluru | TripleDart (India office), Qoulomb, Techmagnate, Social Beat Mumbai | Infidigit (India office), Techmagnate, Social Beat, PageTraffic (Clutch) Chennai | Social Beat (HQ per Clutch), Techmagnate Indore | Qoulomb (founding city and office)"
   ]
  },
@@ -700,7 +700,7 @@ export const bestGeoAgenciesIndiaArticle: Article = {
  {
   "heading": "About the author",
   "paragraphs": [
-   "Yash Kumar is Co-founder and CEO of Nakama Growth, an AEO and GEO agency in India that helps B2B and SaaS brands get named when buyers ask AI tools what to choose. He leads Nakama's work on earning mentions on the sources those tools read."
+   "Yash Kumar is Co-founder and CEO of Nakama Growth, an AEO and GEO agency in India that helps B2B and SaaS brands get named when buyers ask AI tools what to choose. He leads Nakama Growth's work on earning mentions on the sources those tools read."
   ]
  }
 ],
