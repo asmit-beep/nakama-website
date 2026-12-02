@@ -498,7 +498,7 @@ ${h2('How do you test whether GEO is working in 90 days?')}
 <li>Hold back 10 of the 30 as a holdout group. Ship no work against them, so you have a comparison on day 90. The other 20 are your covered prompts.</li>
 <li>Run all 30 on the engines your buyers use, at least three times each, and record named first, named, cited only or absent for every run.</li>
 <li>Record branded search impressions in Google Search Console and Direct sessions in GA4 for the same period. A buyer who meets you in an AI answer can come back that way, and GA4 will not credit that visit to AI.</li>
-<li>Add a free-text "how did you hear about us" field to demo and sign-up forms, and set up an AI referrer view in GA4.</li>
+<li>Add a free-text "how did you hear about us" field to demo and sign-up forms, and <a href="https://www.nakama.in/journal/track-ai-referral-traffic-ga4">track AI referral traffic in GA4</a>.</li>
 <li>Set your break-even number from the formula above.</li>
 </ul>
 <p><strong>Days 15 to 75: ship</strong></p>
