@@ -32,6 +32,7 @@ export const metadata: Metadata = {
 
 /** Same ship instant as the StarAgile case study. Both pages went live together. */
 const SHIPPED_AT = '2026-12-02T00:17:57+05:30';
+const PUBLISHED_AT = '2026-11-26T04:55:00+05:30';
 
 const collectionLd = {
   '@context': 'https://schema.org',
@@ -40,7 +41,7 @@ const collectionLd = {
   url: abs(SLUG),
   name: 'Case studies',
   isPartOf: {'@id': abs('/#website')},
-  datePublished: SHIPPED_AT,
+  datePublished: PUBLISHED_AT,
   dateModified: SHIPPED_AT,
   publisher: {'@id': abs('/#organization')},
   mainEntity: {
