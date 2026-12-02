@@ -1,3 +1,4 @@
+import {trackAiReferralTrafficGa4Article} from './track-ai-referral-traffic-ga4';
 import {agenticSearchOptimizationArticle} from './agentic-search-optimization';
 import {isGeoWorthItArticle} from './is-geo-worth-it';
 import {nogoodAlternativesArticle} from './nogood-alternatives';
@@ -62,6 +63,7 @@ export type Article={
  coverImage?:{src:string,width:number,height:number,alt?:string},
 };
 export const articles:Article[]=[
+ trackAiReferralTrafficGa4Article,
  agenticSearchOptimizationArticle,
  howToGetCitedByClaudeArticle,
  isGeoWorthItArticle,
