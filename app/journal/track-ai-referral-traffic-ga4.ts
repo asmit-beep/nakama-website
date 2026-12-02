@@ -152,7 +152,7 @@ const h2 = (text: string) => `<h2 id="${faqId(text)}">${text}</h2>`;
 const h3 = (text: string) => `<h3 id="${faqId(text)}">${text}</h3>`;
 const link = (href: string, text: string) => `<a href="${href}">${text}</a>`;
 const code = (text: string) => `<code>${text.replace(/&/g, '&amp;').replace(/</g, '&lt;')}</code>`;
-const pre = (text: string) => `<pre><code>${text.replace(/&/g, '&amp;').replace(/</g, '&lt;')}</code></pre>`;
+const pre = (text: string) => `<pre style="display:block;max-width:100%;overflow-x:auto;white-space:pre;box-sizing:border-box"><code>${text.replace(/&/g, '&amp;').replace(/</g, '&lt;')}</code></pre>`;
 const ul = (items: string[]) => `<ul>${items.map(item => `<li>${item}</li>`).join('')}</ul>`;
 const ol = (items: string[]) => `<ol>${items.map(item => `<li>${item}</li>`).join('')}</ol>`;
 const table = (headers: string[], rows: string[][]) =>
@@ -199,7 +199,7 @@ const band = journalCta({
 const authorBox = `<div class="author-box" id="yash-kumar"><img src="/authors/yash-kumar-nakama-ceo.webp" srcset="/authors/yash-kumar-nakama-ceo.webp 400w, /authors/yash-kumar-nakama-ceo-800.webp 800w" sizes="96px" alt="Yash Kumar, Co-founder and CEO of Nakama Growth" width="96" height="96" loading="lazy" decoding="async"><div class="author-box-text"><p><a href="${AUTHOR_URL}" rel="author">Yash Kumar</a> is Co-founder and CEO of Nakama Growth, an AI visibility agency that helps SaaS, AI and software brands get named when buyers ask ChatGPT, Perplexity, Gemini and Google AI Overviews what to choose. He leads Nakama Growth's work on earning mentions on the sources those tools read.</p></div></div>`;
 
 const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol style="list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;padding:0;margin:0 0 1.25rem;font-size:.9rem"><li><a href="https://www.nakama.in/">Home</a></li><li aria-hidden="true">/</li><li><a href="https://www.nakama.in/resources">Resources</a></li><li aria-hidden="true">/</li><li aria-current="page">${H1}</li></ol></nav>
-<h1 id="${faqId(H1)}">${H1}</h1>
+<h1 id="${faqId(H1)}" class="article-h1-wide">${H1}</h1>
 <p>Updated ${modifiedDate}</p>
 <p>By <a href="${AUTHOR_URL}" rel="author">Yash Kumar</a>, Co-founder and CEO, Nakama Growth</p>
 ${figure(`${SLUG}-cover`, COVER_ALT, 1920, 1080, true)}
