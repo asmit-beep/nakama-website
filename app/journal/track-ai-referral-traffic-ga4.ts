@@ -153,7 +153,8 @@ const h2 = (text: string) => `<h2 id="${faqId(text)}">${text}</h2>`;
 const h3 = (text: string) => `<h3 id="${faqId(text)}">${text}</h3>`;
 const link = (href: string, text: string) => `<a href="${href}">${text}</a>`;
 const code = (text: string) => `<code>${text.replace(/&/g, '&amp;').replace(/</g, '&lt;')}</code>`;
-const pre = (text: string) => `<pre class="${styles.regex}" style="display:block;max-width:100%;box-sizing:border-box;margin:22px 0;padding:16px 20px;white-space:pre-wrap;word-break:break-all;overflow-wrap:anywhere;overflow-x:visible;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.12);border-radius:16px;color:#c9c8cf;font-size:20px;line-height:1.45"><code style="white-space:inherit;word-break:inherit;overflow-wrap:inherit">${text.replace(/&/g, '&amp;').replace(/</g, '&lt;')}</code></pre>`;
+const attr = (value: string) => value.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+const pre = (text: string, label: string) => `<pre class="${styles.regex}" data-regex="${attr(text)}" data-regex-label="${attr(label)}" style="display:block;max-width:100%;box-sizing:border-box;margin:22px 0;white-space:pre-wrap;word-break:break-all;overflow-wrap:anywhere;overflow-x:visible;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.12);border-radius:16px;color:#c9c8cf;font-size:20px;line-height:1.45"><code style="white-space:inherit;word-break:inherit;overflow-wrap:inherit">${text.replace(/&/g, '&amp;').replace(/</g, '&lt;')}</code></pre>`;
 const ul = (items: string[]) => `<ul>${items.map(item => `<li>${item}</li>`).join('')}</ul>`;
 const ol = (items: string[]) => `<ol>${items.map(item => `<li>${item}</li>`).join('')}</ol>`;
 const table = (headers: string[], rows: string[][]) =>
@@ -270,7 +271,7 @@ ${ul([
 ])}
 ${h2('The regex: copy, paste and test it')}
 <p>Paste this into a channel condition set to <strong>Source matches regex</strong>:</p>
-${pre(REGEX)}
+${pre(REGEX, 'Copy regex: all AI sources')}
 <p>How it works:</p>
 ${ul([
  `<strong>Whole-value match.</strong> GA4 regex is full match by default, so a pattern matches the entire Source value unless you add ${code('.*')} (${link('https://support.google.com/analytics/answer/1034324?hl=en', "Google's regex help")}). The ${code('^')} and ${code('$')} make that explicit.`,
@@ -307,7 +308,7 @@ ${ol([
 ${figure(`${SLUG}-channel-group`, CHANNEL_ALT, 1200, 675)}
 ${h2('How to track ChatGPT traffic in GA4')}
 <p>To track ChatGPT traffic in GA4, give ChatGPT a channel of its own above your general AI channel. ChatGPT is the assistant whose link tagging OpenAI has documented, with utm_source=chatgpt.com, so a dedicated rule is worth the two minutes. Add a second channel above your AI assistants channel using this pattern:</p>
-${pre(CHATGPT_REGEX)}
+${pre(CHATGPT_REGEX, 'Copy regex: ChatGPT')}
 <p>Name it <strong>AI: ChatGPT</strong>, set it as <strong>Source matches regex</strong>, and move it to the very top. The broader AI assistants channel then holds everything else.</p>
 ${h3('What does utm_source=chatgpt.com mean?')}
 <p>The UTM source ChatGPT adds to its links is utm_source=chatgpt.com. It means the visit came through a link that ChatGPT handed out. OpenAI's own page documenting the tag has since moved, so treat the tag as documented in October 2026 and observed since, not as guaranteed.</p>
