@@ -4,6 +4,7 @@ export const SITE_URL=(process.env.NEXT_PUBLIC_SITE_URL||'https://www.nakama.in'
 export const SITE_NAME='Nakama Growth';
 export const SITE_TAGLINE='Be the brand they already know.';
 export const SITE_DESCRIPTION='Nakama gets brands named in AI answers. We earn the off-site sources ChatGPT, Perplexity, Gemini and Google AI Overviews rely on: Reddit, YouTube, LinkedIn, Quora, editorial and review sites.';
+export const ORGANIZATION_DESCRIPTION='Nakama Growth is a GEO and AEO agency for SaaS, tech and AI companies. We get brands named and cited in ChatGPT, Perplexity, Gemini and Google AI Overviews by earning the sources those answers rely on, and by making clients’ own pages answer buyer questions directly.';
 export const CONTACT_EMAIL='contact@nakama.in';
 export const abs=(path='/')=>`${SITE_URL}${path.startsWith('/')?path:`/${path}`}`;
 
@@ -34,7 +35,7 @@ export const organizationLd={
  image:abs('/opengraph-image.png'),
  sameAs:['https://www.linkedin.com/company/nakama-growth/','https://www.instagram.com/nakama.growth/','https://www.youtube.com/@nakamagrowth','https://x.com/Nakamagrowth'],
  email:CONTACT_EMAIL,
- description:SITE_DESCRIPTION,
+ description:ORGANIZATION_DESCRIPTION,
 hasOfferCatalog:{'@type':'OfferCatalog',name:'Nakama Growth plan',itemListElement:[
   {name:'Generative engine optimization (GEO)',slug:'/services/geo'},
   {name:'Answer engine optimization (AEO)',slug:'/services/aeo'},
