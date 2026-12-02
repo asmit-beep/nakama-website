@@ -166,6 +166,7 @@ const REGEX = String.raw`^(.*\.)?(chatgpt\.com|chat\.openai\.com|perplexity\.(ai
 const CHATGPT_REGEX = String.raw`^(.*\.)?(chatgpt\.com|chat\.openai\.com)$`;
 
 const TOC = [
+ 'How we checked this guide',
  'What counts as AI referral traffic?',
  'How to identify LLM-referred traffic before you change any settings',
  'Which referrer domains do AI assistants send?',
@@ -182,7 +183,7 @@ const TOC = [
  'Frequently asked questions',
 ];
 
-const faqHtml = FAQS.map(({q, a}) => `${h3(q)}<p>${a}</p>`).join('');
+const faqHtml = FAQS.map(({q, a}) => `<h3 id="faq-${faqId(q)}">${q}</h3><p>${a}</p>`).join('');
 const toc = `<nav class="toc" aria-labelledby="toc-h"><p class="toc-head" id="toc-h">On this page <span>${TOC.length} sections</span></p><ol>${TOC.map(item => `<li><a href="#${faqId(item)}">${item}</a></li>`).join('')}</ol></nav>`;
 
 const band = journalCta({
@@ -198,7 +199,7 @@ const band = journalCta({
  '</a><button type="button" class="nkf-btn" aria-haspopup="dialog">Book a call</button></div></aside>',
 );
 
-const authorBox = `<div class="author-box" id="yash-kumar"><img src="/authors/yash-kumar-nakama-ceo.webp" srcset="/authors/yash-kumar-nakama-ceo.webp 400w, /authors/yash-kumar-nakama-ceo-800.webp 800w" sizes="96px" alt="Yash Kumar, Co-founder and CEO of Nakama Growth" width="96" height="96" loading="lazy" decoding="async"><div class="author-box-text"><p><a href="${AUTHOR_URL}" rel="author">Yash Kumar</a> is Co-founder and CEO of Nakama Growth, an AI visibility agency that helps SaaS, AI and software brands get named when buyers ask ChatGPT, Perplexity, Gemini and Google AI Overviews what to choose. He leads Nakama Growth's work on earning mentions on the sources those tools read.</p></div></div>`;
+const authorBox = `<div class="author-box" id="yash-kumar"><img src="/authors/yash-kumar-nakama-ceo.webp" srcset="/authors/yash-kumar-nakama-ceo.webp 400w, /authors/yash-kumar-nakama-ceo-800.webp 800w" sizes="96px" alt="Yash Kumar, Co-founder and CEO of Nakama Growth." width="96" height="96" loading="lazy" decoding="async"><div class="author-box-text"><p><a href="${AUTHOR_URL}" rel="author">Yash Kumar</a> is Co-founder and CEO of Nakama Growth, an AI visibility agency that helps SaaS, AI and software brands get named when buyers ask ChatGPT, Perplexity, Gemini and Google AI Overviews what to choose. He leads Nakama Growth's work on earning mentions on the sources those tools read.</p></div></div>`;
 
 const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol style="list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;padding:0;margin:0 0 1.25rem;font-size:.9rem"><li><a href="https://www.nakama.in/">Home</a></li><li aria-hidden="true">/</li><li><a href="https://www.nakama.in/resources">Resources</a></li><li aria-hidden="true">/</li><li aria-current="page">${H1}</li></ol></nav>
 <h1 id="${faqId(H1)}" class="article-h1-wide">${H1}</h1>
@@ -206,7 +207,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <p>By <a href="${AUTHOR_URL}" rel="author">Yash Kumar</a>, Co-founder and CEO, Nakama Growth</p>
 ${figure(`${SLUG}-cover`, COVER_ALT, 1920, 1080, true)}
 ${h2('How do you track AI referral traffic in GA4?')}
-<p>How to track AI referral traffic in GA4: add a custom channel group in <strong>Admin &gt; Data display &gt; Channel groups</strong> with a Source regex for ChatGPT, Perplexity, Claude, Gemini and Copilot, placed above Referral so tagged visits are not Unassigned. Nakama Growth treats it as a floor: some clicks are Direct; AI Overviews stay in google / organic in GA4.</p>
+<p>How to track AI referral traffic in GA4: add a custom channel group in <strong>Admin &gt; Data display &gt; Channel groups</strong> with a Source regex for ChatGPT, Perplexity, Claude, Gemini and Copilot, placed above Referral so visits are not Unassigned. Nakama Growth treats it as a floor: some clicks are Direct; AI Overviews stay in google / organic in GA4.</p>
 <p>This is the starting point for tracking AI traffic. The second half of this guide turns that floor into a pipeline report a revenue team will trust: tracked AI as a floor, and tracked plus self-reported AI as a range.</p>
 ${h2('Key takeaways')}
 ${ul([
@@ -217,7 +218,8 @@ ${ul([
  `Every AI number in GA4 is a floor. App browsers, copied links and buyers who come back later by typing your URL show up as Direct or branded search.`,
 ])}
 ${toc}
-<blockquote><p><strong>How we checked this guide</strong></p><p>Every GA4 behavior here comes from the ${link('https://support.google.com/analytics/answer/9756891?hl=en', 'Google Analytics Help Center')}, plus Google's ${link('https://developers.google.com/search/blog/2026/12/the-ai-search-conversation', '1 December 2026 Search Central post')}, each linked where we use it. ChatGPT's link tagging comes from OpenAI's Publisher FAQ in its ${link('https://web.archive.org/web/20261004224023/https://help.openai.com/en/articles/12627856-publishers-and-developers-faq', '4 October 2026 archived copy')}, because the live address now redirects. We tested both regex patterns on 30 Source values, with full matching. Channel definitions are not case sensitive; general GA4 regex is. Everything on this page was checked on the date above.</p></blockquote>
+${h2('How we checked this guide')}
+<blockquote><p>Every GA4 behavior here comes from the ${link('https://support.google.com/analytics/answer/9756891?hl=en', 'Google Analytics Help Center')}, plus Google's ${link('https://developers.google.com/search/blog/2026/12/the-ai-search-conversation', '1 December 2026 Search Central post')}, each linked where we use it. ChatGPT's link tagging comes from OpenAI's Publisher FAQ in its ${link('https://web.archive.org/web/20261004224023/https://help.openai.com/en/articles/12627856-publishers-and-developers-faq', '4 October 2026 archived copy')}, because the live address now redirects. We tested both regex patterns on 30 Source values, with full matching. Channel definitions are not case sensitive; general GA4 regex is. Everything on this page was checked on the date above.</p></blockquote>
 ${h2('What counts as AI referral traffic?')}
 <p>AI referral traffic is a visit that starts when someone clicks a link to your site inside an AI assistant's answer: a ChatGPT citation, a Perplexity source card, a link in Claude, Gemini or Copilot. In GA4 it shows up as a session whose Source is the assistant's domain, such as chatgpt.com or perplexity.ai.</p>
 <p>Three things look similar and are not the same:</p>
