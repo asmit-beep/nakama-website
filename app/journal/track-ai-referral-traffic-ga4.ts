@@ -12,9 +12,9 @@ import styles from './track-ai-referral-traffic-ga4.module.css';
  * While PREVIEW is true the page stays noindex,follow and is omitted from
  * the sitemap, llms.txt, llms-full.txt, RSS, /resources and the author index.
  */
-const PUBLISHED_AT = '2026-12-03T09:00:00+05:30';
-const MODIFIED_AT = '2026-12-03T09:00:00+05:30';
-const PREVIEW = true;
+const PUBLISHED_AT = '2026-12-03T05:59:00+05:30';
+const MODIFIED_AT = '2026-12-03T05:59:00+05:30';
+const PREVIEW = false;
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const dayOf = (iso: string) => iso.slice(0, 10);
