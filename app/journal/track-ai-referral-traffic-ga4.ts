@@ -14,7 +14,7 @@ import styles from './track-ai-referral-traffic-ga4.module.css';
  */
 const PUBLISHED_AT = '2026-12-03T09:00:00+05:30';
 const MODIFIED_AT = '2026-12-03T09:00:00+05:30';
-const PREVIEW = true;
+const PREVIEW = false;
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const dayOf = (iso: string) => iso.slice(0, 10);
