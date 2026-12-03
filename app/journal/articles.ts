@@ -1,3 +1,4 @@
+import {llmsTxtArticle} from './llms-txt';
 import {trackAiReferralTrafficGa4Article} from './track-ai-referral-traffic-ga4';
 import {agenticSearchOptimizationArticle} from './agentic-search-optimization';
 import {isGeoWorthItArticle} from './is-geo-worth-it';
@@ -63,6 +64,7 @@ export type Article={
  coverImage?:{src:string,width:number,height:number,alt?:string},
 };
 export const articles:Article[]=[
+ llmsTxtArticle,
  trackAiReferralTrafficGa4Article,
  agenticSearchOptimizationArticle,
  howToGetCitedByClaudeArticle,
