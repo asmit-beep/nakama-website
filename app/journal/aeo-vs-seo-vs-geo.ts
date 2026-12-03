@@ -363,7 +363,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <li>Your important pages are not indexed, or they cannot show a snippet. No AI feature in Google can use them yet.</li>
 <li>You get little organic traffic for your core terms. Google's AI features draw on its core ranking systems, so ranking well comes first.</li>
 <li>Your queries rarely trigger an AI Overview. Google says AI Overviews show only when they add something to classic results.</li>
-<li>Someone is selling you llms.txt files, special schema or "chunking" as the fix. Google's guide lists llms.txt files and other special markup, and "chunking", as things you can ignore for Google Search. It says structured data is not required for AI search but is still worth keeping for SEO.</li>
+<li>Someone is selling you llms.txt files, special schema or "chunking" as the fix. Google's guide lists llms.txt files and other special markup, and "chunking", as things you can ignore for Google Search. See <a href="https://www.nakama.in/journal/llms-txt">why the file is not a Google AI lever</a>. It says structured data is not required for AI search but is still worth keeping for SEO.</li>
 </ul>
 <p>In these cases, spend the budget on technical SEO, better pages and real authority first.</p>
 </blockquote>
@@ -529,7 +529,7 @@ export const aeoVsSeoVsGeoArticle: Article = {
    "Your important pages are not indexed, or they cannot show a snippet. No AI feature in Google can use them yet.",
    "You get little organic traffic for your core terms. Google's AI features draw on its core ranking systems, so ranking well comes first.",
    "Your queries rarely trigger an AI Overview. Google says AI Overviews show only when they add something to classic results.",
-   "Someone is selling you llms.txt files, special schema or \"chunking\" as the fix. Google's guide lists llms.txt files and other special markup, and \"chunking\", as things you can ignore for Google Search. It says structured data is not required for AI search but is still worth keeping for SEO.",
+   "Someone is selling you llms.txt files, special schema or \"chunking\" as the fix. Google's guide lists llms.txt files and other special markup, and \"chunking\", as things you can ignore for Google Search. See why the file is not a Google AI lever. It says structured data is not required for AI search but is still worth keeping for SEO.",
    "In these cases, spend the budget on technical SEO, better pages and real authority first."
   ]
  },

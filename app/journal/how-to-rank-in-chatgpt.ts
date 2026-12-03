@@ -271,7 +271,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <h2 id="what-does-not-work">What does not work?</h2>
 <p>What does not work for ChatGPT citations, on current evidence, is special AI schema and FAQ blocks added as a citation trick, while llms.txt and mass pages for every query variation have no evidence behind them. Keep schema accurate for the rich results Google still shows.</p>
 <ul>
-<li><strong>llms.txt.</strong> No study we found shows llms.txt affects ChatGPT citations (<a href="https://ahrefs.com/blog/llmstxt-study/">Ahrefs, 15 Jun 2026</a>), and OpenAI's crawler docs list no llms.txt setting.</li>
+<li><strong>llms.txt.</strong> No study we found shows llms.txt affects ChatGPT citations (<a href="https://ahrefs.com/blog/llmstxt-study/">Ahrefs, 15 Jun 2026</a>), and OpenAI's crawler docs list no llms.txt setting. See <a href="https://www.nakama.in/journal/llms-txt">the evidence on whether anyone fetches the file</a>.</li>
 <li><strong>Special AI schema.</strong> Google says its AI features need no special schema.org markup.</li>
 <li><strong>FAQ blocks as a trick.</strong> Across websites FAQ blocks looked like 18.1% more citations; within one website the figure was 3.4% fewer and not significant, because more-cited sites use them more often. Google stopped showing FAQ rich results on 7 May 2026.</li>
 <li><strong>Mass pages for every query variation.</strong> Google says making them mainly to manipulate AI responses violates its scaled content abuse policy.</li>
@@ -429,7 +429,7 @@ export const howToRankInChatgptArticle: Article = {
   "heading": "What does not work?",
   "paragraphs": [
    "What does not work for ChatGPT citations, on current evidence, is special AI schema and FAQ blocks added as a citation trick, while llms.txt and mass pages for every query variation have no evidence behind them. Keep schema accurate for the rich results Google still shows.",
-   "llms.txt. No study we found shows llms.txt affects ChatGPT citations ( Ahrefs, 15 Jun 2026 ), and OpenAI's crawler docs list no llms.txt setting.",
+   "llms.txt. No study we found shows llms.txt affects ChatGPT citations ( Ahrefs, 15 Jun 2026 ), and OpenAI's crawler docs list no llms.txt setting. See the evidence on whether anyone fetches the file.",
    "Special AI schema. Google says its AI features need no special schema.org markup.",
    "FAQ blocks as a trick. Across websites FAQ blocks looked like 18.1% more citations; within one website the figure was 3.4% fewer and not significant, because more-cited sites use them more often. Google stopped showing FAQ rich results on 7 May 2026.",
    "Mass pages for every query variation. Google says making them mainly to manipulate AI responses violates its scaled content abuse policy."

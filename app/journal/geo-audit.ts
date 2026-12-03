@@ -108,7 +108,7 @@ const faqLd = {
    "name": "Do I need special schema or an llms.txt file for AI Overviews?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Google says no. Its guidance rules out AI text files such as llms.txt and special schema for its generative AI features. What you should verify is the Search Console opt-in for Search generative AI features, plus indexed key pages with snippets allowed."
+    "text": "Google says no. Read Google's position on the file. Its guidance rules out AI text files such as llms.txt and special schema for its generative AI features. What you should verify is the Search Console opt-in for Search generative AI features, plus indexed key pages with snippets allowed."
    }
   },
   {
@@ -217,7 +217,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <h3 id="do-i-need-to-block-gptbot-to-protect-my-content">Do I need to block GPTBot to protect my content?</h3>
 <p>That is a policy choice. OpenAI treats GPTBot (training) and OAI-SearchBot (ChatGPT search) as independent settings. Blocking GPTBot while allowing OAI-SearchBot keeps your pages eligible for ChatGPT search.</p>
 <h3 id="do-i-need-special-schema-or-an-llms-txt-file-for-ai-overviews">Do I need special schema or an llms.txt file for AI Overviews?</h3>
-<p>Google says no. Its guidance rules out AI text files such as llms.txt and special schema for its generative AI features. What you should verify is the Search Console opt-in for Search generative AI features, plus indexed key pages with snippets allowed.</p>
+<p>Google says no. Read <a href="https://www.nakama.in/journal/llms-txt">Google's position on the file</a>. Its guidance rules out AI text files such as llms.txt and special schema for its generative AI features. What you should verify is the Search Console opt-in for Search generative AI features, plus indexed key pages with snippets allowed.</p>
 <h3 id="what-tools-help-with-a-geo-audit">What tools help with a GEO audit?</h3>
 <p>A spreadsheet and manual prompt testing are enough for a first audit. Add Google Search Console's Generative AI performance report and Bing Webmaster Tools' AI Performance report for first-party data. Paid AI visibility tools can automate prompt tracking across engines once you know which prompts matter; our best AI visibility tools guide and Peec AI alternatives roundup compare them.</p>
 <h2 id="about-the-author">About the author</h2>
@@ -420,7 +420,7 @@ export const geoAuditArticle: Article = {
  {
   "heading": "Do I need special schema or an llms.txt file for AI Overviews?",
   "paragraphs": [
-   "Google says no. Its guidance rules out AI text files such as llms.txt and special schema for its generative AI features. What you should verify is the Search Console opt-in for Search generative AI features, plus indexed key pages with snippets allowed."
+   "Google says no. Read Google's position on the file. Its guidance rules out AI text files such as llms.txt and special schema for its generative AI features. What you should verify is the Search Console opt-in for Search generative AI features, plus indexed key pages with snippets allowed."
   ]
  },
  {

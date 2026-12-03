@@ -51,7 +51,7 @@ const FAQS: {q: string; a: string}[] = [
  },
  {
   q: "Does Claude read llms.txt?",
-  a: "Anthropic has not documented that Claude reads llms.txt or uses it to choose sources. Anthropic's crawler and web search help pages cover robots.txt, noindex and citations, and none of them mentions llms.txt. Treat an llms.txt file as optional for Claude, and put the effort into crawler access, indexable pages and quotable facts until Anthropic documents otherwise.",
+  a: "Anthropic has not documented that Claude reads llms.txt or uses it to choose sources. Anthropic's crawler and web search help pages cover robots.txt, noindex and citations, and none of them mentions llms.txt. Treat an llms.txt file as optional for Claude, and put the effort into crawler access, indexable pages and quotable facts until Anthropic documents otherwise. See whether other engines have documented the file.",
  },
  {
   q: "Does noindex keep a page out of Claude?",
@@ -201,7 +201,7 @@ const articleLd = {
 const h2 = (text: string) => `<h2 id="${faqId(text)}">${text}</h2>`;
 const h3 = (text: string) => `<h3 id="${faqId(text)}">${text}</h3>`;
 
-const faqHtml = FAQS.map(({q, a}) => `<h3 id="${faqId(q)}">${q}</h3>\n<p>${a}</p>`).join('\n');
+const faqHtml = FAQS.map(({q, a}) => `<h3 id="${faqId(q)}">${q}</h3>\n<p>${a.replace('See whether other engines have documented the file.', 'See <a href="https://www.nakama.in/journal/llms-txt">whether other engines have documented the file</a>.')}</p>`).join('\n');
 
 const cta1 = journalCta({
  variant: 'inline',
