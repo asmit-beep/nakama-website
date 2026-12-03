@@ -28,7 +28,7 @@ const DESCRIPTION = 'llms.txt is a markdown file at your site root that points A
 const AUTHOR_URL = 'https://www.nakama.in/authors/sandeep-kumar';
 const COVER_ALT = 'A short llms.txt file next to a card saying Google Search ignores the file.';
 const OG_ALT = "What is llms.txt? What it does and what it won't, from Nakama Growth.";
-const ANATOMY_ALT = 'Labelled parts of an llms.txt file: an H1, a blockquote summary, optional notes, H2 link lists and an Optional section.';
+const ANATOMY_ALT = 'Labeled parts of an llms.txt file: an H1, a blockquote summary, optional notes, H2 link lists and an Optional section.';
 const WHO_ALT = 'Who reads llms.txt: Google Search ignores it, Chrome Lighthouse checks for it, coding agents fetch it, and ChatGPT, Claude, Perplexity and Bing search have not documented reading it.';
 const VS_ALT = 'llms.txt, robots.txt and sitemap.xml compared by format, purpose and what each controls.';
 
@@ -178,6 +178,7 @@ Prefer these pages over older blog posts. Prices change, so use the live pricing
 - [Changelog](https://example.com/changelog): release notes`;
 
 const TOC = [
+ 'How we checked this guide',
  'What is llms.txt?',
  'Does Google use llms.txt?',
  'Does anyone actually fetch llms.txt files?',
@@ -271,7 +272,7 @@ ${h2('Does Google use llms.txt?')}
 <blockquote><p>"LLMS.txt files and other "special" markup: You don't need to create new machine readable files, AI text files, markup, or Markdown to appear in Google Search (including its generative AI capabilities), as Google Search itself doesn't use them. Note that Google may discover, crawl, and index many kinds of files in addition to HTML on a website: this doesn't mean that the file is treated in a special way."</p></blockquote>
 <blockquote><p>"It's completely fine if you decide to create and maintain LLMS.txt files (or other similar files) for other services or systems that use these files. Doing so will neither harm nor help your site's visibility or rankings in Google Search, as Google Search ignores them."</p></blockquote>
 <p>Two details matter. Google may still fetch and index the file as it would any text file, and that does not mean the file is treated in a special way. And Google says it is fine to keep one for other systems.</p>
-<p>This is why the file is not a Google AI lever. For Google's AI features, the guide points you to normal SEO: a page must be indexed and eligible to show with a snippet, and the site must be included in Search generative AI features in Search Console.</p>
+<p>This is why the file is not a Google AI lever. For Google's AI features, the guide points you to normal SEO: a page must be indexed and eligible to show with a snippet, and the site must be included in Search generative AI features in Search Console. Our guide to ${link('https://www.nakama.in/journal/how-to-rank-in-google-ai-overviews', 'how to rank in Google AI Overviews')} covers those steps.</p>
 <p>Google's John Mueller has framed the file the same way. ${link(AHREFS_STUDY, 'Ahrefs')} quotes John Mueller saying llms.txt is "not done for search" and calling it a "temporary crutch, perhaps to save some tokens" for AI coding tools that read developer documentation. ${link('https://www.seroundtable.com/google-does-not-endorse-llms-txt-40789.html', 'Search Engine Roundtable')} covers the follow-up: Mueller said Google sites that still host the file are not an endorsement.</p>
 <p>That is the whole answer for Google. If someone sells you the file as a way to win AI Overviews, they are selling something Google says it does not use.</p>
 ${h2('Does anyone actually fetch llms.txt files?')}
@@ -306,7 +307,7 @@ ${h2('Do ChatGPT, Claude, Perplexity or Bing read llms.txt?')}
 <p>Perplexity has not documented that PerplexityBot or Perplexity-User reads the file. Its ${link('https://docs.perplexity.ai/docs/resources/perplexity-crawlers', 'crawler docs')} tell webmasters to allow PerplexityBot in robots.txt, and the only mention of the file there is a pointer to Perplexity's own documentation index. Microsoft has not documented that Bing or Copilot reads the file. Its ${link('https://www2.bing.com/webmasters/help/webmaster-guidelines-30fba23a', 'Webmaster Guidelines')} tell sites to use IndexNow, XML sitemaps and crawlable links, and Bing's AI Grounding preference is set with a meta tag or HTTP header, not this file.</p>
 <p>One more thing to separate. Several AI labs publish a file of this name for their own developer docs, including Anthropic, OpenAI, Google (${link('https://aistudio.google.com/llms.txt', 'its Gemini docs index')}) and Perplexity. A company publishing a file is not the same as that company saying its search product reads yours. Ahrefs' ${link('https://ahrefs.com/blog/what-is-llms-txt/', 'explainer')} says no major LLM provider currently supports the file.</p>
 ${h2('Is llms.txt worth adding to your site?')}
-<p>It can be, if it is cheap and your site has documentation that coding agents read. It is not worth buying as a citation fix. Google says the file neither helps nor harms Google visibility, and the other engines here have not documented that they use it.</p>
+<p>It can be, if it is cheap and your site has documentation that coding agents read. For the wider picture of how AI agents pick pages, see our ${link('https://www.nakama.in/journal/agentic-search-optimization', 'agentic search optimization guide')}. It is not worth buying as a citation fix. Google says the file neither helps nor harms Google visibility, and the other engines here have not documented that they use it.</p>
 <p>Add one when:</p>
 ${ul([
  'You publish developer docs or an API that coding agents fetch.',
@@ -346,12 +347,12 @@ ${table(
 <p>Nakama Growth keeps one, ${link('https://www.nakama.in/llms.txt', 'live on our site')}. We keep it because it is cheap, not because it earned us citations.</p>
 ${cta2}
 ${h2('What does an llms.txt example look like?')}
-<p>An llms.txt file is a short markdown file with an H1, a blockquote summary and one or two H2 link lists. The example below is a made-up site, and the format follows the proposal. Lab documentation indexes can be much longer. Keep yours curated.</p>
+<p>llms.txt examples share one shape: a short markdown file with an H1, a blockquote summary and one or two H2 link lists. The example below is a made-up site, and the format follows the proposal. Lab documentation indexes can be much longer. Keep yours curated.</p>
 ${pre(EXAMPLE)}
 ${figure(`${SLUG}-anatomy`, ANATOMY_ALT, 1200, 675)}
 <p>A real file has the same shape at scale. ${link('https://vercel.com/llms.txt', "Vercel's file")} opens with an H1 and a one-sentence blockquote, then a line telling agents that most pages are available as Markdown by adding .md to the URL. Links sit under H2 groups such as Start here and Documentation and guides, and the file ends with Optional. It runs about 15 KB.</p>
-<p>Three live files show the same shape at documentation scale: ${link('https://supabase.com/llms.txt', "Supabase's")} is about 66 KB, grouped under Documentation, Pricing, Product overviews and API and agent resources. ${link('https://docs.anthropic.com/llms.txt', "Anthropic's")} redirects to platform.claude.com and runs about 113 KB. ${link('https://docs.stripe.com/llms.txt', "Stripe's")} is about 99 KB with 27 H2 sections, and it opens with instructions for agents. Mintlify's ${link('https://www.mintlify.com/blog/real-llms-txt-examples', 'real examples post')} walks through more.</p>
-<p>Notice what both files leave out: no keyword list, no "AI instructions" and no claim about rankings. Curate it, keep the notes factual, and keep the links current.</p>
+<p>Three live files show the same shape at documentation scale: ${link('https://supabase.com/llms.txt', "Supabase's")} is about 66 KB, grouped under Documentation, Pricing, Product overviews and API and agent resources. ${link('https://platform.claude.com/llms.txt', "Anthropic's")} runs about 113 KB. ${link('https://docs.stripe.com/llms.txt', "Stripe's")} is about 99 KB with 27 H2 sections, and it opens with instructions for agents. Mintlify's ${link('https://www.mintlify.com/blog/real-llms-txt-examples', 'real examples post')} walks through more.</p>
+<p>Notice what these files leave out: no keyword list and no claim about rankings. Where they speak to agents, they give plain facts, such as how to fetch Markdown pages or which package version to install. Curate it, keep the notes factual, and keep the links current.</p>
 ${h2('What is llms-full.txt?')}
 <p>llms-full.txt is a companion file some sites publish that holds the full text of their key pages in one markdown document, instead of only links. It is a convention built on the shorter index, not part of the core proposal, so check any tool that asks for it before you spend time on it.</p>
 <p>The reasoning is convenience: one link, one fetch, all the text. The cost is size. ${MINTLIFY}, which generates both files for hosted docs, says it developed llms-full.txt with Anthropic and warns the larger file can take longer to load and process.</p>
@@ -369,7 +370,7 @@ ${ul([
 ])}
 <p>Those crawler names are not interchangeable: ${link('https://developers.openai.com/api/docs/bots', 'OpenAI documents')} GPTBot as the training crawler, OAI-SearchBot as the bot you allow to be eligible for ChatGPT search, and ChatGPT-User as the fetcher that may visit a page when a person asks. A ${code('Google-Extended')} rule in robots.txt does not control AI Overviews or AI Mode; ${link('https://developers.google.com/crawling/docs/google-extended', 'Google says')} to use the Search generative AI control in Search Console for that. The ChatGPT-specific steps are in ${link('https://www.nakama.in/journal/how-to-rank-in-chatgpt', 'how to rank in ChatGPT')}.</p>
 <p>Structure helps too. In the ${link('https://www.sistrix.com/blog/citation-worthiness-study/', 'SISTRIX study')}, a page with a table of contents was cited 1.7 times as often as a page without one on the same domain. That is a correlation, not proof. It costs less than a file nobody fetches, and this page has one.</p>
-<p>If you want a second pair of eyes on those three, that is what our ${link('https://www.nakama.in/services/ai-visibility-audit', 'AI visibility audit')} covers. Ongoing work from there sits in our ${link('https://www.nakama.in/services/geo', 'GEO services')}.</p>
+<p>If you want a second pair of eyes on those three, that is what our ${link('https://www.nakama.in/services/ai-visibility-audit', 'AI visibility audit')} covers. Ongoing work from there sits in our ${link('https://www.nakama.in/services/geo', 'GEO services')} and ${link('https://www.nakama.in/services/aeo', 'AEO services')}.</p>
 ${h2('Frequently asked questions')}
 ${faqHtml}
 ${band}
