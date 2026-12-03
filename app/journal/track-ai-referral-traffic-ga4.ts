@@ -56,7 +56,7 @@ const FAQS: {q: string; a: string}[] = [
  },
  {
   q: 'How to identify LLM-referred traffic?',
-  a: "Look for three signals: the assistant's domain as the referrer, a UTM tag such as utm_source=chatgpt.com, and AI user agents such as ChatGPT-User in server logs. GA4 reads the first two. In Traffic acquisition, switch to Session source / medium and search for each assistant's name.",
+  a: "Look for two signals GA4 can read: the assistant's domain as the referrer and a UTM tag such as utm_source=chatgpt.com. AI user agents such as ChatGPT-User in server logs mean an assistant fetched your page, not that a person clicked through, so count them separately. In Traffic acquisition, switch to Session source / medium and search for each assistant's name.",
  },
  {
   q: 'How to measure and grow ChatGPT referral traffic in GA4?',
