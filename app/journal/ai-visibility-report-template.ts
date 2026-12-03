@@ -11,7 +11,7 @@ import type {Article} from './articles';
  */
 export const PUBLISHED_AT = '2026-10-26T17:10:00+05:30';
 export const AI_VISIBILITY_REPORT_TEMPLATE_PUBLISHED_AT = PUBLISHED_AT;
-const MODIFIED_AT = '2026-11-28T02:40:00+05:30';
+const MODIFIED_AT = '2026-12-03T13:13:00+05:30';
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const dayOf = (iso: string) => iso.slice(0, 10);
@@ -268,6 +268,7 @@ ${fig('aiviz-template-three-metrics', 'Mentioned, Recommended and Cited kept as 
 <li><strong>Recommended.</strong> The answer names you as the pick or puts you ahead of alternatives.</li>
 <li><strong>Cited.</strong> The engine links to one of your URLs as a source.</li>
 </ul>
+<p>Cited counts a link in the answer, not a session on your site. To count the visits that follow, <a href="https://www.nakama.in/journal/track-ai-referral-traffic-ga4#how-do-you-track-ai-referral-traffic-in-ga4">separate AI referral traffic in GA4</a> and keep that series apart from the mention rate.</p>
 <p>Then read the month on three things:</p>
 <ul>
 <li><strong>Visibility percentage.</strong> Mentions divided by rows logged, always shown with k of n and runs per prompt. This is the headline number to trend over time.</li>
@@ -412,6 +413,7 @@ export const aiVisibilityReportTemplateArticle: Article = {
     'Mentioned. Your brand appears in the answer at all.',
     'Recommended. The answer names you as the pick or puts you ahead of alternatives.',
     'Cited. The engine links to one of your URLs as a source.',
+    'Cited counts a link in the answer, not a session on your site. To count the visits that follow, separate AI referral traffic in GA4 and keep that series apart from the mention rate.',
     'Then read the month on three things:',
     'Visibility percentage. Mentions divided by rows logged, always shown with k of n and runs per prompt. This is the headline number to trend over time.',
     'Coverage. How many engines you sampled and whether your visibility holds across them. Being named by one engine and absent from the rest is a different situation from steady visibility across all of them.',
