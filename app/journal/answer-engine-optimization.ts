@@ -98,7 +98,7 @@ const articleLd = {
      "name": "Do I need llms.txt or special schema for AEO?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Google says its AI features need no extra files or special markup beyond normal indexing. Other engines rely on their own crawlers, so crawler access and clear fact pages matter more than llms.txt. Any structured data you add should match the visible page."
+      "text": "Google says its AI features need no extra files or special markup beyond normal indexing. Other engines rely on their own crawlers, so crawler access and clear fact pages matter more than llms.txt. Here is why the file is not an AEO fix. Any structured data you add should match the visible page."
      }
     },
     {
@@ -223,7 +223,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <h3 id="how-long-does-answer-engine-optimization-take-to-show-results">How long does answer engine optimization take to show results?</h3>
 <p>There is no reliable public benchmark for timing. Crawler changes can apply quickly; OpenAI says robots.txt updates take about 24 hours to reach ChatGPT search. Content and off-site changes depend on recrawls and on how often engines search, so track the same prompts monthly.</p>
 <h3 id="do-i-need-llmstxt-or-special-schema-for-aeo">Do I need llms.txt or special schema for AEO?</h3>
-<p>Google says its AI features need no extra files or special markup beyond normal indexing. Other engines rely on their own crawlers, so crawler access and clear fact pages matter more than llms.txt. Any structured data you add should match the visible page.</p>
+<p>Google says its AI features need no extra files or special markup beyond normal indexing. Other engines rely on their own crawlers, so crawler access and clear fact pages matter more than llms.txt. Here is <a href="https://www.nakama.in/journal/llms-txt">why the file is not an AEO fix</a>. Any structured data you add should match the visible page.</p>
 <h3 id="does-ranking-first-on-google-mean-ai-will-cite-me">Does ranking first on Google mean AI will cite me?</h3>
 <p>No guarantee. In Ahrefs' March 2026 data, fewer than two in five AI Overview citations came from top 10 pages, and nearly a third came from beyond position 100. Track your citations per engine to see where your brand actually stands.</p>
 <h3 id="which-pages-should-a-saas-company-fix-first-for-aeo">Which pages should a SaaS company fix first for AEO?</h3>
@@ -433,7 +433,7 @@ export const answerEngineOptimizationArticle: Article = {
  {
   "heading": "Do I need llms.txt or special schema for AEO?",
   "paragraphs": [
-   "Google says its AI features need no extra files or special markup beyond normal indexing. Other engines rely on their own crawlers, so crawler access and clear fact pages matter more than llms.txt. Any structured data you add should match the visible page."
+   "Google says its AI features need no extra files or special markup beyond normal indexing. Other engines rely on their own crawlers, so crawler access and clear fact pages matter more than llms.txt. Here is why the file is not an AEO fix. Any structured data you add should match the visible page."
   ]
  },
  {
