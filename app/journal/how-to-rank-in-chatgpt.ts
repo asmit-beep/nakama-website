@@ -182,7 +182,7 @@ const faqLd = {
    "name": "Why did ChatGPT referrals drop in GA4 in October 2026?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "ChatGPT referrals in GA4 fell from about 8 Oct 2026 after links in ChatGPT's answer text reportedly lost the utm_source=chatgpt.com tag, so some visits can appear as Direct. Adobe's Cedric Huesler says a fix began rolling out on 15 Oct. Annotate 8 to 15 Oct before comparing months."
+    "text": "ChatGPT referrals in GA4 fell from about 8 Oct 2026 after links in ChatGPT's answer text reportedly lost the utm_source=chatgpt.com tag, so some visits can appear as Direct. Adobe's Cedric Huesler says a fix began rolling out on 15 Oct. Annotate 8 to 15 Oct before comparing months. Our guide to tracking ChatGPT traffic in GA4 shows which channel to build first."
    }
   },
   {
@@ -319,7 +319,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <h3 id="how-many-times-should-i-run-a-prompt">How many times should I run a prompt?</h3>
 <p>Each prompt should run at least seven times per day for a stable per-brand rate, and eight when source coverage matters. A University of St. Gallen preprint derived both numbers from ten simultaneous runs per prompt, using Swiss-German prompts in early 2026. Even seven runs only separate large gaps between brands.</p>
 <h3 id="why-did-chatgpt-referrals-drop-in-ga4-in-october-2026">Why did ChatGPT referrals drop in GA4 in October 2026?</h3>
-<p>ChatGPT referrals in GA4 fell from about 8 Oct 2026 after links in ChatGPT's answer text reportedly lost the utm_source=chatgpt.com tag, so some visits can appear as Direct. Adobe's Cedric Huesler says a fix began rolling out on 15 Oct. Annotate 8 to 15 Oct before comparing months.</p>
+<p>ChatGPT referrals in GA4 fell from about 8 Oct 2026 after links in ChatGPT's answer text reportedly lost the utm_source=chatgpt.com tag, so some visits can appear as Direct. Adobe's Cedric Huesler says a fix began rolling out on 15 Oct. Annotate 8 to 15 Oct before comparing months. Our guide to <a href="https://www.nakama.in/journal/track-ai-referral-traffic-ga4#how-to-track-chatgpt-traffic-in-ga4">tracking ChatGPT traffic in GA4</a> shows which channel to build first.</p>
 <h3 id="how-long-until-i-appear-in-chatgpt">How long until I appear in ChatGPT?</h3>
 <p>Appearing in ChatGPT has no promised timeline. OpenAI says robots.txt changes can take about 24 hours to take effect in search, but retrieval and citation depend on ChatGPT's own ranking, and OpenAI says placement is not guaranteed. A 2026 Toronto preprint also found cited pages drifting over weeks, so measure monthly.</p>
 <h2 id="about-the-author">About the author</h2>
@@ -510,7 +510,7 @@ export const howToRankInChatgptArticle: Article = {
  {
   "heading": "Why did ChatGPT referrals drop in GA4 in October 2026?",
   "paragraphs": [
-   "ChatGPT referrals in GA4 fell from about 8 Oct 2026 after links in ChatGPT's answer text reportedly lost the utm_source=chatgpt.com tag, so some visits can appear as Direct. Adobe's Cedric Huesler says a fix began rolling out on 15 Oct. Annotate 8 to 15 Oct before comparing months."
+   "ChatGPT referrals in GA4 fell from about 8 Oct 2026 after links in ChatGPT's answer text reportedly lost the utm_source=chatgpt.com tag, so some visits can appear as Direct. Adobe's Cedric Huesler says a fix began rolling out on 15 Oct. Annotate 8 to 15 Oct before comparing months. Our guide to tracking ChatGPT traffic in GA4 shows which channel to build first."
   ]
  },
  {
