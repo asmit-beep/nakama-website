@@ -11,9 +11,9 @@ import {journalCta, FREE_CHECK, stripJournalCta} from './cta';
  * While PREVIEW is true the page stays noindex,follow and is omitted from
  * the sitemap, llms.txt, llms-full.txt, RSS, /resources and the author index.
  */
-const PUBLISHED_AT = '2026-12-03T09:00:00+05:30';
-const MODIFIED_AT = '2026-12-03T09:00:00+05:30';
-const PREVIEW = true;
+const PUBLISHED_AT = '2026-12-04T04:00:00+05:30';
+const MODIFIED_AT = '2026-12-04T04:00:00+05:30';
+const PREVIEW = false;
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const dayOf = (iso: string) => iso.slice(0, 10);
@@ -28,7 +28,7 @@ const DESCRIPTION = 'llms.txt is a markdown file at your site root that points A
 const AUTHOR_URL = 'https://www.nakama.in/authors/sandeep-kumar';
 const COVER_ALT = 'A short llms.txt file next to a card saying Google Search ignores the file.';
 const OG_ALT = "What is llms.txt? What it does and what it won't, from Nakama Growth.";
-const ANATOMY_ALT = 'Labeled parts of an llms.txt file: an H1, a blockquote summary, optional notes, H2 link lists and Optional: secondary links.';
+const ANATOMY_ALT = 'Labeled parts of an llms.txt file: an H1, a blockquote summary, Notes: optional free text, H2 link lists and Optional: secondary links.';
 const WHO_ALT = 'Who reads llms.txt: Google ignores it, Lighthouse checks it, agents fetch it. ChatGPT, Claude, Perplexity, Bing: not documented.';
 const VS_ALT = 'llms.txt, robots.txt and sitemap.xml compared by format, purpose and what each controls.';
 
