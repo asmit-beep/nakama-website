@@ -1,3 +1,4 @@
+import {reviewSitesCitedByChatgptArticle} from './review-sites-cited-by-chatgpt';
 import {llmsTxtArticle} from './llms-txt';
 import {trackAiReferralTrafficGa4Article} from './track-ai-referral-traffic-ga4';
 import {agenticSearchOptimizationArticle} from './agentic-search-optimization';
@@ -64,6 +65,7 @@ export type Article={
  coverImage?:{src:string,width:number,height:number,alt?:string},
 };
 export const articles:Article[]=[
+ reviewSitesCitedByChatgptArticle,
  llmsTxtArticle,
  trackAiReferralTrafficGa4Article,
  agenticSearchOptimizationArticle,
