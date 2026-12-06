@@ -2,8 +2,8 @@ import type {Article} from './articles';
 import {journalCta, QUOTE_URL, stripJournalCta} from './cta';
 
 const PUBLISHED_AT = '2026-12-06T18:28:00+05:30';
-/** Set MODIFIED_AT to the real deploy time (+05:30) at merge. PUBLISHED_AT stays. */
-const MODIFIED_AT = '2026-12-06T18:28:00+05:30';
+/** Go-live modified time. PUBLISHED_AT stays 2026-12-06T18:28:00+05:30. */
+const MODIFIED_AT = '2026-12-06T18:45:48+05:30';
 const PREVIEW = false;
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
