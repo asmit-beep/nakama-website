@@ -2,7 +2,8 @@ import type {Article} from './articles';
 import {journalCta, QUOTE_URL, stripJournalCta} from './cta';
 
 const PUBLISHED_AT = '2026-12-06T18:28:00+05:30';
-const MODIFIED_AT = '2026-12-06T18:28:00+05:30';
+/** Go-live modified time. PUBLISHED_AT stays 2026-12-06T18:28:00+05:30. */
+const MODIFIED_AT = '2026-12-06T18:45:48+05:30';
 const PREVIEW = false;
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
@@ -60,7 +61,7 @@ const FAQS: {q: string; a: string}[] = [
  },
  {
   q: 'Does ChatGPT use G2?',
-  a: "Yes, as a cited source when it searches the web. G2 led ChatGPT Search's review-site citations in Parse's study (23.6%, 8 Jul to 5 Oct 2026). Review sites are still a small share of everything ChatGPT cites: 1.2% across ChatGPT Search and Google AI Mode in Parse's study (8 Jul to 5 Oct 2026).",
+  a: "Yes, as a cited source when it searches the web. G2 led ChatGPT Search's review-site citations in Parse's study (23.6%, 8 Jul to 5 Oct 2026). Review sites are still a small share of AI search citations: 1.2% of ChatGPT Search and Google AI Mode citations combined in Parse's study (8 Jul to 5 Oct 2026).",
  },
  {
   q: 'Which review site does Google AI Mode cite most?',
@@ -291,7 +292,7 @@ ${h2('What did each study count, and what did it find for G2?')}
 ${studyTable}
 <p>If you want this mapped for your own category, our ${link('https://www.nakama.in/services/ai-visibility-audit', 'AI visibility audit')} includes a citation source map that shows which review and list sites each engine cites for your buyer prompts.</p>
 ${h2('Does adding G2 reviews raise AI citations?')}
-<p>Adding G2 reviews raises AI citations only slightly, in G2's own study (published Oct 2025). G2's study reports that categories with 10% more reviews had about 2% more citations. Review volume explained under 2% of the variation in citations. G2 sells review profiles, so a small effect in its own data is hard to dismiss.</p>
+<p>More G2 reviews went with only slightly more AI citations in G2's own study (published Oct 2025), and the study does not show cause. G2's study reports that categories with 10% more reviews had about 2% more citations. Review volume explained under 2% of the variation in citations. G2 sells review profiles, so a small effect in its own data is hard to dismiss.</p>
 <p>${link('https://learn.g2.com/do-more-g2-reviews-mean-more-ai-visibility', "G2's own study of 30,000 AI citations")} covered 500 G2 software categories, using Profound citation data from a 4-week window and G2 reviews from the prior 12 months (published 23 Oct 2025). The relationship it found was small but positive, with an R-squared of 0.009.</p>
 <p>The study is plain about its limits. It measures categories, not individual products, and it cannot say whether reviews drive citations, citations drive reviews, or both follow brand strength. By its own account, the rest of the variation comes from factors such as brand authority, content quality, training data and organic search visibility.</p>
 <p>For a SaaS team, G2's data means a G2 profile can help, but review count alone explains little of the difference in citations, even by G2's own measure.</p>
@@ -319,7 +320,7 @@ ${h2('Why do the review-site studies disagree?')}
 <p>The review-site studies disagree because each one picks a different denominator, engine set, prompt set and window, and each publisher has a stake. G2 sells review profiles. Parse and Amadora sell measurement. AuthorityTech and Overthink Group sell agency work. Knowing who measured what helps you read each figure.</p>
 <p>Prompt sets and engines both matter. Studies built on software prompts, like G2's own funnel study and Overthink Group's, find review sites at several percent of what they count. Parse's all-market index includes consumer questions, where product-testing sites take much of the review share, yet none of the software markets among its 40 largest passed 3% review-site share on ChatGPT Search and Google AI Mode. Overthink Group's test included Perplexity, which produced more than 71% of G2's citations there.</p>
 <p>Collection methods matter too. AuthorityTech's ChatGPT, Claude, Gemini and Perplexity runs go through each engine's API with web search, not the signed-in apps, which can cite differently.</p>
-<p>G2's share moves month to month. In AuthorityTech's index, G2's share of all monitored runs fell from 5.48% in June 2026 to 1.47% in July 2026, and the index does not say why.</p>
+<p>G2's share can move sharply between months. In AuthorityTech's index, G2's share of all monitored runs fell from 5.48% in June 2026 to 1.47% in July 2026, and the index does not say why.</p>
 <p>${link('https://parse.gl/blog/which-review-site-does-chatgpt-trust-most', "Parse's companion page")} counts raw citations by root domain over a later, overlapping window (23 Aug to 20 Nov 2026), and G2 stays first: ChatGPT Search cited g2.com 5,995 times, gartner.com 4,408 times and capterra.com 2,274 times. Here gartner.com counts all Gartner pages, including research and glossary pages, not only Peer Insights.</p>
 <p>On Google AI Mode in that same later window, Parse counted 6,617 citations for gartner.com, again across all Gartner pages, and 1,523 for g2.com. Treat every figure here as a dated snapshot, not a fixed ranking.</p>
 <p>Review sites are also one of several off-site sources. Listicles, communities and trade publications compete for the same citations, which our playbook on ${link('https://www.nakama.in/journal/answer-engine-optimization#step-4-how-do-you-win-comparison-and-best-prompts-off-site', 'winning comparison prompts off-site')} covers.</p>
