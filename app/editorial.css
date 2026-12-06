@@ -3247,6 +3247,7 @@ html{overflow-x:clip;scroll-padding-top:110px}body{font-family:var(--sans);font-
 .ip-article-page .article-rich .j-cta .j-cta-title{font:700 20px/1.3 var(--ip-font);letter-spacing:-.01em;color:var(--ip-ink);overflow-wrap:break-word;text-wrap:balance}
 .ip-article-page .article-rich .j-cta .j-cta-sub{margin-top:6px;max-width:60ch;font-size:15.5px;line-height:1.6;color:var(--ip-body)}
 .ip-article-page .article-rich .j-cta .j-cta-actions{display:flex;flex-direction:column;align-items:flex-start;gap:14px;min-width:0;max-width:300px}
+.j-cta-actions .nkf-btn{justify-content:center}
 
 /* Primary: live /services .svc-next-btn-primary, 48px. No arrow. No shadow on the inline card. */
 .ip-article-page .article-rich .j-cta .j-cta-btn,
