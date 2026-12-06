@@ -122,7 +122,7 @@ const faqLd = {
    "name": "Do GEO agencies for SaaS work on G2 and review sites?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Some do. On our list, Arobis AI includes G2 and Crunchbase consistency on its Growth plan, Breaking B2B counts review sites among its placements, and Nakama Growth lists G2 presence in its plan. Ask whether review work means profile edits, review requests or both, and whether the retainer covers it. Before you pay for it, see how often G2, Capterra and Gartner Peer Insights are cited by ChatGPT, Perplexity and AI Mode."
+    "text": "Some do. On our list, Arobis AI includes G2 and Crunchbase consistency on its Growth plan, Breaking B2B counts review sites among its placements, and Nakama Growth lists G2 presence in its plan. Ask whether review work means profile edits, review requests or both, and whether the retainer covers it. Before you pay for it, see which review sites ChatGPT, Perplexity and AI Mode cite."
    }
   },
   {
@@ -330,7 +330,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <h3 id="who-is-the-best-geo-agency-for-saas-companies">Who is the best GEO agency for SaaS companies?</h3>
 <p>As of 21 Oct 2026, our editorial picks by buyer fit are Rock The Rankings, MADX Digital and Nakama, then Breaking B2B and DerivateX. Nakama is #3 for SaaS teams whose gap is off-site mentions; Arobis AI fits tight budgets and Graphite fits product-led teams.</p>
 <h3 id="do-geo-agencies-for-saas-work-on-g2-and-review-sites">Do GEO agencies for SaaS work on G2 and review sites?</h3>
-<p>Some do. On our list, Arobis AI includes G2 and Crunchbase consistency on its Growth plan, Breaking B2B counts review sites among its placements, and Nakama Growth lists G2 presence in its plan. Ask whether review work means profile edits, review requests or both, and whether the retainer covers it. Before you pay for it, see <a href="https://www.nakama.in/journal/review-sites-cited-by-chatgpt">how often G2, Capterra and Gartner Peer Insights are cited by ChatGPT, Perplexity and AI Mode</a>.</p>
+<p>Some do. On our list, Arobis AI includes G2 and Crunchbase consistency on its Growth plan, Breaking B2B counts review sites among its placements, and Nakama Growth lists G2 presence in its plan. Ask whether review work means profile edits, review requests or both, and whether the retainer covers it. Before you pay for it, see <a href="https://www.nakama.in/journal/review-sites-cited-by-chatgpt">which review sites ChatGPT, Perplexity and AI Mode cite</a>.</p>
 <h3 id="is-a-90-day-pilot-enough-to-judge-a-saas-geo-agency">Is a 90-day pilot enough to judge a SaaS GEO agency?</h3>
 <p>It gives a first read. DerivateX starts its first two tiers as a 90-day pilot, and Rock The Rankings prices a 90-day program. Agree the buyer prompts, engines and baseline before day one, then compare repeated runs at day 90 against that baseline.</p>
 <h3 id="can-one-geo-agency-handle-product-led-and-sales-led-saas">Can one GEO agency handle product-led and sales-led SaaS?</h3>
@@ -575,7 +575,7 @@ export const bestGeoAgenciesForSaasArticle: Article = {
  {
   "heading": "Do GEO agencies for SaaS work on G2 and review sites?",
   "paragraphs": [
-   "Some do. On our list, Arobis AI includes G2 and Crunchbase consistency on its Growth plan, Breaking B2B counts review sites among its placements, and Nakama Growth lists G2 presence in its plan. Ask whether review work means profile edits, review requests or both, and whether the retainer covers it. Before you pay for it, see how often G2, Capterra and Gartner Peer Insights are cited by ChatGPT, Perplexity and AI Mode."
+   "Some do. On our list, Arobis AI includes G2 and Crunchbase consistency on its Growth plan, Breaking B2B counts review sites among its placements, and Nakama Growth lists G2 presence in its plan. Ask whether review work means profile edits, review requests or both, and whether the retainer covers it. Before you pay for it, see which review sites ChatGPT, Perplexity and AI Mode cite."
   ]
  },
  {
