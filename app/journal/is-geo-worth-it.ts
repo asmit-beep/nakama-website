@@ -16,11 +16,10 @@ const PREVIEW = false;
 
 const dayOf = (iso: string) => iso.slice(0, 10);
 
-/** D Mon YYYY, derived from PUBLISHED_AT. */
+/** D Mon YYYY for the visible Updated line, from MODIFIED_AT's day so it matches dateModified. */
 const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-const [PY, PM, PD] = dayOf(PUBLISHED_AT).split('-');
-const PUBLISHED_DAY = `${Number(PD)} ${MONTHS[Number(PM) - 1]} ${PY}`;
-const FRESHNESS = `Updated ${PUBLISHED_DAY}`;
+const [MY, MM, MD] = dayOf(MODIFIED_AT).split('-');
+const FRESHNESS = `Updated ${Number(MD)} ${MONTHS[Number(MM) - 1]} ${MY}`;
 
 const SLUG = 'is-geo-worth-it';
 const TITLE = 'Is GEO Worth It for B2B SaaS? When It Pays Off (2026)';
@@ -426,7 +425,7 @@ ${stackTable('Type', ['Finding', 'Who was measured', 'Source', 'Date'], [
 ])}
 <p>Three readings for a SaaS team:</p>
 <ol>
-<li>${b('Demand is real, and it sits at the comparison step.')} That is where GEO does its work. G2's review-site finding also means your review profile is part of GEO, not a separate project. For which review sites AI engines cite, see <a href="/journal/review-sites-cited-by-chatgpt">what five studies show about G2, Capterra and Gartner Peer Insights</a>.</li>
+<li>${b('Demand is real, and it sits at the comparison step.')} That is where GEO does its work. G2's review-site finding also means your review profile is part of GEO, not a separate project. For which review sites AI engines cite, see <a href="https://www.nakama.in/journal/review-sites-cited-by-chatgpt">what five studies show about G2, Capterra and Gartner Peer Insights</a>.</li>
 <li>${b('Referral traffic undercounts.')} In Pew's March 2025 data, Google users clicked a link inside the AI summary on just 1% of visits with one, and a traditional result on 8%. If GA4 referrals are your only yardstick, GEO will always look small.</li>
 <li>${b('Conversion is unsettled.')} Octane11's 2.5 times is vendor data and correlation, and an account can sit in both groups. The SEO Works found the opposite for B2B product sites, from only ten of them. The peer-reviewed Kaiser and Schulze study points toward complex purchases doing better, which is closer to how SaaS is bought, but it studied e-commerce, not SaaS.</li>
 </ol>
