@@ -434,7 +434,7 @@ ${h2('Can your SEO agency handle GEO?')}
 </ul>
 <p>The same test applies whether a provider calls itself an SEO firm, an AEO agency, an AI SEO agency or a generative engine optimization agency. Labels vary. Scope is what you are buying.</p>
 ${h3('Do you need a separate GEO agency?')}
-<p>You need a separate <a href="https://www.nakama.in/services/geo">GEO agency</a> only if your SEO agency cannot cover off-site work and per-engine measurement. If it can, extend the scope. If it cannot, a specialist can run alongside it, with your in-house owner deciding who owns which prompts.</p>
+<p>You need a separate GEO agency only if your SEO agency cannot cover off-site work and per-engine measurement. If it can, extend the scope. If it cannot, a specialist such as <a href="https://www.nakama.in/services/geo">Nakama Growth, a GEO agency</a>, can run alongside it, with your in-house owner deciding who owns which prompts.</p>
 <p>Engines disagree often enough that per-engine tracking matters. In a vendor study by Abovance, a competing GEO agency, 59 buyer questions were sent three times each to ChatGPT search, Perplexity and Claude through their APIs between 20 and 31 Oct 2026. The most-named agency appeared in 60 of 177 Claude answers but only 12 of 177 ChatGPT answers (<a href="https://abovance.com/research/geo-agencies-ai-recommendations-2026/" rel="nofollow">Abovance, 8 Nov 2026</a>). API answers are close to, but not the same as, the consumer apps.</p>
 <p>Check only ChatGPT and you would have seen that agency in 12 of 177 answers. Check only Claude and you would have seen it in 60.</p>
 ${h2('When should you move AEO or GEO in-house from an agency?')}

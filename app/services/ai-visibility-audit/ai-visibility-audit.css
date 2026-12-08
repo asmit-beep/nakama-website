@@ -161,7 +161,7 @@ main.aia-page .aia .repx-g{display:grid;grid-template-columns:1.25fr 1fr;gap:20p
 main.aia-page .aia .pg{background:#0d0d0d;border:1px solid var(--hl);border-radius:18px;padding:24px;min-width:0}
 main.aia-page .aia .pg .pg-h{
   font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);font-weight:600;
-  margin:0 0 16px;display:flex;justify-content:space-between;gap:12px;
+  margin:0 0 16px;display:flex;justify-content:space-between;gap:12px;line-height:1.6;
 }
 main.aia-page .aia .pg .pg-h span{color:var(--dim);letter-spacing:.06em}
 main.aia-page .aia .pg .pg-h .run-dates{display:none}
@@ -291,7 +291,7 @@ main.aia-page .aia .rel{display:flex;gap:28px;margin-top:40px;font-size:14px;col
 main.aia-page .aia .rel a{color:var(--ink);border-bottom:1px solid var(--hl2)}
 
 main.aia-page .aia .pair{background:#0d0d0d;border:1px solid var(--hl);border-radius:16px;padding:18px}
-main.aia-page .aia .pair .pair-h{font-size:15px;margin:0 0 10px;color:var(--ink);font-weight:700}
+main.aia-page .aia .pair .pair-h{font-size:15px;margin:0 0 10px;color:var(--ink);font-weight:700;line-height:1.6;letter-spacing:-.045em}
 main.aia-page .aia .pair div{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 main.aia-page .aia .pair span{font-size:13px;color:var(--mut)}
 main.aia-page .aia .pair span b{display:flex;align-items:center;gap:6px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);margin-bottom:4px}

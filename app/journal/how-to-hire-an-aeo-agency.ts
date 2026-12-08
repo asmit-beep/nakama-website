@@ -214,7 +214,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <p>Hire an agency when you need both execution and off-site reach, and nobody in-house owns AI visibility. Use software alone when you only need monitoring. Use a consultant when you have a team that can execute and you need a strategy owner.</p>
 <figure><img src="/journal/how-to-hire-an-aeo-agency/how-to-hire-aeo-agency-framework.webp" alt="${FRAMEWORK_ALT}" width="1920" height="1080" loading="lazy" decoding="async"></figure>
 <div class="article-table"><table><thead><tr><th scope="col">Option</th><th scope="col">Fits when</th><th scope="col">Main limit</th></tr></thead><tbody><tr><td>Visibility software</td><td>You want to track prompts and mentions</td><td>Shows the gap, does not close it</td></tr><tr><td>Consultant</td><td>You have writers and dev time</td><td>Execution capacity stays yours</td></tr><tr><td>Agency</td><td>You need strategy, content and off-site work together</td><td>Higher monthly commitment</td></tr></tbody></table></div>
-<p>If the agency route fits, look for one that covers on-site and off-site work together, such as an <a href="https://www.nakama.in/services/aeo">AEO agency</a> that assigns a named strategist.</p>
+<p>If the agency route fits, look for one that covers on-site and off-site work together, such as an <a href="https://www.nakama.in/services/aeo">AEO agency</a> with a named strategist.</p>
 <p>If the consultant route fits, the <a href="https://www.nakama.in/journal/best-aeo-consultants">AEO consultants guide</a> covers it.</p>
 <h2 id="step-2-set-your-baseline-before-any-sales-call">Step 2: Set your baseline before any sales call</h2>
 <p>Run your own baseline first so every agency pitch is measured against the same facts. Write 15 to 30 prompts your buyers would type, such as &quot;best [category] tool for [use case]&quot;. Run each in at least two engines and record whether you appear.</p>
@@ -354,7 +354,7 @@ export const howToHireAnAeoAgencyArticle: Article = {
     'Visibility software | You want to track prompts and mentions | Shows the gap, does not close it',
     'Consultant | You have writers and dev time | Execution capacity stays yours',
     'Agency | You need strategy, content and off-site work together | Higher monthly commitment',
-    'If the agency route fits, look for one that covers on-site and off-site work together, such as an AEO agency that assigns a named strategist.',
+    'If the agency route fits, look for one that covers on-site and off-site work together, such as an AEO agency with a named strategist.',
     'If the consultant route fits, the AEO consultants guide covers it.',
    ],
   },

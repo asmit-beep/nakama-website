@@ -236,7 +236,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <li><strong>Choose it if:</strong> you can commit for a year.</li>
 </ul>
 <h2 id="3-nakama-best-for-off-site-ai-mentions">3. Nakama: best for off-site AI mentions</h2>
-<p>Nakama Growth works only on AEO and GEO. As a <a href="https://www.nakama.in/services/geo">GEO agency</a>, it focuses on the outside sources AI engines draw on, such as Reddit, YouTube, Quora and publishing platforms, and its AEO work adds answer-first pages on your own site.</p>
+<p>Nakama Growth works only on AEO and GEO. As a <a href="https://www.nakama.in/services/geo">GEO agency</a>, Nakama Growth focuses on the outside sources AI engines draw on, such as Reddit, YouTube, Quora and publishing platforms, and its AEO work adds answer-first pages on your own site.</p>
 <ul>
 <li><strong>Based in:</strong> Delhi (founded in 2026).</li>
 <li><strong>SaaS focus:</strong> its pricing page lists "SaaS and software companies" first under good fit.</li>
@@ -453,7 +453,7 @@ export const bestGeoAgenciesForSaasArticle: Article = {
  {
   "heading": "3. Nakama: best for off-site AI mentions",
   "paragraphs": [
-   "Nakama Growth works only on AEO and GEO. As a GEO agency, it focuses on the outside sources AI engines draw on, such as Reddit, YouTube, Quora and publishing platforms, and its AEO work adds answer-first pages on your own site.",
+   "Nakama Growth works only on AEO and GEO. As a GEO agency, Nakama Growth focuses on the outside sources AI engines draw on, such as Reddit, YouTube, Quora and publishing platforms, and its AEO work adds answer-first pages on your own site.",
    "Based in: Delhi (founded in 2026).",
    "SaaS focus: its pricing page lists \"SaaS and software companies\" first under good fit.",
    "Services: buyer prompt map, tracking across four engines, YouTube, disclosed Reddit and Quora answers, Medium, Substack and LinkedIn articles, digital PR, G2, all published off your website, plus AEO answer pages on your own site.",

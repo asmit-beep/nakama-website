@@ -22,7 +22,7 @@ const articleLd = {
    "@id": "https://www.nakama.in/journal/best-geo-agencies-india#webpage",
    "url": "https://www.nakama.in/journal/best-geo-agencies-india",
    "name": "Best GEO Agencies in India (2026): Proof and Pricing",
-   "description": "Best GEO agencies in India compared on proof you can check, public pricing and fit, with teams in Bengaluru, Mumbai and Delhi NCR. Sites checked Oct 2026.",
+   "description": "Best GEO agencies in India compared on checkable proof, public pricing and fit, with teams in Bengaluru, Mumbai and Delhi NCR. Agency sites checked Oct 2026.",
    "inLanguage": "en-IN",
    "isPartOf": {
     "@id": "https://www.nakama.in/#website"
@@ -97,7 +97,7 @@ const articleLd = {
    "@type": "Article",
    "@id": "https://www.nakama.in/journal/best-geo-agencies-india#article",
    "headline": "Best GEO Agencies in India (2026): Proof and Pricing",
-   "description": "Best GEO agencies in India compared on proof you can check, public pricing and fit, with teams in Bengaluru, Mumbai and Delhi NCR. Sites checked Oct 2026.",
+   "description": "Best GEO agencies in India compared on checkable proof, public pricing and fit, with teams in Bengaluru, Mumbai and Delhi NCR. Agency sites checked Oct 2026.",
    "image": [
     "https://www.nakama.in/journal/best-geo-agencies-india/best-geo-agencies-india-hero.png",
     "https://www.nakama.in/journal/best-geo-agencies-india/best-geo-agencies-india-4x3.png",
@@ -452,7 +452,7 @@ export const bestGeoAgenciesIndiaArticle: Article = {
  slug: 'best-geo-agencies-india',
  category: 'Guide',
  title: "Best GEO Agencies in India (2026): Proof and Pricing",
- description: "Best GEO agencies in India compared on proof you can check, public pricing and fit, with teams in Bengaluru, Mumbai and Delhi NCR. Sites checked Oct 2026.",
+ description: "Best GEO agencies in India compared on checkable proof, public pricing and fit, with teams in Bengaluru, Mumbai and Delhi NCR. Agency sites checked Oct 2026.",
  readTime: '13 min read',
  motif: 'guide',
  metaTitle: "Best GEO Agencies in India (2026): Proof and Pricing",
