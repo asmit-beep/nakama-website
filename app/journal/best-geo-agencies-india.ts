@@ -22,7 +22,7 @@ const articleLd = {
    "@id": "https://www.nakama.in/journal/best-geo-agencies-india#webpage",
    "url": "https://www.nakama.in/journal/best-geo-agencies-india",
    "name": "Best GEO Agencies in India (2026): Proof and Pricing",
-   "description": "Best GEO agencies in India compared on proof you can check, public pricing and fit, with teams in Bengaluru, Mumbai and Delhi NCR. Agency sites checked Oct 2026.",
+   "description": "Best GEO agencies in India compared on checkable proof, public pricing and fit, with teams in Bengaluru, Mumbai and Delhi NCR. Agency sites checked Oct 2026.",
    "inLanguage": "en-IN",
    "isPartOf": {
     "@id": "https://www.nakama.in/#website"
@@ -97,7 +97,7 @@ const articleLd = {
    "@type": "Article",
    "@id": "https://www.nakama.in/journal/best-geo-agencies-india#article",
    "headline": "Best GEO Agencies in India (2026): Proof and Pricing",
-   "description": "Best GEO agencies in India compared on proof you can check, public pricing and fit, with teams in Bengaluru, Mumbai and Delhi NCR. Agency sites checked Oct 2026.",
+   "description": "Best GEO agencies in India compared on checkable proof, public pricing and fit, with teams in Bengaluru, Mumbai and Delhi NCR. Agency sites checked Oct 2026.",
    "image": [
     "https://www.nakama.in/journal/best-geo-agencies-india/best-geo-agencies-india-hero.png",
     "https://www.nakama.in/journal/best-geo-agencies-india/best-geo-agencies-india-4x3.png",
@@ -306,10 +306,10 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <p>It works to get your brand recommended when a buyer asks an AI assistant for options. Indian agencies use GEO, AEO, AI SEO and LLM SEO for overlapping services: mapping buyer prompts, improving the pages and outside sources those tools draw on, and tracking whether your brand appears.</p>
 <p>SEO aims for a ranked link; GEO (generative engine optimization) aims for a mention inside the AI answer, which also depends on what other sites say about you. Our explainer on <a href="https://www.nakama.in/journal/aeo-vs-seo-vs-geo">AEO vs SEO vs GEO</a> sets out the terms.</p>
 <h2 id="nakama">1. Who should choose Nakama?</h2>
-<p>Choose Nakama (Nakama Growth) if you sell software or a researched product and want your brand on the outside sources AI tools draw on. AEO and GEO are its whole business, and one plan covers community, video, PR and review-site work.</p>
+<p>Choose Nakama (Nakama Growth) if you sell software or a researched product and want a <a href="https://www.nakama.in/services/geo">GEO agency</a> that puts your brand on the outside sources AI tools draw on. AEO and GEO are its whole business, and one plan covers community, video, PR and review-site work.</p>
 <ul>
 <li><strong>Based in:</strong> Delhi, India. Founded 2026.</li>
-<li><strong>Services:</strong> prompt map, four-engine tracking, disclosed Reddit and Quora work, YouTube, digital PR, G2, white-label (<a href="https://www.nakama.in/services/geo">GEO services</a>, <a href="https://www.nakama.in/pricing">pricing</a>).</li>
+<li><strong>Services:</strong> prompt map, four-engine tracking, disclosed Reddit and Quora work, YouTube, digital PR, G2, white-label (<a href="https://www.nakama.in/pricing">pricing</a>).</li>
 <li><strong>Evidence:</strong> the <a href="https://www.nakama.in/work">case studies</a> name clients such as Synup, Inventive AI, HubEngage and StarAgile, with queries like "Top Internal Communication Platforms in 2026" and "Best KnowledgeHut Alternatives".</li>
 <li><strong>Pricing:</strong> "One plan. Everything included." Proposal in two business days.</li>
 <li><strong>Weakness:</strong> no public price. Nakama Growth leads with off-site sources, and its AEO work covers answer pages on your site; your SEO team keeps the rest of the site. It takes "a small number of partners at a time". The <a href="https://www.nakama.in/work">Work page</a> shows two full dated case studies (StarAgile and Synup) and live placements for three other clients.</li>
@@ -452,7 +452,7 @@ export const bestGeoAgenciesIndiaArticle: Article = {
  slug: 'best-geo-agencies-india',
  category: 'Guide',
  title: "Best GEO Agencies in India (2026): Proof and Pricing",
- description: "Best GEO agencies in India compared on proof you can check, public pricing and fit, with teams in Bengaluru, Mumbai and Delhi NCR. Agency sites checked Oct 2026.",
+ description: "Best GEO agencies in India compared on checkable proof, public pricing and fit, with teams in Bengaluru, Mumbai and Delhi NCR. Agency sites checked Oct 2026.",
  readTime: '13 min read',
  motif: 'guide',
  metaTitle: "Best GEO Agencies in India (2026): Proof and Pricing",
@@ -515,9 +515,9 @@ export const bestGeoAgenciesIndiaArticle: Article = {
  {
   "heading": "1. Who should choose Nakama?",
   "paragraphs": [
-   "Choose Nakama (Nakama Growth) if you sell software or a researched product and want your brand on the outside sources AI tools draw on. AEO and GEO are its whole business, and one plan covers community, video, PR and review-site work.",
+   "Choose Nakama (Nakama Growth) if you sell software or a researched product and want a GEO agency that puts your brand on the outside sources AI tools draw on. AEO and GEO are its whole business, and one plan covers community, video, PR and review-site work.",
    "Based in: Delhi, India. Founded 2026.",
-   "Services: prompt map, four-engine tracking, disclosed Reddit and Quora work, YouTube, digital PR, G2, white-label ( GEO services , pricing ).",
+   "Services: prompt map, four-engine tracking, disclosed Reddit and Quora work, YouTube, digital PR, G2, white-label ( pricing ).",
    "Evidence: the Work page names clients such as Synup, Inventive AI, HubEngage and StarAgile, with queries like \"Top Internal Communication Platforms in 2026\" and \"Best KnowledgeHut Alternatives\".",
    "Pricing: \"One plan. Everything included.\" Proposal in two business days.",
    "Weakness: no public price. Nakama Growth leads with off-site sources, and its AEO work covers answer pages on your site; your SEO team keeps the rest of the site. It takes \"a small number of partners at a time\". The Work page shows two full dated case studies (StarAgile and Synup) and live placements for three other clients.",

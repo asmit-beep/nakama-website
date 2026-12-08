@@ -430,7 +430,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <h3 id="do-aeo-agencies-in-india-work-in-hindi-and-hinglish">Do AEO agencies in India work in Hindi and Hinglish?</h3>
 <p><em>Answer checked 28 Oct 2026.</em> Some do. Techmadeazy tests prompts in English, Hindi and Hinglish for consumer brands. Most B2B-focused agencies work in English only, which matches how most B2B software buyers search.</p>
 <h2 id="where-does-your-brand-stand-in-ai-answers-today">Where does your brand stand in AI answers today?</h2>
-<p>If you want to know which prompts your buyers ask and whether ChatGPT names you, we can map it in one call. See our <a href="https://www.nakama.in/services/aeo">AEO services</a> or <a href="https://www.nakama.in/contact">book a call</a>.</p>
+<p>If you want to know which prompts your buyers ask and whether ChatGPT names you, we can map it in one call. See how <a href="https://www.nakama.in/services/aeo">our AEO agency</a> works or <a href="https://www.nakama.in/contact">book a call</a>.</p>
 <h2 id="about-the-author">About the author</h2>
 <div class="author-box" id="yash-kumar"><img src="/authors/yash-kumar-nakama-ceo.webp" srcset="/authors/yash-kumar-nakama-ceo.webp 400w, /authors/yash-kumar-nakama-ceo-800.webp 800w" sizes="96px" alt="Yash Kumar, Co-founder and CEO of Nakama Growth" width="96" height="96" loading="lazy" decoding="async"><div class="author-box-text"><p><a href="https://www.nakama.in/authors/yash-kumar" rel="author">Yash Kumar</a> is Co-founder and CEO of Nakama Growth, an AEO and AI visibility agency for SaaS, software and AI companies. He tracks how ChatGPT, Gemini, Perplexity and Google AI Overviews answer buyer prompts and publishes the results.</p></div></div>`;
 
@@ -760,7 +760,7 @@ export const bestAeoAgenciesIndiaArticle: Article = {
  {
  "heading": "Where does your brand stand in AI answers today?",
  "paragraphs": [
-  "If you want to know which prompts your buyers ask and whether ChatGPT names you, we can map it in one call. See our AEO services or book a call."
+  "If you want to know which prompts your buyers ask and whether ChatGPT names you, we can map it in one call. See how our AEO agency works or book a call."
  ]
 },
  {

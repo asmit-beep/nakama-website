@@ -59,7 +59,7 @@
 .sm-rd-meta{display:flex;align-items:center;gap:6px;font-size:11px;color:#8ba2ad}.sm-rd-meta b{color:#d7dadc}.sm-rd-meta em{font-style:normal;color:#ff8717;font-weight:600;margin-left:4px}
 .sm-rd-sub{width:18px;height:18px;border-radius:50%;background:#0079d3}
 .sm-rd-u{width:18px;height:18px;border-radius:50%}.u1{background:linear-gradient(135deg,#46d160,#0dd3bb)}.u2{background:linear-gradient(135deg,#ff66ac,#7193ff)}
-.sm-rd-post h4{font-size:17px;line-height:1.3;color:#f2f4f5;font-weight:700;margin:6px 0}
+.cardboard-features .surface-mock .sm-rd-post .sm-rd-title{font-size:17px;line-height:1.3;color:#f2f4f5;font-weight:700;margin:6px 0;letter-spacing:normal}
 .sm-rd-post p,.sm-rd-comment p{font-size:12.5px;line-height:1.55;color:#c9d1d4}
 .sm-rd-bar{display:flex;gap:8px;margin-top:9px}.sm-rd-bar span{font-size:11px;font-weight:600;background:#1a282d;border-radius:999px;padding:5px 11px;color:#d7dadc}
 .sm-rd-bar.small span{background:none;padding:2px 6px}
@@ -87,12 +87,12 @@
 .sm-yt-thumb .t{position:absolute;right:7px;bottom:9px;background:#000c;font-size:11px;font-weight:600;padding:1px 5px;border-radius:4px}
 .sm-yt-thumb .prog{position:absolute;left:0;bottom:0;height:3px;width:38%;background:#ff0000}
 .sm-yt-thumb.plain{background:linear-gradient(135deg,#2b3a4a,#11161c);height:110px;width:196px}
-.sm-yt-info h4{font-size:15.5px;line-height:1.35;font-weight:600;color:#f1f1f1}
+.cardboard-features .surface-mock .sm-yt-info .sm-yt-title{font-size:15.5px;line-height:1.35;font-weight:600;color:#f1f1f1;margin:0;letter-spacing:normal}
 .sm-yt-info p{font-size:11.5px;color:#aaa;margin-top:5px}
 .sm-yt-info .ch{display:flex;align-items:center;gap:7px;margin-top:9px}.sm-yt-info .ch i{width:20px;height:20px;border-radius:50%;background:linear-gradient(135deg,#f07c32,#ffd9b8)}
 .sm-yt-info .desc{margin-top:9px;line-height:1.45}
 .sm-yt-chap{display:inline-block;margin-top:9px;font-size:10.5px;color:#aaa;background:#272727;border-radius:6px;padding:4px 8px}
-.sm-yt-result.dim{opacity:.55}.sm-yt-result.dim h4{font-size:13.5px}
+.sm-yt-result.dim{opacity:.55}.cardboard-features .surface-mock .sm-yt-result.dim .sm-yt-title{font-size:13.5px}
 
 /* Quora */
 .sm-qa{height:100%;background:#f1f2f2;color:#282829;font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
@@ -101,7 +101,7 @@
 .sm-qa-search{flex:1;max-width:330px;height:30px;border:1px solid #dee0e1;border-radius:4px;display:flex;align-items:center;padding:0 12px;font-size:12px;color:#939598}
 .sm-qa-btn{margin-left:auto;font-size:11.5px;font-weight:600;color:#fff;background:#b92b27;border-radius:999px;padding:7px 14px}
 .sm-qa-body{margin:14px 40px;background:#fff;border:1px solid #dee0e1;border-radius:6px;padding:16px 20px;display:flex;flex-direction:column;gap:10px}
-.sm-qa-body h4{font-size:19px;line-height:1.3;font-weight:700;color:#282829}
+.cardboard-features .surface-mock .sm-qa-body .sm-qa-title{font-size:19px;line-height:1.3;font-weight:700;color:#282829;margin:0;letter-spacing:normal}
 .sm-qa-qbar{display:flex;gap:10px;padding-bottom:12px;border-bottom:1px solid #dee0e1}.sm-qa-qbar span{font-size:11.5px;color:#636466;border:1px solid #dee0e1;border-radius:999px;padding:5px 12px}
 .sm-qa-qbar span:first-child{color:#2e69ff;border-color:#2e69ff55}
 .sm-qa-who{display:flex;align-items:center;gap:10px}.sm-qa-who i{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#ffb38a,#b05a3c)}

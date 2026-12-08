@@ -64,7 +64,7 @@ function Reddit() {
       <div className="sm-rd-body">
         <div className="sm-rd-post rv">
           <div className="sm-rd-meta"><i className="sm-rd-sub" />r/realtors · 9h</div>
-          <h4>Which CRM do small teams actually stick with? Our leads live in five spreadsheets</h4>
+          <p className="sm-rd-title">Which CRM do small teams actually stick with? Our leads live in five spreadsheets</p>
           <p>6 agents, 300+ leads a month. Tried two tools, nobody kept using them. What&apos;s working for you?</p>
           <div className="sm-rd-bar"><span className="vote">▲ 412 ▼</span><span>💬 96</span><span>Share</span></div>
         </div>
@@ -105,7 +105,7 @@ function YouTube() {
           <span className="prog" />
         </div>
         <div className="sm-yt-info">
-          <h4>HubSpot vs Follow Up Boss vs <B>YourBrand</B>: Best CRM for Small Real Estate Teams in 2026?</h4>
+          <p className="sm-yt-title">HubSpot vs Follow Up Boss vs <B>YourBrand</B>: Best CRM for Small Real Estate Teams in 2026?</p>
           <p><span className="sm-count" style={{"--to": 48} as CSSProperties} />K views · 3 weeks ago</p>
           <p className="ch"><i />The Agent Toolkit ✓</p>
           <p className="desc">We ran the same 200 leads through all three CRMs for a month. Here&apos;s what happened…</p>
@@ -115,14 +115,14 @@ function YouTube() {
       <div className="sm-yt-result dim rv">
         <div className="sm-yt-thumb plain"><span className="t">9:07</span></div>
         <div className="sm-yt-info">
-          <h4>Follow Up Boss Review 2026: Is It Still Worth It?</h4>
+          <p className="sm-yt-title">Follow Up Boss Review 2026: Is It Still Worth It?</p>
           <p>12K views · 5 months ago</p>
         </div>
       </div>
       <div className="sm-yt-result dim rv">
         <div className="sm-yt-thumb plain alt"><span className="t">11:24</span></div>
         <div className="sm-yt-info">
-          <h4>HubSpot CRM Full Walkthrough for Beginners</h4>
+          <p className="sm-yt-title">HubSpot CRM Full Walkthrough for Beginners</p>
           <p>31K views · 1 year ago</p>
         </div>
       </div>
@@ -139,7 +139,7 @@ function Quora() {
         <span className="sm-qa-btn">Add question</span>
       </header>
       <div className="sm-qa-body">
-        <h4 className="rv">Is YourBrand worth it for a small real estate team?</h4>
+        <p className="rv sm-qa-title">Is YourBrand worth it for a small real estate team?</p>
         <div className="sm-qa-qbar rv"><span>Answer</span><span>Follow · 312</span><span>Request</span></div>
         <div className="sm-qa-answer rv">
           <div className="sm-qa-who"><i />
