@@ -8,7 +8,7 @@ import type {Article} from './articles';
  */
 export const ANSWER_ENGINE_OPTIMIZATION_PUBLISHED_AT = '2026-10-25T16:13:12+05:30';
 const PUBLISHED_AT = ANSWER_ENGINE_OPTIMIZATION_PUBLISHED_AT;
-const MODIFIED_AT = '2026-11-18T02:57:00+05:30';
+const MODIFIED_AT = '2026-12-09T03:20:00+05:30';
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const dayOf = (iso: string) => iso.slice(0, 10);
@@ -167,9 +167,10 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <p>Off-site presence shows up in Google's AI features too. <a href="https://ahrefs.com/blog/ai-overview-brand-correlation/">Ahrefs' 2025 study of 75,000 brands</a> found brand web mentions correlated at 0.664 with AI Overview brand visibility. Backlinks correlated at 0.218.</p>
 <p>That is a correlation study, so it shows a pattern and doesn't prove cause. It still points the same way as the ChatGPT data: being talked about across the web matters for comparative questions.</p>
 <h3 id="does-each-engine-behave-the-same">Does each engine behave the same?</h3>
-<p>No. Each engine uses its own crawler, index and model, so the same prompt can cite different sources. Google says AI Overviews and AI Mode may use different models and techniques. Search behaviour also shifts over time, and location settings change results, so test each engine separately with the same prompt set.</p>
-<div class="article-table"><table><thead><tr><th scope="col">Engine</th><th scope="col">How it finds sources</th><th scope="col">Crawler or control</th><th scope="col">Known caveat</th></tr></thead><tbody><tr><td>Google AI Overviews</td><td>Query fan-out across related searches</td><td>Googlebot; page must be indexed and snippet-eligible</td><td>Often doesn't trigger; only 37.9% of citations overlap the top 10</td></tr><tr><td>Google AI Mode</td><td>Query fan-out; built for comparisons and reasoning</td><td>Googlebot</td><td>May use different models from AI Overviews, so links vary</td></tr><tr><td>ChatGPT</td><td>Fan-out on some responses; frequent <code>site:</code> searches of brand sites</td><td>OAI-SearchBot for search; GPTBot is separate and for training</td><td>Uses in-app location, down to city, per <a href="https://arxiv.org/abs/2610.24081">one 2026 study</a></td></tr><tr><td>Perplexity</td><td>Surfaces and links websites in its search results</td><td><a href="https://docs.perplexity.ai/docs/resources/perplexity-crawlers">PerplexityBot</a></td><td>Source selection details not confirmed from vendor docs</td></tr><tr><td>Claude</td><td>Search indexing by Claude-SearchBot</td><td><a href="https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler">Claude-SearchBot</a>; blocking it may reduce visibility in search results</td><td><a href="https://writesonic.com/blog/claude-new-search-index">One report</a> suggests search behaviour changed around 5 Oct 2026; Anthropic hasn't confirmed it</td></tr><tr><td>Gemini</td><td>Not confirmed from vendor docs</td><td>Not confirmed from vendor docs</td><td>Uses connection country for location, per one 2026 API study</td></tr></tbody></table></div>
-<p><em>Data checked 25 Oct 2026.</em></p>
+<p>No. Each engine uses its own crawler, index and model, so the same prompt can cite different sources. Google says AI Overviews and AI Mode may use different models and techniques. Search behavior also shifts over time, and location settings change results, so test each engine separately with the same prompt set.</p>
+<div class="article-table"><table><thead><tr><th scope="col">Engine</th><th scope="col">How it finds sources</th><th scope="col">Crawler or control</th><th scope="col">Known caveat</th></tr></thead><tbody><tr><td>Google AI Overviews</td><td>Query fan-out across related searches</td><td>Googlebot; page must be indexed and snippet-eligible</td><td>Often doesn't trigger; only 37.9% of citations overlap the top 10</td></tr><tr><td>Google AI Mode</td><td>Query fan-out; built for comparisons and reasoning</td><td>Googlebot</td><td>May use different models from AI Overviews, so links vary</td></tr><tr><td>ChatGPT</td><td>Fan-out on some responses; frequent <code>site:</code> searches of brand sites</td><td>OAI-SearchBot for search; GPTBot is separate and for training</td><td>Uses in-app location, down to city, per <a href="https://arxiv.org/abs/2610.24081">one 2026 study</a></td></tr><tr><td>Perplexity</td><td>Surfaces and links websites in its search results</td><td><a href="https://docs.perplexity.ai/docs/resources/perplexity-crawlers">PerplexityBot</a></td><td>Source selection details not confirmed from vendor docs</td></tr><tr><td>Claude</td><td>Search indexing by Claude-SearchBot</td><td><a href="https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler">Claude-SearchBot</a>; blocking it may reduce visibility in search results</td><td><a href="https://writesonic.com/blog/claude-new-search-index">One report</a> suggests search behavior changed around 5 Oct 2026; Anthropic hasn't confirmed it</td></tr><tr><td>Gemini</td><td>Grounds some app answers in Google Search results and shows source links when available</td><td>Googlebot, since Google grounds from its Search index; Google-Extended limits training and non-Search grounding</td><td>Not every answer shows sources; uses connection country for location, per one 2026 API study</td></tr></tbody></table></div>
+<p><em>Data checked 25 Oct 2026. Gemini row updated 9 Dec 2026.</em></p>
+<p>For what Google now documents about the Gemini app, see <a href="https://www.nakama.in/journal/how-to-get-cited-by-gemini">how to get cited by Gemini</a>.</p>
 <p>ChatGPT's source mix is moving fast. Ahrefs' Brand Radar data shows Reddit citations in ChatGPT dropped 88% in six months. Wikipedia fell from 1 in 7 answers to 1 in 35, and YouTube from about 1 in 370 answers to 1 in 500.</p>
 <p>Reddit still matters for ChatGPT research. It was the ninth most <code>site:</code> searched domain in the same study, which suggests ChatGPT still checks it for real user opinions.</p>
 <p>Google AI Overviews weigh sources differently. In Ahrefs' March 2026 study, YouTube made up <a href="https://ahrefs.com/blog/ai-overview-citations-top-10/#nonranking-citations">5.6% of all AI Overview citations and 18.2% of the citations that came from beyond the top 100</a>.</p>
@@ -182,7 +183,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <p>Google states its AI features have no extra technical requirements beyond indexing and snippet eligibility. Spend that effort on the other engines' crawlers instead.</p>
 <h3 id="step-2-which-buyer-prompts-should-you-track">Step 2: Which buyer prompts should you track?</h3>
 <p>Track the prompts a buyer types before shortlisting a tool. Group them into factual prompts about your pricing, features and integrations, comparison prompts against named rivals, and category prompts such as "best tool for X". Run each group on every engine you care about and record who gets cited.</p>
-<p>Set location on purpose. In one 2026 API test, ChatGPT used the location set in the app and Gemini used the country of the connection. App behaviour may differ, so test from the markets you sell into.</p>
+<p>Set location on purpose. In one 2026 API test, ChatGPT used the location set in the app and Gemini used the country of the connection. App behavior may differ, so test from the markets you sell into.</p>
 <h3 id="step-3-how-do-you-build-fact-pages-ai-trusts">Step 3: How do you build fact pages AI trusts?</h3>
 <p>Build one clear page for each fact a buyer asks about: pricing, features, integrations, security and compliance, and changes. Put the facts in plain text with dates. Because factual prompts cite official sources 84.4% of the time in Ahrefs' test, these pages are your best shot at owning those answers.</p>
 <p>Keep numbers visible on the page. Plan names, seat prices and limits should be readable text, since Google asks that important content be available in textual form.</p>
@@ -307,15 +308,16 @@ export const answerEngineOptimizationArticle: Article = {
  {
   "heading": "Does each engine behave the same?",
   "paragraphs": [
-   "No. Each engine uses its own crawler, index and model, so the same prompt can cite different sources. Google says AI Overviews and AI Mode may use different models and techniques. Search behaviour also shifts over time, and location settings change results, so test each engine separately with the same prompt set.",
+   "No. Each engine uses its own crawler, index and model, so the same prompt can cite different sources. Google says AI Overviews and AI Mode may use different models and techniques. Search behavior also shifts over time, and location settings change results, so test each engine separately with the same prompt set.",
    "Engine | How it finds sources | Crawler or control | Known caveat",
    "Google AI Overviews | Query fan-out across related searches | Googlebot; page must be indexed and snippet-eligible | Often doesn't trigger; only 37.9% of citations overlap the top 10",
    "Google AI Mode | Query fan-out; built for comparisons and reasoning | Googlebot | May use different models from AI Overviews, so links vary",
    "ChatGPT | Fan-out on some responses; frequent site: searches of brand sites | OAI-SearchBot for search; GPTBot is separate and for training | Uses in-app location, down to city, per one 2026 study",
    "Perplexity | Surfaces and links websites in its search results | PerplexityBot | Source selection details not confirmed from vendor docs",
-   "Claude | Search indexing by Claude-SearchBot | Claude-SearchBot; blocking it may reduce visibility in search results | One report suggests search behaviour changed around 5 Oct 2026; Anthropic hasn't confirmed it",
-   "Gemini | Not confirmed from vendor docs | Not confirmed from vendor docs | Uses connection country for location, per one 2026 API study",
-   "Data checked 25 Oct 2026.",
+   "Claude | Search indexing by Claude-SearchBot | Claude-SearchBot; blocking it may reduce visibility in search results | One report suggests search behavior changed around 5 Oct 2026; Anthropic hasn't confirmed it",
+   "Gemini | Grounds some app answers in Google Search results and shows source links when available | Googlebot, since Google grounds from its Search index; Google-Extended limits training and non-Search grounding | Not every answer shows sources; uses connection country for location, per one 2026 API study",
+   "Data checked 25 Oct 2026. Gemini row updated 9 Dec 2026.",
+   "For what Google now documents about the Gemini app, see how to get cited by Gemini.",
    "ChatGPT's source mix is moving fast. Ahrefs' Brand Radar data shows Reddit citations in ChatGPT dropped 88% in six months. Wikipedia fell from 1 in 7 answers to 1 in 35, and YouTube from about 1 in 370 answers to 1 in 500.",
    "Reddit still matters for ChatGPT research. It was the ninth most site: searched domain in the same study, which suggests ChatGPT still checks it for real user opinions.",
    "Google AI Overviews weigh sources differently. In Ahrefs' March 2026 study, YouTube made up 5.6% of all AI Overview citations and 18.2% of the citations that came from beyond the top 100."
@@ -339,7 +341,7 @@ export const answerEngineOptimizationArticle: Article = {
   "heading": "Step 2: Which buyer prompts should you track?",
   "paragraphs": [
    "Track the prompts a buyer types before shortlisting a tool. Group them into factual prompts about your pricing, features and integrations, comparison prompts against named rivals, and category prompts such as \"best tool for X\". Run each group on every engine you care about and record who gets cited.",
-   "Set location on purpose. In one 2026 API test, ChatGPT used the location set in the app and Gemini used the country of the connection. App behaviour may differ, so test from the markets you sell into."
+   "Set location on purpose. In one 2026 API test, ChatGPT used the location set in the app and Gemini used the country of the connection. App behavior may differ, so test from the markets you sell into."
   ]
  },
  {
