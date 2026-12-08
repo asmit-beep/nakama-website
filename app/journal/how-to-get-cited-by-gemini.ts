@@ -11,9 +11,9 @@ import {journalCta, QUOTE_URL, stripJournalCta} from './cta';
  * llms.txt, llms-full.txt, RSS, /resources, the author page and other listings.
  * Set PREVIEW to false only on a merge GO.
  */
-const PUBLISHED_AT = '2026-12-08T19:00:00+05:30';
-const MODIFIED_AT = '2026-12-08T19:00:00+05:30';
-const PREVIEW = true;
+const PUBLISHED_AT = '2026-12-09T03:09:00+05:30';
+const MODIFIED_AT = '2026-12-09T03:09:00+05:30';
+const PREVIEW = false;
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const dayOf = (iso: string) => iso.slice(0, 10);
