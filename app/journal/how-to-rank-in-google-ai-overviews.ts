@@ -238,7 +238,7 @@ export const howToRankInGoogleAiOverviewsArticle: Article = {
  description: "How to rank in Google AI Overviews in 2026: what Google says, what the citation data shows, and the tactics that get pages cited.",
  readTime: '12 min read',
  motif: 'guide',
- metaTitle: "How to rank in Google AI Overviews (2026 guide) | Nakama Growth",
+ metaTitle: "How to Rank in Google AI Overviews: Tactics for 2026",
  date: dayOf(MODIFIED_AT),
  publishedAt: PUBLISHED_AT,
  modifiedAt: MODIFIED_AT,

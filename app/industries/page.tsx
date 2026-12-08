@@ -9,7 +9,7 @@ const PREVIEW = false;
 
 const SLUG = '/industries';
 const TITLE = 'Industries We Serve: GEO & AI Visibility by Sector | Nakama';
-const META = 'Industry pages for GEO, AEO and AI visibility: healthcare, ecommerce, real estate, fintech, law firms and automotive. SaaS, tech and AI run through our services.';
+const META = 'GEO and AEO for healthcare, ecommerce, real estate, fintech, law firms and automotive brands, from Nakama Growth. SaaS, tech and AI companies: see our services.';
 const LEAD = 'AI answers each industry differently. We build visibility around the sources and prompts that matter in yours.';
 const ENTITY = 'Nakama Growth helps brands get named, cited and recommended in ChatGPT, Perplexity, Gemini and Google AI Overviews, with industry pages where the rules change most.';
 const WHY_LEAD = 'The method stays the same in every industry. What changes is what buyers ask, which sources engines trust, and how risky a claim is.';

@@ -242,7 +242,7 @@ export const answerEngineOptimizationArticle: Article = {
  description: "Answer engine optimization for SaaS, step by step: fact pages AI cites, off-site mentions for comparison prompts and how to track citations.",
  readTime: '13 min read',
  motif: 'guide',
- metaTitle: "Answer engine optimization for SaaS: 2026 playbook | Nakama Growth",
+ metaTitle: "Answer Engine Optimization Playbook for SaaS | Nakama Growth",
  date: dayOf(MODIFIED_AT),
  publishedAt: PUBLISHED_AT,
  modifiedAt: MODIFIED_AT,

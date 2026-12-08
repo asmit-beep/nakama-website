@@ -166,7 +166,7 @@ export function EarnDash({step}: {step: number}) {
         <div className="dx-body dx-in dx-earn0" key="e0">
           <div className="dx-draft">
             <small>Draft · answer-first</small>
-            <h4>What&apos;s the best payroll software for a startup?</h4>
+            <p className="dx-draft-q">What&apos;s the best payroll software for a startup?</p>
             <p><mark>For teams under 50, tools like YourBrand cut payroll from a day to under an hour</mark>, because filings and payslips run automatically. Larger companies with complex benefits may prefer NorthPeak.</p>
             <p className="dim">Source: 2026 survey of 140 startup founders · full method linked</p>
           </div>

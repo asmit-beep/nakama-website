@@ -497,7 +497,7 @@ export const bestAeoConsultantsArticle: Article = {
  description: DESCRIPTION,
  readTime: '19 min read',
  motif: 'guide',
- metaTitle: TITLE,
+ metaTitle: 'Best AEO Consultants (2026): Independent Experts Compared',
  date: dayOf(MODIFIED_AT),
  publishedAt: PUBLISHED_AT,
  modifiedAt: MODIFIED_AT,

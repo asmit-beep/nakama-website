@@ -11,7 +11,7 @@ const synupStudy = !SYNUP_PREVIEW || process.env.VERCEL_ENV !== 'production';
 
 const TITLE = 'Generative Engine Optimization Services for SaaS, Tech & AI | Nakama Growth';
 const DESCRIPTION = 'Generative engine optimization services for SaaS, tech and AI. We audit where AI names your competitors, then build product context and sources ChatGPT, Perplexity, Gemini and Google AI Overviews cite.';
-const META_DESCRIPTION = 'Generative engine optimization services for SaaS, tech and AI. We audit AI competitor mentions and build sources ChatGPT, Perplexity and AI Overviews cite.';
+const META_DESCRIPTION = 'Generative engine optimization services for SaaS, tech and AI from Nakama Growth, a GEO agency building the sources ChatGPT, Perplexity and AI Overviews cite.';
 
 export const metadata: Metadata = pageMeta('/services/geo', {title: TITLE, description: META_DESCRIPTION});
 
@@ -145,7 +145,7 @@ export default function GeoServices() {
       <p className="geo-who"><span className="geo-dot" aria-hidden="true" />For SaaS, tech &amp; AI teams</p>
       <p className="geo-eyebrow">Build a brand AI understands.</p>
       <h1>Generative engine optimization services <em>for SaaS, tech and AI.</em></h1>
-      <p className="geo-lead">Our generative engine optimization services audit where AI names your competitors, then build the product context and third-party sources ChatGPT, Perplexity, Gemini and Google AI Overviews cite.</p>
+      <p className="geo-lead">Nakama Growth is a GEO agency: our generative engine optimization services audit where AI names your competitors, then build the product context and third-party sources ChatGPT, Perplexity, Gemini and Google AI Overviews cite.</p>
       <div className="geo-ctas">
        <QuoteLink className="geo-btn geo-btn-primary" />
        <BookLink className="geo-btn geo-btn-ghost" />

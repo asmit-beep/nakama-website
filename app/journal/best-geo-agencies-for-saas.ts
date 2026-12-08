@@ -236,11 +236,11 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <li><strong>Choose it if:</strong> you can commit for a year.</li>
 </ul>
 <h2 id="3-nakama-best-for-off-site-ai-mentions">3. Nakama: best for off-site AI mentions</h2>
-<p>Nakama Growth works only on AEO and GEO. Its GEO work focuses on the outside sources AI engines draw on, such as Reddit, YouTube, Quora and publishing platforms, and its AEO work adds answer-first pages on your own site.</p>
+<p>Nakama Growth works only on AEO and GEO. As a <a href="https://www.nakama.in/services/geo">GEO agency</a>, it focuses on the outside sources AI engines draw on, such as Reddit, YouTube, Quora and publishing platforms, and its AEO work adds answer-first pages on your own site.</p>
 <ul>
 <li><strong>Based in:</strong> Delhi (founded in 2026).</li>
 <li><strong>SaaS focus:</strong> its pricing page lists "SaaS and software companies" first under good fit.</li>
-<li><strong>Services:</strong> buyer prompt map, tracking across four engines, YouTube, disclosed Reddit and Quora answers, Medium, Substack and LinkedIn articles, digital PR, G2, all published off your website (<a href="https://www.nakama.in/services/geo">GEO services</a>), plus AEO answer pages on your own site.</li>
+<li><strong>Services:</strong> buyer prompt map, tracking across four engines, YouTube, disclosed Reddit and Quora answers, Medium, Substack and LinkedIn articles, digital PR, G2, all published off your website, plus AEO answer pages on your own site.</li>
 <li><strong>SaaS proof:</strong> named clients include Synup, Inventive AI, HubEngage and StarAgile (see the <a href="https://www.nakama.in/work">case studies</a>).</li>
 <li><strong>Pricing:</strong> one plan, quoted after a 15-minute call (<a href="https://www.nakama.in/pricing">get a GEO quote</a>).</li>
 <li><strong>Weakness:</strong> Nakama Growth leads with off-site sources and handles on-site answer pages through AEO. It publishes no prices, and its <a href="https://www.nakama.in/work">Work page</a> has only two full dated case studies so far.</li>
@@ -453,10 +453,10 @@ export const bestGeoAgenciesForSaasArticle: Article = {
  {
   "heading": "3. Nakama: best for off-site AI mentions",
   "paragraphs": [
-   "Nakama Growth works only on AEO and GEO. Its GEO work focuses on the outside sources AI engines draw on, such as Reddit, YouTube, Quora and publishing platforms, and its AEO work adds answer-first pages on your own site.",
+   "Nakama Growth works only on AEO and GEO. As a GEO agency, it focuses on the outside sources AI engines draw on, such as Reddit, YouTube, Quora and publishing platforms, and its AEO work adds answer-first pages on your own site.",
    "Based in: Delhi (founded in 2026).",
    "SaaS focus: its pricing page lists \"SaaS and software companies\" first under good fit.",
-   "Services: buyer prompt map, tracking across four engines, YouTube, disclosed Reddit and Quora answers, Medium, Substack and LinkedIn articles, digital PR, G2, all published off your website ( GEO services ), plus AEO answer pages on your own site.",
+   "Services: buyer prompt map, tracking across four engines, YouTube, disclosed Reddit and Quora answers, Medium, Substack and LinkedIn articles, digital PR, G2, all published off your website, plus AEO answer pages on your own site.",
    "SaaS proof: named clients include Synup, Inventive AI, HubEngage and StarAgile (see the case studies).",
    "Pricing: one plan, quoted after a 15-minute call ( get a GEO quote ).",
    "Weakness: Nakama Growth leads with off-site sources and handles on-site answer pages through AEO. It publishes no prices, and its Work page has only two full dated case studies so far.",
