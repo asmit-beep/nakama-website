@@ -293,7 +293,7 @@ ${figure('geo-aeo-pricing-90-day', TIMELINE_ALT, 1600, 700)}
 <p>The simplest fix is to send every agency the same brief, then compare scope line by line instead of headline price.</p>
 <h2 id="what-does-nakamas-geo-and-aeo-plan-include">What does Nakama's GEO and AEO plan include?</h2>
 <p>Nakama Growth sells one all-inclusive plan, with no tiers or add-ons, and quotes it after a 15-minute call. The plan covers GEO and AEO strategy, content, community, video, digital PR and monthly reporting with one dedicated strategist. We ask for a three-month minimum, so we are not a fit for a one-off sprint.</p>
-<p>See what the plan includes on our <a href="https://www.nakama.in/services/geo">GEO service</a> and <a href="https://www.nakama.in/services/aeo">AEO service</a> pages.</p>
+<p>See what the plan includes on our <a href="https://www.nakama.in/services/geo">GEO service</a> page and our <a href="https://www.nakama.in/services/aeo">AEO agency</a> page.</p>
 ${cta1}
 <h2 id="faq">FAQ</h2>
 ${faqHtml}
@@ -473,7 +473,7 @@ export const geoAeoPricingArticle: Article = {
    heading: "What does Nakama's GEO and AEO plan include?",
    paragraphs: [
     'Nakama Growth sells one all-inclusive plan, with no tiers or add-ons, and quotes it after a 15-minute call. The plan covers GEO and AEO strategy, content, community, video, digital PR and monthly reporting with one dedicated strategist. We ask for a three-month minimum, so we are not a fit for a one-off sprint.',
-    'See what the plan includes on our GEO service and AEO service pages.',
+    'See what the plan includes on our GEO service page and our AEO agency page.',
    ],
   },
   {

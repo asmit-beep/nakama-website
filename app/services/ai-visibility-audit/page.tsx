@@ -220,7 +220,7 @@ export default function AiVisibilityAuditPage() {
        <div className="repx-g">
         <div className="pg" data-r="t">
          <i className="md" />
-         <h4>Per-engine results <span>dated runs<span className="run-dates">{` · ${REPORT_RUN_DATE}`}</span></span></h4>
+         <p className="pg-h">Per-engine results <span>dated runs<span className="run-dates">{` · ${REPORT_RUN_DATE}`}</span></span></p>
          <table className="rt2">
           <tbody>
            <tr><th>Engine</th><th>Run date</th><th>Mentioned</th><th>Recommended</th><th>Cited</th></tr>
@@ -239,12 +239,12 @@ export default function AiVisibilityAuditPage() {
         </div>
         <div className="pg" data-r="q">
          <i className="md" />
-         <h4>Verbatim answer quote <span>Engine B · 15 Oct</span></h4>
+         <p className="pg-h">Verbatim answer quote <span>Engine B · 15 Oct</span></p>
          <div className="quote flat">“For mid-market teams, <Bar /> is often recommended for onboarding, while <Bar size="l" /> is cited for pricing and <Bar size="s" /> for integrations…”<small>Brand redacted · engine + date shown</small></div>
         </div>
         <div className="pg" data-r="s">
          <i className="md" />
-         <h4>Citation source map <span>top gaps</span></h4>
+         <p className="pg-h">Citation source map <span>top gaps</span></p>
          <ul className="src">
           {SOURCES.map(([name, present]) => (
            <li key={name}><span>{name}</span><span className={present ? 'pill on' : 'pill'}>{present ? 'Present' : 'Missing'}</span></li>
@@ -253,7 +253,7 @@ export default function AiVisibilityAuditPage() {
         </div>
         <div className="pg" data-r="f">
          <i className="md" />
-         <h4>Top three fixes <span>re-test 30 Nov</span></h4>
+         <p className="pg-h">Top three fixes <span>re-test 30 Nov</span></p>
          <ol className="fix">
           {FIXES.map(([title, detail], i) => (
            <li key={title}>
@@ -299,7 +299,7 @@ export default function AiVisibilityAuditPage() {
       <div className="mcmp">
        {CMP.map(([label, free, paid]) => (
         <div className="pair" key={label}>
-         <h4>{label}</h4>
+         <p className="pair-h">{label}</p>
          <div>
           <span><b>Free AI visibility check</b>{free}</span>
           <span className="pp"><b><i className="dot" aria-hidden="true" />Paid audit</b>{paid}</span>

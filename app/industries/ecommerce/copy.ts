@@ -10,7 +10,7 @@
 export const PREVIEW = false;
 
 export const SLUG = '/industries/ecommerce';
-export const TITLE = 'Ecommerce GEO Agency | AI Visibility for Ecommerce Brands | Nakama Growth';
+export const TITLE = 'Ecommerce GEO Agency for Online Brands | Nakama Growth';
 export const META = 'Ecommerce GEO agency helping DTC, Shopify and online store brands get named, cited and recommended in AI shopping answers. Nakama Growth.';
 
 export const EYEBROW = 'Ecommerce';
