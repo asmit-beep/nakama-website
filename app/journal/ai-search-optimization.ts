@@ -22,7 +22,7 @@ const modifiedDate = shortDate(MODIFIED_AT);
 const SLUG = 'ai-search-optimization';
 const H1 = 'What Is AI Search Optimization? GEO, AEO and LLMO Explained';
 const META_TITLE = 'What Is AI Search Optimization? GEO, AEO and LLMO Explained';
-const DESCRIPTION = 'What is AI search optimization? A plain definition, how it differs from SEO, why GEO, AEO and LLMO all name it, and the levers that get your brand cited by AI.';
+const DESCRIPTION = 'What is AI search optimization? A plain definition, how it differs from SEO, why GEO, AEO and LLMO all name it, and the levers that get your brand cited.';
 const CANONICAL = `https://www.nakama.in/journal/${SLUG}`;
 const AUTHOR_URL = 'https://www.nakama.in/authors/asmit-choudhary';
 const CRUMB = 'What Is AI Search Optimization?';
@@ -222,7 +222,7 @@ ${h2('About the author')}
 ${authorBox}`;
 
 if (META_TITLE.length !== 59) throw new Error(`ai-search-optimization: meta title is ${META_TITLE.length} chars`);
-if (DESCRIPTION.length !== 159) throw new Error(`ai-search-optimization: description is ${DESCRIPTION.length} chars`);
+if (DESCRIPTION.length !== 153) throw new Error(`ai-search-optimization: description is ${DESCRIPTION.length} chars`);
 if ((bodyHtml.match(/<h1\b/g) || []).length !== 1) throw new Error('ai-search-optimization: expected one H1');
 if (bodyHtml.includes('PLACEHOLDER') || bodyHtml.includes('Book a call (site-wide modal)') || bodyHtml.includes('{{') || bodyHtml.includes('<script')) {
  throw new Error('ai-search-optimization: forbidden marker left in the page');
