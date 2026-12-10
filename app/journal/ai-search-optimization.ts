@@ -2,17 +2,17 @@ import type {Article} from './articles';
 import {journalCta, stripJournalCta} from './cta';
 
 /**
- * Preview ship time. ISO 8601 with +05:30, seconds 00.
- * PUBLISHED_AT and MODIFIED_AT feed datePublished, dateModified, og/article times
- * and the visible "Updated ..." line. They stay equal on this first preview.
+ * Ship time. ISO 8601 with +05:30, seconds 00.
+ * PUBLISHED_AT and MODIFIED_AT feed datePublished, dateModified, og/article times,
+ * the visible "Updated ..." line and, with PREVIEW false, the sitemap lastmod via `date`.
+ * They stay equal at first publish.
  *
- * PREVIEW true: noindex,follow (the Article preview default when nofollow is omitted),
- * and this note stays out of the sitemap, llms.txt, llms-full.txt, RSS, /resources
- * and the author index. feedArticles, articlesBy and the resources page filter on noindex.
+ * PREVIEW false: robots index,follow. The note is in the sitemap, llms.txt,
+ * llms-full.txt, RSS, the resources index and the author index.
  */
-const PUBLISHED_AT = '2026-12-10T20:28:00+05:30';
-const MODIFIED_AT = '2026-12-10T20:28:00+05:30';
-const PREVIEW = true;
+const PUBLISHED_AT = '2026-12-10T21:24:00+05:30';
+const MODIFIED_AT = '2026-12-10T21:24:00+05:30';
+const PREVIEW = false;
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const dayOf = (iso: string) => iso.slice(0, 10);
@@ -365,7 +365,7 @@ export const aiSearchOptimizationArticle: Article = {
  publishedAt: PUBLISHED_AT,
  modifiedAt: MODIFIED_AT,
  authorName: 'Asmit Choudhary',
- /** PREVIEW true: noindex,follow, and this note stays out of the sitemap, llms files, RSS, resources and the author index. */
+ /** PREVIEW false: index,follow, and this note is listed in the sitemap, llms files, RSS, resources and the author index. */
  noindex: PREVIEW,
  nextSlug: 'aeo-vs-seo-vs-geo',
  coverImage: {src: `/journal/${SLUG}/${SLUG}-hero.png`, width: 1600, height: 900},
