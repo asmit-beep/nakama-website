@@ -171,7 +171,7 @@ const faqLd = {
    "name": "Is AI SEO called GEO?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "AI SEO is often called GEO. AI SEO, GEO, AEO and LLMO are all used for the work of earning visibility in AI answers, and usage varies by vendor. Google calls it SEO. Pick one term for your team, define what it covers, and do not pay twice for the same work under two names."
+    "text": "AI SEO is often called GEO. AI SEO, GEO, AEO and LLMO are all used for the work of earning visibility in AI answers, and usage varies by vendor. Google calls it SEO. Pick one term for your team, define what it covers, and do not pay twice for the same work under two names. For the plain definition, see what AI search optimization is."
    }
   },
   {
@@ -377,7 +377,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <h3 id="is-aeo-a-part-of-geo">Is AEO a part of GEO?</h3>
 <p>AEO and GEO overlap. Some sources treat GEO as the wider term and AEO as the on-page answer work inside it, and that is the split this guide uses. Others use the two names for the same job. What matters is whether the work covers your own pages, third-party sources and measurement.</p>
 <h3 id="is-ai-seo-called-geo">Is AI SEO called GEO?</h3>
-<p>AI SEO is often called GEO. AI SEO, GEO, AEO and LLMO are all used for the work of earning visibility in AI answers, and usage varies by vendor. Google calls it SEO. Pick one term for your team, define what it covers, and do not pay twice for the same work under two names.</p>
+<p>AI SEO is often called GEO. AI SEO, GEO, AEO and LLMO are all used for the work of earning visibility in AI answers, and usage varies by vendor. Google calls it SEO. Pick one term for your team, define what it covers, and do not pay twice for the same work under two names. For the plain definition, see <a href="https://www.nakama.in/journal/ai-search-optimization">what AI search optimization is</a>.</p>
 <h3 id="how-do-i-show-up-in-google-ai-overviews">How do I show up in Google AI Overviews?</h3>
 <p>Get the page indexed and eligible for a snippet, then make it the best answer for the question. Google lists no extra technical requirements for AI Overviews and no special schema. Answer the question near the top, support it with original detail, keep the page crawlable, and check the Generative AI performance report in Search Console.</p>
 <h3 id="how-do-i-optimize-for-chatgpt">How do I optimize for ChatGPT?</h3>
@@ -560,7 +560,7 @@ export const aeoVsSeoVsGeoArticle: Article = {
  {
   "heading": "Is AI SEO called GEO?",
   "paragraphs": [
-   "AI SEO is often called GEO. AI SEO, GEO, AEO and LLMO are all used for the work of earning visibility in AI answers, and usage varies by vendor. Google calls it SEO. Pick one term for your team, define what it covers, and do not pay twice for the same work under two names."
+   "AI SEO is often called GEO. AI SEO, GEO, AEO and LLMO are all used for the work of earning visibility in AI answers, and usage varies by vendor. Google calls it SEO. Pick one term for your team, define what it covers, and do not pay twice for the same work under two names. For the plain definition, see what AI search optimization is."
   ]
  },
  {

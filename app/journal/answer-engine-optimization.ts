@@ -150,7 +150,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <h2 id="what-is-answer-engine-optimization-for-saas">What is answer engine optimization for SaaS?</h2>
 <p>Answer engine optimization (AEO) is how a brand gets found, trusted and cited when AI systems write an answer. For a SaaS company, that means showing up in buyer prompts such as "best CRM for startups", "Tool A vs Tool B" and "Tool A pricing", across ChatGPT, Perplexity, Gemini, Claude and Google's AI features.</p>
 <p>The target is the answer itself. A buyer who reads a shortlist in ChatGPT may never visit a results page, so being in that shortlist is the outcome that counts.</p>
-<p>If you want the differences between AEO, SEO and GEO, read our breakdown of <a href="https://www.nakama.in/journal/aeo-vs-seo-vs-geo">AEO vs SEO vs GEO</a>. This guide stays on the how-to.</p>
+<p>If you want the differences between AEO, SEO and GEO, read our breakdown of <a href="https://www.nakama.in/journal/aeo-vs-seo-vs-geo">AEO vs SEO vs GEO</a>. For the umbrella term, see <a href="https://www.nakama.in/journal/ai-search-optimization">what AI search optimization means</a>. This guide stays on the how-to.</p>
 <h2 id="how-do-answer-engines-choose-which-saas-sources-to-cite">How do answer engines choose which SaaS sources to cite?</h2>
 <p>Answer engines run one or more background searches, called query fan-out, then pick sources from what those searches return. <a href="https://developers.google.com/search/docs/appearance/ai-features">Google confirms</a> AI Overviews and AI Mode may use fan-out. Ahrefs found 14.4% of 66.6 million free, logged-out ChatGPT responses contained fan-out queries, at about 1.6 queries each. Your page has to match those searches.</p>
 <figure><img src="/journal/answer-engine-optimization/aeo-fanout-diagram.webp" alt="Diagram: buyer prompt fans out to own site and third-party sources, then AI answer" width="1600" height="900" loading="lazy" decoding="async"></figure>
@@ -277,7 +277,7 @@ export const answerEngineOptimizationArticle: Article = {
   "paragraphs": [
    "Answer engine optimization (AEO) is how a brand gets found, trusted and cited when AI systems write an answer. For a SaaS company, that means showing up in buyer prompts such as \"best CRM for startups\", \"Tool A vs Tool B\" and \"Tool A pricing\", across ChatGPT, Perplexity, Gemini, Claude and Google's AI features.",
    "The target is the answer itself. A buyer who reads a shortlist in ChatGPT may never visit a results page, so being in that shortlist is the outcome that counts.",
-   "If you want the differences between AEO, SEO and GEO, read our breakdown of AEO vs SEO vs GEO. This guide stays on the how-to."
+   "If you want the differences between AEO, SEO and GEO, read our breakdown of AEO vs SEO vs GEO. For the umbrella term, see what AI search optimization means. This guide stays on the how-to."
   ]
  },
  {
