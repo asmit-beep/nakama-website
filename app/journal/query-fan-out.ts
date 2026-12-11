@@ -7,8 +7,8 @@ import {journalCta, QUOTE_URL, stripJournalCta} from './cta';
  * og/article times and, because PREVIEW is false, the sitemap lastmod via `date`.
  * Publish dates are set to the real ship time in the final commit before merge.
  */
-const PUBLISHED_AT = '2026-12-12T09:00:00+05:30';
-const MODIFIED_AT = '2026-12-12T09:00:00+05:30';
+const PUBLISHED_AT = '2026-12-12T03:44:00+05:30';
+const MODIFIED_AT = '2026-12-12T03:44:00+05:30';
 const PREVIEW = false;
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
