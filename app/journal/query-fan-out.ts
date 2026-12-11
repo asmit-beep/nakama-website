@@ -2,11 +2,10 @@ import type {Article} from './articles';
 import {journalCta, QUOTE_URL, stripJournalCta} from './cta';
 
 /**
- * Preview branch. ISO 8601 with +05:30.
+ * Journal post: Query fan out. ISO 8601 with +05:30.
  * PUBLISHED_AT and MODIFIED_AT feed the visible freshness line, JSON-LD,
  * og/article times and, because PREVIEW is false, the sitemap lastmod via `date`.
- * PREVIEW stays false on this branch so the URL is in the generated sitemap.
- * Do not merge this branch to production until the note is cleared to go live.
+ * Publish dates are set to the real ship time in the final commit before merge.
  */
 const PUBLISHED_AT = '2026-12-12T09:00:00+05:30';
 const MODIFIED_AT = '2026-12-12T09:00:00+05:30';
@@ -204,7 +203,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <p>${FRESHNESS}</p>
 <p>By <a href="${AUTHOR_URL}" rel="author">Yash Kumar</a>, Co-founder and CEO, Nakama Growth</p>
 ${coverHtml}
-<p>Query fan out (also written query fan-out) is when an AI search feature writes its own related sub-queries from one question, runs them at the same time, and builds one answer from the pages they return. To optimize a SaaS page for it, map the sub-queries behind your buyers' questions, give each cluster one owning page, and answer each one directly in its own section. <a href="https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality">Google says</a> AI Overviews and AI Mode may use query fan out, so a SaaS page can be cited for one sub-query without ranking for the original question.</p>
+<p><strong>What is query fan out?</strong> It is when an AI search feature writes its own related sub-queries from one question, runs them at the same time, and builds one answer from the pages they return. <a href="https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality">Google says</a> AI Overviews and AI Mode may use query fan out, so a SaaS page can be cited for one sub-query without ranking for the original question. To optimize for it, map the sub-queries behind your buyers' questions, give each cluster one owning page, and answer each one directly.</p>
 <p>Those fan out queries are why query fan out SEO starts from the questions behind a keyword, not the keyword alone.</p>
 <blockquote><p><strong>How we checked</strong></p><p>Outside research first: on 11 Dec 2026 we read Google's Search Central documentation, the OpenAI, Perplexity, Gemini API and Microsoft Copilot documentation, Bing Webmaster Tools help, iPullRank's patent analysis and Surfer's citation study. Each source is linked where we use it.</p></blockquote>
 ${toc}
@@ -226,9 +225,8 @@ ${h2('Do ChatGPT, Google AI Mode, Perplexity, Gemini and Copilot all fan out?')}
 ${h2('Does query fan out change which pages get cited?')}
 <p>Yes. Google's documentation says the model grounds its answer in the web results it found, including related searches, and then "cites and links to the pages that support the information in the response." So a page can be cited because it answers one sub-query well, even when it does not rank for the query the buyer typed.</p>
 <p>Google's <a href="https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality">attribution documentation</a> also says its systems "balance relevance and quality signals from Search ranking" with "a diverse set of helpful sources" when choosing which links to show. One outside study, from an SEO software vendor, measured what that looks like in AI Overviews:</p>
-<ul><li><strong>Surfer, 9 September 2026.</strong> Across 10,000 keywords and 33,000 fan-out queries pulled with Gemini, <a href="https://surfer.ai/blog/query-fan-out/">Surfer found</a> that pages ranking for the main query and its fan-out queries were "161% more likely to be cited" in AI Overviews than pages ranking for the main query alone. Of cited pages that ranked, 51.2% ranked for the main query and at least one fan-out, against 19.6% for the main query only.</li></ul>
+<ul><li><strong>Surfer (page updated 2 December 2026).</strong> Across 10,000 keywords and 33,000 fan-out queries pulled with Gemini, <a href="https://surfer.ai/blog/query-fan-out/">Surfer found</a> that pages ranking for the main query and its fan-out queries were "161% more likely to be cited" in AI Overviews than pages ranking for the main query alone. Of cited pages that ranked, 51.2% ranked for the main query and at least one fan-out, against 19.6% for the main query only.</li></ul>
 <p>It is a correlation study. Surfer itself notes that stronger pages tend to rank for more queries and get cited more. For a SaaS product page, our reading is that covering the sub-queries around a buyer question gives you more chances to be cited than ranking for one head term alone. That means covering them on the pages you have: Google's guide says creating separate content for fan out queries, mainly to manipulate rankings or AI answers, violates its scaled content abuse policy.</p>
-<p>Google's guide says its AI features can also bring in video; see <a href="/journal/does-youtube-help-ai-visibility">does YouTube help AI visibility</a>.</p>
 ${h2('What is query fan out SEO, and how is it different from keyword targeting?')}
 <p>Query fan out SEO is making sure your pages answer the sub-questions an AI engine is likely to generate, not only the phrase the buyer typed. Keyword targeting builds a page around a phrase. Fan out work starts from the buyer's decision and checks that each part has a clear answer on your site.</p>
 <p><a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">Google's guide</a> says its systems can match pages "even when there is no exact match between the query and the page's primary content," so a missing answer costs you more than a missing phrase. Query fan out SEO is one part of the wider work we define in <a href="https://www.nakama.in/journal/ai-search-optimization">what AI search optimization is</a>.</p>
@@ -252,7 +250,7 @@ ${h2('Query fan out optimization: how do you map sub-queries for a SaaS product 
 <div class="article-table"><table><thead><tr><th scope="col">Sub-query type (iPullRank's reading, Mike King, 27 May 2025)</th><th scope="col">Example buyer query</th><th scope="col">Owning page and section</th></tr></thead><tbody>
 <tr><td>Related</td><td>product analytics tools for B2B SaaS startups</td><td>Product page "Who it's for" section, naming the team sizes it fits</td></tr>
 <tr><td>Implicit</td><td>product analytics pricing for small teams</td><td>Pricing page plan table, with seat or event limits stated</td></tr>
-<tr><td>Comparative</td><td>[your tool] vs [the category leader]</td><td>Comparison page with a fair table, weaknesses included</td></tr>
+<tr><td>Comparative</td><td>your tool vs the category leader</td><td>Comparison page with a fair table, weaknesses included</td></tr>
 <tr><td>Entity-expanded</td><td>product analytics HubSpot integration</td><td>Integration page saying what syncs and how often</td></tr>
 <tr><td>Reformulation</td><td>how to track feature adoption in a SaaS product</td><td>Product page feature section or docs, phrased without the category name</td></tr>
 </tbody></table></div>
@@ -261,7 +259,7 @@ ${h3('Step 1: What question does your buyer ask AI?')}
 <p>Write the seed question the way a buyer types it into AI Mode or ChatGPT, constraints included, like the HubSpot question in the table above. Take the wording from sales calls, demo notes and support tickets, so the seed reflects how buyers actually talk rather than how your own team describes the product, its category or its features.</p>
 ${h3('Step 2: Which fan out queries will the engine likely generate?')}
 <p>Start from the six SaaS facets (fit, capability, price, proof, risk, comparison), then use query types to find the sub-queries inside each facet. Google has not published the rules it uses to generate fan out queries. One public reading comes from Mike King of iPullRank, whose <a href="https://ipullrank.com/how-ai-mode-works">May 2025 analysis of Google patent filings</a> groups synthetic queries into seven types.</p>
-<p>Patents describe methods Google has claimed, not what runs in AI Mode today. Of the seven types (related, implicit, comparative, recent, personalized, reformulation, entity-expanded), four can be mapped in advance: implicit, comparative, reformulation and entity-expanded.</p>
+<p>Patents describe methods Google has claimed, not what runs in AI Mode today. Of the seven types (related, implicit, comparative, recent, personalized, reformulation, entity-expanded), we find four are easiest to map in advance: implicit, comparative, reformulation and entity-expanded.</p>
 ${h3('Step 3: Which sub-queries do the engines actually show you?')}
 <p>Check your estimates against first-party data before you trust them. Search Console and Bing Webmaster Tools both show grouped queries tied to AI answers, and your own runs in each engine show which sub-topics an answer covers and which pages it cites. Until then, generated lists are estimates.</p>
 <ul>
@@ -273,7 +271,7 @@ ${h3('Step 4: Which sub-queries need the same answer?')}
 <p>If they serve a different decision, they may need a different page, following the <a href="https://www.nakama.in/journal/topics-vs-keywords">one intent per page rule from our topics vs keywords guide</a>.</p>
 ${h3('Step 5: Which URL owns each cluster?')}
 <p>Build a coverage table with one row per cluster: owning URL, status (covered, thin, missing), the fact that would make the answer citable, and who can supply it. One owner per cluster stops pages competing for the same sub-query. Many clusters land on existing pages; a new page needs an intent no page serves.</p>
-<p><strong>How Nakama Growth does this.</strong> Our <a href="https://www.nakama.in/services/geo">GEO services</a> start with a buyer prompt map of the questions your buyers already ask AI in your category, and an audit of where engines name competitors instead of you. On your own site, most engagements start by fixing pages you already have, then add pages only where a real buyer question has no answer.</p>
+<p><strong>How Nakama Growth does this.</strong> Our <a href="https://www.nakama.in/services/geo">GEO services</a> start with a buyer prompt map of the questions your buyers already ask AI in your category, and an audit of where engines name competitors instead of you. Answer-first pages on your own site fall under our AEO services, below.</p>
 ${h3('Step 6: How do you write each facet so it can be cited?')}
 <p>Use the sub-question as the heading, answer it in the first one or two sentences with the specific fact (plan name, limit, integration, certification), and add the evidence only you hold, such as setup steps, a screenshot description or a customer result you may publish.</p>
 <p>Do not turn the map into a page per sub-query. Writing these answer-first passages is the core of our <a href="https://www.nakama.in/services/aeo">AEO services</a>.</p>

@@ -10,7 +10,7 @@ import {journalCta, QUOTE_URL, stripJournalCta} from './cta';
  */
 const PUBLISHED_AT = '2026-12-12T09:00:00+05:30';
 const MODIFIED_AT = '2026-12-12T09:00:00+05:30';
-const PREVIEW = false;
+const PREVIEW = true;
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const dayOf = (iso: string) => iso.slice(0, 10);
