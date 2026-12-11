@@ -32,6 +32,7 @@ import {geoAgencyVsInHouseArticle} from './geo-agency-vs-in-house';
 import {trackBrandMentionsInAiSearchArticle} from './track-brand-mentions-in-ai-search';
 import {chatgptBusinessHubArticle} from './chatgpt-business-hub';
 import {howToGetCitedByGeminiArticle} from './how-to-get-cited-by-gemini';
+import {queryFanOutArticle} from './query-fan-out';
 import {howToGetCitedByClaudeArticle} from './how-to-get-cited-by-claude';
 import {perplexitySeoArticle} from './perplexity-seo';
 import {pepperVsTripledartArticle} from './pepper-vs-tripledart';
@@ -73,6 +74,7 @@ export const articles:Article[]=[
  trackAiReferralTrafficGa4Article,
  agenticSearchOptimizationArticle,
  howToGetCitedByGeminiArticle,
+ queryFanOutArticle,
  howToGetCitedByClaudeArticle,
  isGeoWorthItArticle,
  nogoodAlternativesArticle,
