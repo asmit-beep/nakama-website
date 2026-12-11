@@ -158,7 +158,6 @@ const TOC = [
  'How can you tell if YouTube is earning AI citations?',
  'What does YouTube for AI visibility look like in practice?',
  'FAQ',
- 'Ready to get cited?',
 ];
 
 const faqHtml = FAQS.map(({q, a}) => {
@@ -168,7 +167,7 @@ const faqHtml = FAQS.map(({q, a}) => {
  return `<h3 id="${faqId(q)}">${q}</h3>\n<p>${html}</p>`;
 }).join('\n');
 
-/** End band. Get a quote, Book a call, and the AI visibility audit link. Book a call is a button.nkf-btn so the site-wide booking dialog opens. */
+/** End band. Same component as the query fan-out note: Get a quote, the free AI visibility check, and Book a call. */
 const ctaBand = journalCta({
  variant: 'band',
  id: 'does-youtube-help-ai-visibility-1',
@@ -176,8 +175,6 @@ const ctaBand = journalCta({
  headline: "Find out where AI answers cite video in your category, and where you're missing",
  sub: "Tell us where you stand and we'll come back with a plan and a price.",
  buttonHref: QUOTE_URL,
- secondaryLabel: 'Not sure yet? Start with an AI visibility audit',
- secondaryHref: 'https://www.nakama.in/services/ai-visibility-audit',
 }).replace(
  '</a></div></aside>',
  '</a><button type="button" class="nkf-btn" aria-haspopup="dialog">Book a call</button></div></aside>',
@@ -316,7 +313,7 @@ ${h2('How can you tell if YouTube is earning AI citations?')}
 </ul>
 ${h2('What does YouTube for AI visibility look like in practice?')}
 <p>In practice, a YouTube program for AI visibility means filming the questions buyers ask, publishing each as a chaptered video, and checking which videos Google's AI cites. The examples below are shown as illustrations, not as a benchmark, with the engine, question and capture month in each caption.</p>
-<blockquote><p><strong>Nakama Growth one-day observation, 11 Dec 2026.</strong> We asked eight AI search questions, four of them about YouTube and four about query fan-out, once each in Google AI Overviews, Google AI Mode and ChatGPT. youtube.com was cited in AI Overviews for 8 of 8 questions, in AI Mode for 7 of 8 and in ChatGPT for 0 of 8. On the four YouTube questions, the cited videos came from creators and agencies, and no software vendor's own channel appeared. This is one run per question on each engine, a snapshot and not a trend.</p></blockquote>
+<blockquote><p><strong>Nakama Growth one-day observation.</strong> We asked eight AI search questions, four of them about YouTube and four about query fan-out, once each in Google AI Overviews, Google AI Mode and ChatGPT. youtube.com was cited in AI Overviews for 8 of 8 questions, in AI Mode for 7 of 8 and in ChatGPT for 0 of 8. On the four YouTube questions, the cited videos came from creators and agencies, and no software vendor's own channel appeared. This is one run per question on each engine, a snapshot and not a trend.</p></blockquote>
 <blockquote><p>"For YouTube, the AI channel is Google. A video will not get you into ChatGPT's answer, but in AI Overviews it may be the fastest way in." Jamie D. Bartelt, GTM Engineer at <a href="https://askwatch.ai/research/studies/youtube-in-ai-search-2026-12">AskWatch.ai</a></p></blockquote>
 <blockquote><p><strong>Brand videos in Google AI Overview source panels, December 2026.</strong></p><p><strong>Nakama Growth example (SaaS, tech and AI channels).</strong> Nakama Growth scripts, shoots, edits and publishes YouTube videos for channels such as Inventive AI. In the first screenshot, Google's AI Overview for "Best AI rfp software" names Inventive AI in its list of AI RFP platforms, and its source panel includes the Inventive AI channel's video "What Is AI RFP Software? How It Works and How to Choose". The second screenshot shows the same pattern on a comparison search: the AI Overview for "Partoo Alternatives" names Synup, and its source panel includes a video from the Local SEO Checklist channel. In both, the video is one source among several, so we track the video in the source panel and the brand named in the answer as separate results.</p>
 ${shot1}
@@ -325,7 +322,6 @@ ${shot2}
 <p>If you want this run end to end, see how we handle <a href="https://www.nakama.in/services/youtube">YouTube for SaaS, tech and AI companies</a>.</p>
 ${h2('FAQ')}
 ${faqHtml}
-${h2('Ready to get cited?')}
 ${ctaBand}
 ${h2('About the author')}
 ${authorBox}`;
