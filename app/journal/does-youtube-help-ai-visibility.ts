@@ -173,7 +173,7 @@ const ctaBand = journalCta({
  id: 'does-youtube-help-ai-visibility-1',
  eyebrow: 'Next step',
  headline: "Find out where AI answers cite video in your category, and where you're missing",
- sub: "Tell us where you stand and we'll come back with a plan and a price.",
+ sub: "Nakama Growth maps and improves AI visibility for SaaS, tech and AI brands across Google AI Overviews, AI Mode, ChatGPT and Perplexity. Tell us where you stand and we'll come back with a plan and a price.",
  buttonHref: QUOTE_URL,
 }).replace(
  '</a></div></aside>',
