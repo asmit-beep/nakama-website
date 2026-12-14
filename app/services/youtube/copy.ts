@@ -29,6 +29,8 @@ export const PROOF = [
 ] as const;
 
 export const WHY_H2 = 'Why does YouTube matter for AI search now?';
+export const WHY_MORE_HREF = '/journal/does-youtube-help-ai-visibility';
+export const WHY_MORE_LABEL = 'which AI engines cite YouTube';
 export const WHY_LEAD = 'Google AI Overviews, AI Mode and Perplexity often pull long-form YouTube videos into answers for how-to, demo and comparison questions. ChatGPT rarely does. We package videos for the engines that already cite video, and we measure each engine on its own.';
 
 export const ENGINES = [
