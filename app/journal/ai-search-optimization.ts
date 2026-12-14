@@ -194,7 +194,7 @@ ${h2('Which levers improve your chances of being cited?')}
 ${h3('1. Let the right AI crawlers in (Documented)')}
 <p>${link(OPENAI_BOTS, 'OpenAI')} and ${link(ANTHROPIC_CRAWL, 'Anthropic')} give search and training crawlers separate controls, so you can block training without leaving search answers. For AI agents, see ${link('https://www.nakama.in/journal/agentic-search-optimization', 'agentic search optimization')}.</p>
 ${h3('2. Answer the follow-up questions on one page (Documented)')}
-<p>Google's query fan-out means it also searches for the sub-questions behind your keyword. Cover them in sections that each open with a direct answer.</p>
+<p>Google's ${link('https://www.nakama.in/journal/query-fan-out', 'query fan-out')} means it also searches for the sub-questions behind your keyword. Cover them in sections that each open with a direct answer.</p>
 ${h3('3. Keep your brand entity consistent (Practitioner)')}
 <p>A brand entity is the company, product or person an engine recognizes behind a name. Use the same company name, category, product facts and pricing language on your site, profiles and directories. Entity SEO is the older name for this work. When these facts disagree, engines can describe a brand wrongly.</p>
 ${h3('4. Publish facts only you can state (Documented)')}
