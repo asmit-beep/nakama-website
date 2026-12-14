@@ -3,15 +3,15 @@ import {journalCta, QUOTE_URL, stripJournalCta} from './cta';
 
 /**
  * Preview branch. ISO 8601 with +05:30.
- * PUBLISHED_AT and MODIFIED_AT feed the visible freshness line, JSON-LD
- * and og/article times.
- * PREVIEW is true on this branch, so the page is noindex and nofollow and stays
- * out of the sitemap, llms files, RSS, resources and the author index.
+ * PUBLISHED_AT and MODIFIED_AT feed the visible freshness line, JSON-LD,
+ * og/article times and, because PREVIEW is false, the sitemap lastmod via `date`.
+ * PREVIEW is false on this branch, so the page is indexable and is included in
+ * the sitemap, llms files, RSS, resources and the author index.
  * Do not merge this branch to production until the note is cleared to go live.
  */
 const PUBLISHED_AT = '2026-12-12T09:00:00+05:30';
 const MODIFIED_AT = '2026-12-12T09:00:00+05:30';
-const PREVIEW = true;
+const PREVIEW = false;
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const dayOf = (iso: string) => iso.slice(0, 10);
@@ -374,7 +374,7 @@ export const doesYoutubeHelpAiVisibilityArticle: Article = {
  publishedAt: PUBLISHED_AT,
  modifiedAt: MODIFIED_AT,
  authorName: 'Yash Kumar',
- /** PREVIEW true: noindex and nofollow, and this note is left out of the sitemap, llms files, RSS, resources and the author index. */
+ /** PREVIEW false: indexable, and this note is listed in the sitemap, llms files, RSS, resources and the author index. */
  noindex: PREVIEW,
  nofollow: PREVIEW,
  nextSlug: 'answer-engine-optimization',
