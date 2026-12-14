@@ -86,7 +86,7 @@ export default function WhiteLabel(){
    </IpHero>
 
    <IpSection id="youtube">
-    <IpHead eyebrow="YouTube" title={<>Why add YouTube to a <em>GEO retainer?</em></>} lead={<>YouTube is among the sources <Link href="/journal/how-to-rank-in-google-ai-overviews">Google’s AI answers</Link> cite most often, though it varies by AI tool. Many agencies skip it because video takes real production time. That’s the part we take on.</>}/>
+    <IpHead eyebrow="YouTube" title={<>Why add YouTube to a <em>GEO retainer?</em></>} lead={<>YouTube is among the sources <Link href="/journal/how-to-rank-in-google-ai-overviews">Google’s AI answers</Link> cite most often, though it varies by AI tool (<Link href="/journal/does-youtube-help-ai-visibility">the data on YouTube in AI answers</Link>). Many agencies skip it because video takes real production time. That’s the part we take on.</>}/>
     <h3 className="wl-h3">What we handle, end to end</h3>
     <Reveal className="wl-pipe">
     <div className="wl-rail" aria-hidden="true"><span className="wl-rail-track"/><span className="wl-rail-fill"/>{yt.map(([t],i)=><span className="wl-rail-node" key={t} style={{'--i':i} as React.CSSProperties}/>)}</div>

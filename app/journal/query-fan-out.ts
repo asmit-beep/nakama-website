@@ -273,7 +273,7 @@ ${h3('Step 5: Which URL owns each cluster?')}
 <p>Build a coverage table with one row per cluster: owning URL, status (covered, thin, missing), the fact that would make the answer citable, and who can supply it. One owner per cluster stops pages competing for the same sub-query. Many clusters land on existing pages; a new page needs an intent no page serves.</p>
 <p><strong>How Nakama Growth does this.</strong> Our <a href="https://www.nakama.in/services/geo">GEO services</a> start with a buyer prompt map of the questions your buyers already ask AI in your category, and an audit of where engines name competitors instead of you. Answer-first pages on your own site fall under our AEO services, below.</p>
 ${h3('Step 6: How do you write each facet so it can be cited?')}
-<p>Use the sub-question as the heading, answer it in the first one or two sentences with the specific fact (plan name, limit, integration, certification), and add the evidence only you hold, such as setup steps, a screenshot description or a customer result you may publish.</p>
+<p>Use the sub-question as the heading, answer it in the first one or two sentences with the specific fact (plan name, limit, integration, certification), and add the evidence only you hold, such as setup steps, a screenshot description or a customer result you may publish. Chaptered videos can cover sub-questions the same way; see <a href="https://www.nakama.in/journal/does-youtube-help-ai-visibility">YouTube and AI visibility</a>.</p>
 <p>Do not turn the map into a page per sub-query. Writing these answer-first passages is the core of our <a href="https://www.nakama.in/services/aeo">AEO services</a>.</p>
 ${ctaInline}
 ${h2('Which reports show whether your fan out coverage is working?')}

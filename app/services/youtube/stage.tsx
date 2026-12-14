@@ -9,7 +9,7 @@ import {
  ANAT_H2, ANAT_LEAD, ANAT_TITLE, BOOK_HREF, BOOK_LABEL, CAD_BIG, CAD_H2, CAD_STEPS, CAD_SUB,
  CALLOUTS, CHAPTERS, CTA_H2, CTA_HREF, CTA_LABEL, CTA_SUB, DAL, ENGINES, EYEBROW, FAQ, FAQ_H2,
  FIT, FIT_H2, FIT_LEAD, H1, PIPE, PIPE_H2, PIPE_LEAD, PROOF, PROOF_LBL, SAMPLES, SAMPLES_H2,
- SAMPLES_LEAD, START, START_H2, WHY_H2, WHY_LEAD, WL_HREF, WL_LABEL,
+ SAMPLES_LEAD, START, START_H2, WHY_H2, WHY_LEAD, WHY_MORE_HREF, WHY_MORE_LABEL, WL_HREF, WL_LABEL,
 } from './copy';
 
 const ASSET = '/services/youtube/v3';
@@ -229,7 +229,7 @@ export function YouTubeStage() {
     <Chip n="CH 03">Why now</Chip>
     <div>
      <h2 className="rv">{WHY_H2}</h2>
-     <p className="lead rv">{WHY_LEAD}</p>
+     <p className="lead rv">{WHY_LEAD} See <Link href={WHY_MORE_HREF}>{WHY_MORE_LABEL}</Link>.</p>
     </div>
     <ul className="eng">
      {ENGINES.map(engine => (

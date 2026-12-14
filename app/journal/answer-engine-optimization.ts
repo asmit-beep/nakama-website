@@ -194,7 +194,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <p>Start with the pages already cited for your category prompts. Your Step 2 tracking shows which listicles and reviews keep appearing, and those are your outreach list.</p>
 <p>Partner publications are worth a look for ChatGPT. Ahrefs found titles with OpenAI licensing deals more than doubled their share of citations among the 200 most-cited domains, from 7.5% in March to 15.8% in July 2026.</p>
 <p>Ahrefs' data suggests ChatGPT uses Reddit more for research than for citations, so treat honest Reddit presence as a way to shape the opinions engines read. Its ChatGPT citations fell sharply, yet ChatGPT still runs <code>site:</code> searches on it.</p>
-<p>YouTube is worth the effort for Google. A short walkthrough of your product can be cited in AI Overviews even when it doesn't rank for the query.</p>
+<p><a href="https://www.nakama.in/journal/does-youtube-help-ai-visibility">YouTube is worth the effort for Google</a>. A short walkthrough of your product can be cited in AI Overviews even when it doesn't rank for the query.</p>
 <h3 id="step-5-how-do-you-format-pages-so-answers-get-lifted">Step 5: How do you format pages so answers get lifted?</h3>
 <p>Format each section so it can stand alone. Use a question as the heading, answer it in the first 40 to 60 words, then add detail, lists or a table. Answer engines extract passages, so a section that needs the rest of the page to make sense is harder to quote.</p>
 <p>Add a visible "updated" date. ChatGPT fan-outs often include the year, and "2026" appeared in 22.9% of English fan-outs in September in Ahrefs' data.</p>
