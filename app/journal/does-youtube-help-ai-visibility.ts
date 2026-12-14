@@ -72,7 +72,7 @@ const articleLd = {
    "@id": `${CANONICAL}#article`,
    "headline": TITLE,
    "description": DESCRIPTION,
-   "image": [OG_URL],
+   "image": [OG_URL, HERO_PNG],
    "datePublished": PUBLISHED_AT,
    "dateModified": MODIFIED_AT,
    "inLanguage": "en",
@@ -216,11 +216,11 @@ const shot1 = figure(
  "Google AI Overview for 'Best AI rfp software', captured December 2026: the answer names Inventive AI, and the source panel includes 'What Is AI RFP Software? How It Works and How to Choose' (5 Oct 2026), a video Nakama Growth produced for the Inventive AI channel.",
 );
 const shot2 = figure(
- 'local-seo-checklist-youtube-ai-overview-partoo',
- "Google search for 'Partoo Alternatives' with the AI Overview open. The answer lists Uberall, Birdeye, Synup, Yext and Reviewflowz, and the Synup entry is outlined in red. In the source panel on the right, a YouTube video from the Local SEO Checklist channel, 'Partoo Alternatives (2026): Synup, Yext, Uberall &amp; More', dated December 9, 2026, is outlined in red.",
+ 'youtube-ai-overview-partoo-alternatives',
+ "Google search for 'Partoo Alternatives' with the AI Overview open. The answer lists Uberall, Birdeye, Synup, Yext and Reviewflowz, and the Synup entry is outlined in red. In the source panel on the right, a YouTube video titled 'Partoo Alternatives (2026): Synup, Yext, Uberall &amp; More', dated December 9, 2026, is outlined in red.",
  2516,
  1564,
- "Google AI Overview for 'Partoo Alternatives', captured December 2026: the source panel includes the Local SEO Checklist channel's video 'Partoo Alternatives (2026): Synup, Yext, Uberall &amp; More' (9 Dec 2026), and the answer names Synup.",
+ "Google AI Overview for 'Partoo Alternatives', captured December 2026: the source panel includes a YouTube video titled 'Partoo Alternatives (2026): Synup, Yext, Uberall &amp; More' (9 Dec 2026), and the answer names Synup.",
 );
 
 const toc = `<nav class="toc" aria-labelledby="toc-h"><p class="toc-head" id="toc-h">On this page, <span>${TOC.length} sections</span></p><ol>${TOC.map(heading => `<li><a href="#${faqId(heading)}">${heading}</a></li>`).join('')}</ol></nav>`;
@@ -230,8 +230,8 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <p>${FRESHNESS}</p>
 <p>By <a href="${AUTHOR_URL}" rel="author">Yash Kumar</a>, Co-founder and CEO, Nakama Growth</p>
 ${coverHtml}
-<p><strong>Does YouTube help AI visibility?</strong> Yes. YouTube videos can help a brand get cited in AI answers, mostly in Google's AI Overviews and AI Mode. In AskWatch's December 2026 study of 144,473 AI answers, Google AI Overviews cited a YouTube video in 25.9% of answers and Google AI Mode in 6.9%. ChatGPT did so in 0.1%. So for <a href="https://www.nakama.in/journal/ai-search-optimization">GEO and AEO work</a>, we treat YouTube as a Google-first channel, not a shortcut into every AI answer.</p>
-<p>In one line: if your buyers ask Google about your category, a focused video on one buyer question can earn a citation even from a small channel. If your buyers live in ChatGPT, put the effort into pages and third-party coverage first.</p>
+<p><strong>Does YouTube help AI visibility?</strong> Yes. YouTube videos can help a brand get cited in AI answers, mostly in Google's AI Overviews and AI Mode. In AskWatch's December 2026 study of 144,473 AI answers, Google AI Overviews cited a YouTube video in 25.9% of answers and Google AI Mode in 6.9%. ChatGPT did so in 0.1%.</p>
+<p>For <a href="https://www.nakama.in/journal/ai-search-optimization">GEO and AEO work</a>, we treat YouTube as a Google-first channel, not a shortcut into every AI answer. If your buyers ask Google about your category, a focused video on one buyer question can earn a citation even from a small channel. If your buyers live in ChatGPT, put the effort into pages and third-party coverage first.</p>
 <blockquote><p><strong>Key takeaways</strong></p><ul><li><strong>Where it works:</strong> Google AI Overviews and AI Mode. Standalone assistants list YouTube as a source far less often in most datasets.</li><li><strong>What gets cited:</strong> ranking, how-to and comparison videos that answer one question early and clearly.</li><li><strong>Who gets cited:</strong> mostly small videos. In AskWatch's data, the median cited video had 702 views and came from a channel with 7,780 subscribers.</li></ul></blockquote>
 ${toc}
 <blockquote><p><strong>How we checked</strong></p><p>Outside research first: AskWatch's December 2026 study of 144,473 AI answers, Foundation's analysis of AirOps data on 20.1 million B2B AI answers, GeoGen's 400-query Google study, Google's own Search Central documentation, and the guides ranking for this question. AskWatch and GeoGen sell AI visibility tools. Foundation is a B2B content agency working with AirOps data. Each study used its own prompt set, so we report each one separately and never combine their numbers. Nakama Growth client work appears only as a labeled example.</p><p>Every figure was checked on 11 Dec 2026 and is linked where it was published.</p></blockquote>
@@ -308,7 +308,7 @@ ${h2('When is YouTube not worth it for AI visibility?')}
 ${h2('How can you tell if YouTube is earning AI citations?')}
 <p>Measure YouTube per engine, on a fixed set of buyer questions, and use Google's own reports for the Google side. Search Console can track a YouTube channel as a property, and a weekly prompt run shows which videos each engine cites. Report each engine separately instead of one blended AI number.</p>
 <ul>
-<li><strong>Search Console for your channel.</strong> Google added <a href="https://developers.google.com/search/blog/2026/12/search-generative-ai-insights">generative AI reporting for platform properties</a>, YouTube included, on 1 December 2026, so you can see how your channel's content performs in generative AI features on Search and Discover. The query groups card is rolling out gradually, so availability can vary by property. These reports do not cover the Gemini app or ChatGPT.</li>
+<li><strong>Search Console for your channel.</strong> Google added <a href="https://developers.google.com/search/blog/2026/12/search-generative-ai-insights">generative AI reporting for platform properties</a>, YouTube included, on 1 December 2026, so you can see how your channel's content performs in generative AI features on Search and Discover. The query groups card is rolling out gradually, so availability can vary by property. These reports cover generative AI features on Google Search and Discover.</li>
 <li><strong>A fixed prompt set, run weekly.</strong> Ask the same buyer questions in AI Overviews, AI Mode and ChatGPT each week. Run each question more than once per engine, because one run is a snapshot. Log which videos are cited and who owns them, the same way you would <a href="https://www.nakama.in/journal/track-brand-mentions-in-ai-search">track brand mentions in AI search</a>.</li>
 <li><strong>Your website analytics.</strong> Clicks from a cited video land on YouTube first, so pair channel data with referral and assisted conversion data.</li>
 </ul>
@@ -316,7 +316,7 @@ ${h2('What does YouTube for AI visibility look like in practice?')}
 <p>In practice, a YouTube program for AI visibility means filming the questions buyers ask, publishing each as a chaptered video, and checking which videos Google's AI cites. The examples below are shown as illustrations, not as a benchmark, with the engine, question and capture month in each caption.</p>
 <blockquote><p><strong>Nakama Growth one-day observation.</strong> We asked eight AI search questions, four of them about YouTube and four about query fan-out, once each in Google AI Overviews, Google AI Mode and ChatGPT. youtube.com was cited in AI Overviews for 8 of 8 questions, in AI Mode for 7 of 8 and in ChatGPT for 0 of 8. On the four YouTube questions, the cited videos came from creators and agencies, and no software vendor's own channel appeared. This is one run per question on each engine, a snapshot and not a trend.</p></blockquote>
 <blockquote><p>"For YouTube, the AI channel is Google. A video will not get you into ChatGPT's answer, but in AI Overviews it may be the fastest way in." Jamie D. Bartelt, GTM Engineer at <a href="https://askwatch.ai/research/studies/youtube-in-ai-search-2026-12">AskWatch.ai</a></p></blockquote>
-<blockquote><p><strong>Brand videos in Google AI Overview source panels, December 2026.</strong></p><p><strong>Nakama Growth example (SaaS, tech and AI channels).</strong> Nakama Growth scripts, shoots, edits and publishes YouTube videos for channels such as Inventive AI. In the first screenshot, Google's AI Overview for "Best AI rfp software" names Inventive AI in its list of AI RFP platforms, and its source panel includes the Inventive AI channel's video "What Is AI RFP Software? How It Works and How to Choose". The second screenshot shows the same pattern on a comparison search: the AI Overview for "Partoo Alternatives" names Synup, and its source panel includes a video from the Local SEO Checklist channel. In both, the video is one source among several, so we track the video in the source panel and the brand named in the answer as separate results.</p>
+<blockquote><p><strong>Brand videos in Google AI Overview source panels, December 2026.</strong></p><p><strong>Nakama Growth example (SaaS, tech and AI channels).</strong> Nakama Growth scripts, shoots, edits and publishes YouTube videos for channels such as Inventive AI. In the first screenshot, Google's AI Overview for "Best AI rfp software" names Inventive AI in its list of AI RFP platforms, and its source panel includes the Inventive AI channel's video "What Is AI RFP Software? How It Works and How to Choose". The second screenshot shows the same pattern on a comparison search: the AI Overview for "Partoo Alternatives" names Synup, and its source panel includes a YouTube video on the same comparison. In both, the video is one source among several, so we track the video in the source panel and the brand named in the answer as separate results.</p>
 ${shot1}
 ${shot2}
 </blockquote>
