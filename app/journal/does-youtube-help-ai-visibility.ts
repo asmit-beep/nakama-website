@@ -9,8 +9,8 @@ import {journalCta, QUOTE_URL, stripJournalCta} from './cta';
  * the sitemap, llms files, RSS, resources and the author index.
  * Publish dates are set to the real ship time in the final commit before merge.
  */
-const PUBLISHED_AT = '2026-12-12T09:00:00+05:30';
-const MODIFIED_AT = '2026-12-12T09:00:00+05:30';
+const PUBLISHED_AT = '2026-12-14T23:28:00+05:30';
+const MODIFIED_AT = '2026-12-14T23:28:00+05:30';
 const PREVIEW = false;
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
