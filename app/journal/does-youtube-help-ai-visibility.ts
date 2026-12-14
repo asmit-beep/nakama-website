@@ -2,12 +2,12 @@ import type {Article} from './articles';
 import {journalCta, QUOTE_URL, stripJournalCta} from './cta';
 
 /**
- * Preview branch. ISO 8601 with +05:30.
+ * Journal post: Does YouTube help AI visibility. ISO 8601 with +05:30.
  * PUBLISHED_AT and MODIFIED_AT feed the visible freshness line, JSON-LD,
  * og/article times and, because PREVIEW is false, the sitemap lastmod via `date`.
  * PREVIEW is false on this branch, so the page is indexable and is included in
  * the sitemap, llms files, RSS, resources and the author index.
- * Do not merge this branch to production until the note is cleared to go live.
+ * Publish dates are set to the real ship time in the final commit before merge.
  */
 const PUBLISHED_AT = '2026-12-12T09:00:00+05:30';
 const MODIFIED_AT = '2026-12-12T09:00:00+05:30';
@@ -211,15 +211,15 @@ const checklistFig = figure(
 const shot1 = figure(
  'inventive-ai-youtube-ai-overview-rfp',
  "Google search for 'Best AI rfp software' with the AI Overview open. The answer lists AutoRFP.ai, Inventive AI, AutogenAI, Loopio and Responsive, and the Inventive AI entry is outlined in red. In the source panel on the right, a YouTube video from the Inventive AI channel, 'What Is AI RFP Software? How It Works and How to Choose', dated 5 Oct 2026, is outlined in red.",
- 2842,
- 1590,
+ 1600,
+ 895,
  "Google AI Overview for 'Best AI rfp software', captured December 2026: the answer names Inventive AI, and the source panel includes 'What Is AI RFP Software? How It Works and How to Choose' (5 Oct 2026), a video Nakama Growth produced for the Inventive AI channel.",
 );
 const shot2 = figure(
  'youtube-ai-overview-partoo-alternatives',
  "Google search for 'Partoo Alternatives' with the AI Overview open. The answer lists Uberall, Birdeye, Synup, Yext and Reviewflowz, and the Synup entry is outlined in red. In the source panel on the right, a YouTube video titled 'Partoo Alternatives (2026): Synup, Yext, Uberall &amp; More', dated December 9, 2026, is outlined in red.",
- 2516,
- 1564,
+ 1600,
+ 995,
  "Google AI Overview for 'Partoo Alternatives', captured December 2026: the source panel includes a YouTube video titled 'Partoo Alternatives (2026): Synup, Yext, Uberall &amp; More' (9 Dec 2026), and the answer names Synup.",
 );
 
