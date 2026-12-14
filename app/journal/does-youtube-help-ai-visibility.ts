@@ -3,9 +3,10 @@ import {journalCta, QUOTE_URL, stripJournalCta} from './cta';
 
 /**
  * Preview branch. ISO 8601 with +05:30.
- * PUBLISHED_AT and MODIFIED_AT feed the visible freshness line, JSON-LD,
- * og/article times and, because PREVIEW is false, the sitemap lastmod via `date`.
- * PREVIEW stays false on this branch so the URL is in the generated sitemap.
+ * PUBLISHED_AT and MODIFIED_AT feed the visible freshness line, JSON-LD
+ * and og/article times.
+ * PREVIEW is true on this branch, so the page is noindex and nofollow and stays
+ * out of the sitemap, llms files, RSS, resources and the author index.
  * Do not merge this branch to production until the note is cleared to go live.
  */
 const PUBLISHED_AT = '2026-12-12T09:00:00+05:30';
@@ -279,7 +280,7 @@ ${h2('Which questions get a YouTube video cited?')}
 <li><strong>"How do I [job] in [your product or category]"</strong> walkthroughs that show the steps.</li>
 <li><strong>Evaluation questions</strong> such as pricing, setup time or integrations, answered on screen.</li>
 </ul>
-<p>Google's AI features can also run several related searches behind one question, a process Google calls <a href="/journal/query-fan-out">query fan-out</a>. Covering the likely follow-up questions as chapters gives one video more ways to match.</p>
+<p>Google's AI features can also run several related searches behind one question, a process Google calls <a href="https://www.nakama.in/journal/query-fan-out">query fan-out</a>. Covering the likely follow-up questions as chapters gives one video more ways to match.</p>
 ${h2('Do you need a big YouTube channel to get cited?')}
 <p>No. In AskWatch's data, the median cited video had 702 views, and 44.8% of YouTube citations went to videos under 500 views. Foundation's B2B data points the same way: 50.5% of B2B YouTube citations went to videos under 1,000 views. A focused video on one buyer question can earn a citation from a small channel.</p>
 <p>Small videos also hold their place. AskWatch found cited videos under 500 views earned 2.74 citations each, against 2.55 for videos with 10,000 views or more, and they were much newer: a median of 118 days old against 470.</p>
@@ -373,7 +374,7 @@ export const doesYoutubeHelpAiVisibilityArticle: Article = {
  publishedAt: PUBLISHED_AT,
  modifiedAt: MODIFIED_AT,
  authorName: 'Yash Kumar',
- /** PREVIEW false: indexable, and this note is listed in the sitemap, llms files, RSS, resources and the author index. */
+ /** PREVIEW true: noindex and nofollow, and this note is left out of the sitemap, llms files, RSS, resources and the author index. */
  noindex: PREVIEW,
  nofollow: PREVIEW,
  nextSlug: 'answer-engine-optimization',
