@@ -14,7 +14,7 @@ const synupStudy = !SYNUP_PREVIEW || process.env.VERCEL_ENV !== 'production';
 
 const TITLE = 'Generative Engine Optimization Services & Agency | Nakama Growth';
 const DESCRIPTION = 'Generative engine optimization services for SaaS, tech and AI. We audit where AI names your competitors, then build product context and sources ChatGPT, Perplexity, Gemini and Google AI Overviews cite.';
-const META_DESCRIPTION = "Nakama Growth offers generative engine optimization services for SaaS, tech and AI companies. We audit AI answers, then build the sources they cite.";
+const META_DESCRIPTION = "Nakama Growth offers generative engine optimization services for SaaS, tech and AI companies. We audit AI answers, then build the sources AI engines cite.";
 
 export const metadata: Metadata = pageMeta('/services/geo', {title: TITLE, description: META_DESCRIPTION});
 
@@ -313,7 +313,7 @@ export default function GeoServices() {
     <div className="geo-wrap">
      <p className="geo-idx">04 · Compare</p>
      <h2>GEO vs SEO vs AEO: what are you buying?</h2>
-     <p className="geo-answer">Nakama Growth sells GEO and AEO: GEO gets your brand named in AI answers, and AEO makes your own pages the answer buyers read.</p>
+     <p className="geo-answer">Nakama Growth sells GEO and AEO. GEO gets your brand named and cited in AI answers, AEO makes your own pages the direct answer buyers read, and SEO is the separate job of ranking pages in search results. Most teams need GEO and AEO together.</p>
      <div className="geo-table-wrap">
       <table className="geo-table">
        <caption className="geo-sr">GEO compared with AEO and SEO</caption>
@@ -405,8 +405,7 @@ export default function GeoServices() {
     <div className="geo-wrap">
      <p className="geo-idx">08 · Pricing</p>
      <h2>How pricing works</h2>
-     <p className="geo-answer">Nakama Growth quotes GEO as one custom plan with no tiers or add-ons, so the quote reflects your situation, not a rate card.</p>
-     <p className="geo-body">Scope moves a GEO quote more than anything else. The biggest factors are:</p>
+     <p className="geo-answer">Nakama Growth offers one plan with every GEO service included and no tiers or add-ons, so you never guess which package you need. Scope sets the quote: the off-site work your category needs, how many engines and buyer prompts we track, and how much content we produce each month.</p>
      <ul className="geo-drivers">
       {drivers.map(d => <li key={d}>{d}</li>)}
      </ul>
