@@ -6,6 +6,7 @@ import {Shell} from '../../site';
 import {BookCallButton} from '@/components/booking/BookCall';
 import {getAuthor, authorPath, jobTitleText} from '@/lib/authors';
 import {registeredDate} from '@/lib/lastmod';
+import {WhiteLabelBand} from '../WhiteLabelBand';
 import './geo.css';
 import {PREVIEW as SYNUP_PREVIEW} from '@/app/work/synup/copy';
 
@@ -464,14 +465,7 @@ export default function GeoServices() {
     </div>
    </section>
 
-   <section className="geo-s geo-wl-s">
-    <div className="geo-wrap">
-     <div className="geo-wl">
-      <span>Agency? Nakama Growth delivers GEO white-label for partners.</span>
-      <Link href="/white-label">White-label →</Link>
-     </div>
-    </div>
-   </section>
+   <WhiteLabelBand page="geo" />
 
    <section className="geo-cta" aria-label="Next step">
     <div className="geo-wrap">
