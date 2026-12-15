@@ -306,7 +306,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <p>It works to get your brand recommended when a buyer asks an AI assistant for options. Indian agencies use GEO, AEO, AI SEO and LLM SEO for overlapping services: mapping buyer prompts, improving the pages and outside sources those tools draw on, and tracking whether your brand appears.</p>
 <p>SEO aims for a ranked link; GEO (generative engine optimization) aims for a mention inside the AI answer, which also depends on what other sites say about you. Our explainer on <a href="https://www.nakama.in/journal/aeo-vs-seo-vs-geo">AEO vs SEO vs GEO</a> sets out the terms.</p>
 <h2 id="nakama">1. Who should choose Nakama?</h2>
-<p>Choose Nakama (Nakama Growth) if you sell software or a researched product and want a <a href="https://www.nakama.in/services/geo">GEO agency</a> that puts your brand on the outside sources AI tools draw on. AEO and GEO are its whole business, and one plan covers community, video, PR and review-site work.</p>
+<p>Choose Nakama (Nakama Growth) if you sell software or a researched product and want <a href="https://www.nakama.in/services/geo">GEO services</a> that put your brand on the outside sources AI tools draw on. AEO and GEO are its whole business, and one plan covers community, video, PR and review-site work.</p>
 <ul>
 <li><strong>Based in:</strong> Delhi, India. Founded 2026.</li>
 <li><strong>Services:</strong> prompt map, four-engine tracking, Reddit and Quora work, YouTube, digital PR, G2, white-label (<a href="https://www.nakama.in/pricing">pricing</a>).</li>
@@ -515,7 +515,7 @@ export const bestGeoAgenciesIndiaArticle: Article = {
  {
   "heading": "1. Who should choose Nakama?",
   "paragraphs": [
-   "Choose Nakama (Nakama Growth) if you sell software or a researched product and want a GEO agency that puts your brand on the outside sources AI tools draw on. AEO and GEO are its whole business, and one plan covers community, video, PR and review-site work.",
+   "Choose Nakama (Nakama Growth) if you sell software or a researched product and want GEO services that put your brand on the outside sources AI tools draw on. AEO and GEO are its whole business, and one plan covers community, video, PR and review-site work.",
    "Based in: Delhi, India. Founded 2026.",
    "Services: prompt map, four-engine tracking, Reddit and Quora work, YouTube, digital PR, G2, white-label ( pricing ).",
    "Evidence: the Work page names clients such as Synup, Inventive AI, HubEngage and StarAgile, with queries like \"Top Internal Communication Platforms in 2026\" and \"Best KnowledgeHut Alternatives\".",
