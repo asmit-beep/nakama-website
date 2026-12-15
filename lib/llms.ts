@@ -6,7 +6,7 @@ import {authors,authorUrl,articlesBy,jobTitleText} from '@/lib/authors';
 const services=[
  ['AEO (answer engines)','Buyer-question research, answer-first content and FAQ structure, citation tracking.'],
  ['GEO (generative engines)','AI answer and competitor audits, consistent product and category context, source strategy so ChatGPT, Perplexity, Gemini and Google understand where a product fits.'],
- ['Reddit and community','Transparent, disclosed participation on Reddit, Quora and Discord, within each community’s rules.'],
+ ['Reddit and community','Participation on Reddit, Quora and Discord, within each community’s rules.'],
  ['Content and editorial','Expert-led articles on Medium, Substack and LinkedIn, comparison pages and buyer guides.'],
  ['YouTube and video','Strategy, scripts, editing, thumbnails, titles, chapters and publishing.'],
  ['Digital PR and links','Publisher research, editorial outreach and linkable assets.'],
@@ -21,7 +21,7 @@ const facts=[
  'Engines covered: ChatGPT, Perplexity, Gemini, Google AI Overviews and Google AI Mode.',
  'Pricing: one all-inclusive Nakama Growth plan with every service; enterprise and custom pricing on request. Quotes follow a 15-minute call, with a written proposal within two business days. Minimum commitment is three months.',
  'Nakama Growth does not guarantee rankings or AI recommendations; it commits to scope, transparent reporting and checkable evidence.',
- 'Community work is always disclosed. No fake reviews or hidden endorsements.',
+ 'No fake reviews or hidden endorsements.',
  'Core clients: SaaS, tech and AI companies. Nakama Growth also runs GEO and AEO for healthcare, ecommerce, fintech, law firms, real estate and car dealerships, each with its own page.',
 ];
 

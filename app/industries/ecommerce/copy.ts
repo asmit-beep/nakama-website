@@ -69,7 +69,7 @@ export const SOURCES: readonly [string, string, string][] = [
  ['Official product and policy pages', 'Facts, variants, shipping and returns', 'Keep catalog and policy pages accurate and consistent'],
  ['Product feeds', 'Shopping answers that read structured catalog data', 'Align on-site data with Google Merchant Center and Shopify Catalog'],
  ['Review publishers', 'Shortlists and product picks', 'Earn mentions where your category is already cited'],
- ['Reddit and YouTube', 'Lived experience and product explainers', 'Disclosure-safe community and video answers when relevant'],
+ ['Reddit and YouTube', 'Lived experience and product explainers', 'Community and video answers when relevant'],
  ['Comparison and buying guides', 'How to choose and product versus product', 'Build comparison-ready pages on your own site'],
 ];
 

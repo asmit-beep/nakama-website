@@ -463,7 +463,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <li>Nakama works off-site, in the places that shape the answer: Reddit, Quora and forums, YouTube, Medium, Substack and LinkedIn, digital PR and listicles, and G2 and category review pages.</li>
 <li>It tracks visibility across ChatGPT, Perplexity, Gemini and Google AI Overviews, and every engagement starts with a buyer prompt map and a competitor and source audit.</li>
 <li>Proof you can check. The <a href="https://www.nakama.in/work">case studies</a> list five clients with the exact searches where Nakama's work surfaced, so you can run each query yourself. In one example, Google's AI Overview cited a Nakama LinkedIn comparison right under a B2B SaaS client's recommendation.</li>
-<li>Every community post is disclosed. No fake reviews and no hidden endorsements.</li>
+<li>No fake reviews and no hidden endorsements.</li>
 <li>One plan with everything included: strategy, editorial content, community, YouTube and video, digital PR and listicles, review site presence, a dedicated strategist and a monthly evidence report. Nothing publishes without your sign-off.</li>
 <li>A clear rhythm: weekly async updates, a fortnightly working session, a monthly evidence review and a quarterly strategy reset.</li>
 </ul>
@@ -630,7 +630,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <li><strong>What is my baseline?</strong> A good agency measures where you appear before it starts, so progress means something.</li>
 <li><strong>Which sources do AI tools cite in my category?</strong> The answer should be specific: named subreddits, review sites, publications or YouTube channels.</li>
 <li><strong>How much of the work is off-site?</strong> AI answers lean on third-party pages. An agency that only edits your website is doing half the job.</li>
-<li><strong>How do you handle community and review platforms?</strong> Look for disclosed participation. Undisclosed posts can get removed and damage trust.</li>
+<li><strong>How do you handle community and review platforms?</strong> Look for participation that follows each platform's rules. Posts that break them can get removed and damage trust.</li>
 <li><strong>What will you need from my team?</strong> Expect requests for product context, customer access and draft reviews.</li>
 <li><strong>What does it cost, and what is the minimum term?</strong> Get the pricing model and commitment in writing before you compare scopes.</li>
 </ol>
@@ -640,7 +640,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <li><strong>No baseline measurement.</strong> If they cannot tell you where you appear today, they cannot prove what changed.</li>
 <li><strong>GEO that is only a schema package.</strong> <a href="https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data" rel="noopener" target="_blank">Structured data</a> helps machines read your page. The third-party mentions AI tools rely on take separate work.</li>
 <li><strong>High-volume filler content.</strong> Mass-produced articles add little that AI tools need to cite. Google says its <a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content" rel="noopener" target="_blank">ranking systems are designed to prioritize helpful, reliable information</a> that's created to benefit people.</li>
-<li><strong>Undisclosed reviews or fake community accounts.</strong> These break platform rules and can backfire on your brand.</li>
+<li><strong>Fake reviews or fake community accounts.</strong> These break platform rules and can backfire on your brand.</li>
 <li><strong>Reports with no links.</strong> Every claimed placement should come with a URL or query you can open.</li>
 </ul>
 <h2 id="frequently-asked-questions-about-geo-agencies">Frequently asked questions about GEO agencies</h2>
@@ -791,7 +791,7 @@ export const geoAgenciesArticle: Article = {
    "Nakama works off-site, in the places that shape the answer: Reddit, Quora and forums, YouTube, Medium, Substack and LinkedIn, digital PR and listicles, and G2 and category review pages.",
    "It tracks visibility across ChatGPT, Perplexity, Gemini and Google AI Overviews, and every engagement starts with a buyer prompt map and a competitor and source audit.",
    "Proof you can check. The Work page lists five clients with the exact searches where Nakama's work surfaced, so you can run each query yourself. In one example, Google's AI Overview cited a Nakama LinkedIn comparison right under a B2B SaaS client's recommendation.",
-   "Every community post is disclosed. No fake reviews and no hidden endorsements.",
+   "No fake reviews and no hidden endorsements.",
    "One plan with everything included: strategy, editorial content, community, YouTube and video, digital PR and listicles, review site presence, a dedicated strategist and a monthly evidence report. Nothing publishes without your sign-off.",
    "A clear rhythm: weekly async updates, a fortnightly working session, a monthly evidence review and a quarterly strategy reset.",
    "Limitation",
@@ -943,7 +943,7 @@ export const geoAgenciesArticle: Article = {
    "What is my baseline? A good agency measures where you appear before it starts, so progress means something.",
    "Which sources do AI tools cite in my category? The answer should be specific: named subreddits, review sites, publications or YouTube channels.",
    "How much of the work is off-site? AI answers lean on third-party pages. An agency that only edits your website is doing half the job.",
-   "How do you handle community and review platforms? Look for disclosed participation. Undisclosed posts can get removed and damage trust.",
+   "How do you handle community and review platforms? Look for participation that follows each platform's rules. Posts that break them can get removed and damage trust.",
    "What will you need from my team? Expect requests for product context, customer access and draft reviews.",
    "What does it cost, and what is the minimum term? Get the pricing model and commitment in writing before you compare scopes."
   ]
@@ -955,7 +955,7 @@ export const geoAgenciesArticle: Article = {
    "No baseline measurement. If they cannot tell you where you appear today, they cannot prove what changed.",
    "GEO that is only a schema package. Structured data helps machines read your page. The third-party mentions AI tools rely on take separate work.",
    "High-volume filler content. Mass-produced articles add little that AI tools need to cite. Google says its ranking systems are designed to prioritize helpful, reliable information that's created to benefit people.",
-   "Undisclosed reviews or fake community accounts. These break platform rules and can backfire on your brand.",
+   "Fake reviews or fake community accounts. These break platform rules and can backfire on your brand.",
    "Reports with no links. Every claimed placement should come with a URL or query you can open."
   ]
  },

@@ -309,7 +309,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <p>Choose Nakama (Nakama Growth) if you sell software or a researched product and want a <a href="https://www.nakama.in/services/geo">GEO agency</a> that puts your brand on the outside sources AI tools draw on. AEO and GEO are its whole business, and one plan covers community, video, PR and review-site work.</p>
 <ul>
 <li><strong>Based in:</strong> Delhi, India. Founded 2026.</li>
-<li><strong>Services:</strong> prompt map, four-engine tracking, disclosed Reddit and Quora work, YouTube, digital PR, G2, white-label (<a href="https://www.nakama.in/pricing">pricing</a>).</li>
+<li><strong>Services:</strong> prompt map, four-engine tracking, Reddit and Quora work, YouTube, digital PR, G2, white-label (<a href="https://www.nakama.in/pricing">pricing</a>).</li>
 <li><strong>Evidence:</strong> the <a href="https://www.nakama.in/work">case studies</a> name clients such as Synup, Inventive AI, HubEngage and StarAgile, with queries like "Top Internal Communication Platforms in 2026" and "Best KnowledgeHut Alternatives".</li>
 <li><strong>Pricing:</strong> "One plan. Everything included." Proposal in two business days.</li>
 <li><strong>Weakness:</strong> no public price. Nakama Growth leads with off-site sources, and its AEO work covers answer pages on your site; your SEO team keeps the rest of the site. It takes "a small number of partners at a time". The <a href="https://www.nakama.in/work">Work page</a> shows two full dated case studies (StarAgile and Synup) and live placements for three other clients.</li>
@@ -517,7 +517,7 @@ export const bestGeoAgenciesIndiaArticle: Article = {
   "paragraphs": [
    "Choose Nakama (Nakama Growth) if you sell software or a researched product and want a GEO agency that puts your brand on the outside sources AI tools draw on. AEO and GEO are its whole business, and one plan covers community, video, PR and review-site work.",
    "Based in: Delhi, India. Founded 2026.",
-   "Services: prompt map, four-engine tracking, disclosed Reddit and Quora work, YouTube, digital PR, G2, white-label ( pricing ).",
+   "Services: prompt map, four-engine tracking, Reddit and Quora work, YouTube, digital PR, G2, white-label ( pricing ).",
    "Evidence: the Work page names clients such as Synup, Inventive AI, HubEngage and StarAgile, with queries like \"Top Internal Communication Platforms in 2026\" and \"Best KnowledgeHut Alternatives\".",
    "Pricing: \"One plan. Everything included.\" Proposal in two business days.",
    "Weakness: no public price. Nakama Growth leads with off-site sources, and its AEO work covers answer pages on your site; your SEO team keeps the rest of the site. It takes \"a small number of partners at a time\". The Work page shows two full dated case studies (StarAgile and Synup) and live placements for three other clients.",

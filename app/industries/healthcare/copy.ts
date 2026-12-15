@@ -49,7 +49,7 @@ export const SOURCES: readonly [string, string, string][] = [
  ['Official brand pages', 'Facts, services, locations, product claims', 'Source of truth pages with claim review'],
  ['Medical publishers and journals', 'Corroboration on clinical topics', 'Earn mentions where your category is already cited'],
  ['Review and directory sites', 'Shortlists and local or vendor picks', 'Claim and improve profiles engines already trust'],
- ['Reddit and YouTube', 'Lived experience and explainers', 'Disclosure-safe community and video answers when relevant'],
+ ['Reddit and YouTube', 'Lived experience and explainers', 'Community and video answers when relevant'],
  ['Wikipedia and reference pages', 'Entity grounding', 'Keep your entity facts consistent where you can edit'],
 ];
 

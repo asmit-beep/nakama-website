@@ -457,3 +457,8 @@ main.geo-page details p.geo-faq-link{padding:0 40px 22px 0;margin-top:-8px}
  .geo-problem{padding:56px 0}
 }
 
+
+.geo-result-seg{margin:0;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--geo-em);font-weight:600}
+.geo-body.geo-after{max-width:62ch}
+.geo-after a,.geo-faq details p a{border-bottom:1px solid var(--geo-hl2)}
+.geo-after a:hover,.geo-faq details p a:hover{color:#fff}

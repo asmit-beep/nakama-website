@@ -61,7 +61,7 @@ const platforms:{
   id:'reddit',name:'Reddit',tag:'Be trusted',
   title:'In the conversation.',
   body:'Credible presence in the forums, threads, and feeds your buyers already use to compare tools and pressure-test vendors.',
-  caption:'Show up as an operator, not an ad — disclose, add value, and leave a trail peers actually trust.',
+  caption:'Show up as an operator, not an ad: add value, and leave a trail peers actually trust.',
   href:'/services#community',x:-1,y:-1,rot:-6,
  },
  {

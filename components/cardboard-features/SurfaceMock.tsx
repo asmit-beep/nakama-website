@@ -162,7 +162,7 @@ function Quora() {
 const PANELS = [ChatGPT, Reddit, YouTube, Quora];
 const BADGES = [
   {k: "Named first", v: "with Reddit + YouTube as sources", x: 452, y: 440},
-  {k: "Top comment", v: "238 upvotes, clearly disclosed", x: 480, y: 515},
+  {k: "Top comment", v: "238 upvotes", x: 480, y: 515},
   {k: "Ranks #1", v: "for 'hubspot vs follow up boss'", x: 480, y: 515},
   {k: "Quoted back", v: "AI engines cite this answer", x: 480, y: 515},
 ];

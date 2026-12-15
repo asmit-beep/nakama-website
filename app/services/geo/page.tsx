@@ -1,4 +1,5 @@
 import type {Metadata} from 'next';
+import type {ReactNode} from 'react';
 import Link from 'next/link';
 import {pageMeta, Crumbs, JsonLd, abs, SITE_URL} from '@/lib/seo';
 import {Shell} from '../../site';
@@ -12,7 +13,7 @@ const synupStudy = !SYNUP_PREVIEW || process.env.VERCEL_ENV !== 'production';
 
 const TITLE = 'Generative Engine Optimization Services & Agency | Nakama Growth';
 const DESCRIPTION = 'Generative engine optimization services for SaaS, tech and AI. We audit where AI names your competitors, then build product context and sources ChatGPT, Perplexity, Gemini and Google AI Overviews cite.';
-const META_DESCRIPTION = 'Nakama Growth is a GEO agency for SaaS, tech and AI. We audit where AI names your competitors and build the sources ChatGPT, Perplexity and AI Overviews cite.';
+const META_DESCRIPTION = "Nakama Growth offers generative engine optimization services for SaaS, tech and AI companies. We audit AI answers, then build the sources they cite.";
 
 export const metadata: Metadata = pageMeta('/services/geo', {title: TITLE, description: META_DESCRIPTION});
 
@@ -57,64 +58,55 @@ const clients = [
  {name: 'Inventive AI', src: '/geo/inventive.png', hero: 20, proof: 28, word: false, w: 361, h: 64},
  {name: 'HubEngage', src: '/geo/hubengage.png', hero: 22, proof: 30, word: true, w: 64, h: 64},
  {name: 'StarAgile', src: '/geo/staragile.png', hero: 27, proof: 38, word: false, w: 186, h: 64},
+ {name: 'Cars24', src: '/geo/cars24.svg', hero: 24, proof: 32, word: false, w: 332, h: 68},
+ {name: 'Monk CI', src: '/geo/monkci.svg', hero: 26, proof: 34, word: true, w: 48, h: 48},
 ] as const;
 
 type Client = (typeof clients)[number];
 const synup = clients[0];
 const staragile = clients[3];
 
+/** Copy tokens: [text](/path) renders as a link on the page and as plain text in the FAQ schema. */
+function plain(s: string): string {
+ return s.replace(/\[([^\]]+)\]\(([^)]+)\)/g, '$1');
+}
+
+function Rich({text}: {text: string}) {
+ const out: ReactNode[] = [];
+ const re = /\[([^\]]+)\]\(([^)]+)\)/g;
+ let last = 0;
+ let m: RegExpExecArray | null;
+ let k = 0;
+ while ((m = re.exec(text))) {
+  if (m.index > last) out.push(text.slice(last, m.index));
+  out.push(<Link key={k++} href={m[2]}>{m[1]}</Link>);
+  last = m.index + m[0].length;
+ }
+ if (last < text.length) out.push(text.slice(last));
+ return <>{out}</>;
+}
+
 /** Proof numbers are copied exactly from app/work/synup/copy.ts and app/work/staragile/copy.ts. If either case study changes, update these cards in the same PR. */
-const proofCards: {client: Client; stat: string; detail: string; href: string; label: string}[] = [
- {
-  client: synup,
-  stat: 'Named in 95 AI answers, 38 of them first',
-  detail: 'Across 62 distinct buyer searches on Google AI Overviews, AI Mode, ChatGPT and Perplexity. Dated screenshots captured weekly, 24 August to 29 November 2026.',
-  href: '/work/synup',
-  label: 'Read the Synup case study',
- },
- {
-  client: staragile,
-  stat: 'Named first in 45 of 89 AI answers',
-  detail: 'Across 23 of 48 tracked buyer queries on Google AI Overviews, AI Mode, ChatGPT and Perplexity, 19 August to 9 November 2026.',
-  href: '/work/staragile',
-  label: 'Read the StarAgile case study',
- },
+const proofCards: {client: Client; segment: string; text: string; href: string}[] = [
+ {client: synup, segment: "B2B SaaS", text: "Between 24 August and 29 November 2026, Nakama Growth got Synup named in 95 AI answers across Google AI Overviews, Google AI Mode, ChatGPT and Perplexity. 38 of them named Synup first. That covered 62 distinct buyer searches.", href: '/work/synup'},
+ {client: staragile, segment: "Edtech", text: "Between 19 August and 9 November 2026, Nakama Growth got StarAgile named first in 45 of 89 AI answers across Google AI Overviews, Google AI Mode, ChatGPT and Perplexity. That covered 23 of 48 tracked buyer queries.", href: '/work/staragile'},
 ];
 
-/** What the engagement includes. Matches the plan list on /pricing, off-site work first. 10 rows. */
-const included: [string, string][] = [
- ['Community participation', 'Reddit, Quora and forums, always disclosed.'],
- ['YouTube and video', 'Scripts, edits and short-form built so AI answers can cite the work.'],
- ['Medium, Substack and LinkedIn', 'Placements where your buyers read.'],
- ['Digital PR and listicles', 'Outreach to the sources AI engines cite.'],
- ['Review site presence', 'G2 and category review pages kept current.'],
- ['Competitor and source audit', 'Which sites AI trusts in your category, and where engines name rivals instead of you.'],
- ['Buyer prompt map', 'The exact questions your buyers ask AI.'],
- ['Editorial content', 'Answer-first articles, comparisons and buyer guides.'],
- ['AI visibility tracking', 'ChatGPT, Perplexity, Gemini and Google AI Overviews.'],
- ['Strategist, review and monthly report', 'One owner for your account, your sign-off before anything goes live, and a monthly evidence report on citations, mentions and next moves.'],
-];
+/** What the engagement includes (final copy v2). Matches the plan list on /pricing, off-site work first. 9 rows. */
+const included: [string, string, string][] = [["YouTube and video","Scripts, edits and short-form video on the questions your buyers ask.","Video built so AI answers can cite it, produced end to end."],["Community participation","Reddit, Quora and the niche communities AI engines cite.","Helpful answers in the places buyers research."],["Medium, Substack and LinkedIn","Placements where your buyers read.","Your brand and product on third-party sites your buyers trust."],["Digital PR and listicles","Outreach to the sources AI engines cite.","A push for mentions in the articles and lists engines pull from."],["Review site presence","G2 and category review pages kept current.","Review profiles that match your product today."],["Buyer prompt map and source audit","The questions buyers ask AI, plus which competitors and sources engines trust.","A map of the prompts where rivals are named and you are not, and the sources to earn."],["Answer-first content","Articles, comparisons and buyer guides that open with the direct answer.","Pages written to be quoted as the answer."],["Tracking and monthly report","Citation and mention tracking across ChatGPT, Perplexity, Gemini and Google AI Overviews, led by a dedicated strategist.","One monthly evidence report on citations, mentions and next moves."],["Your review before anything goes live","Every draft and placement waits for your sign-off.","Nothing publishes without your approval."]];
 
-const compare: {row: string; geo: string; aeo: string; seo: string}[] = [
- {row: 'What it optimizes for', geo: 'Your brand being named and cited in generative AI answers.', aeo: 'Your own pages being the direct answer to a specific question.', seo: 'Pages ranking in search results.'},
- {row: 'Where it shows up', geo: 'ChatGPT, Perplexity, Gemini, Microsoft Copilot and Google AI Overviews and AI Mode.', aeo: 'Answer boxes, AI Overviews and assistant answers that quote a page.', seo: 'Classic blue-link results.'},
- {row: 'What success looks like', geo: 'Buyers asking AI to compare options see your brand named, ideally first.', aeo: 'A passage from your page is quoted as the answer.', seo: 'Rankings, clicks and traffic.'},
- {row: 'What Nakama Growth does', geo: 'Builds the third-party sources and product context AI engines cite.', aeo: 'Builds answer-first pages and FAQs on your own site.', seo: 'Not our offer. We work alongside your existing SEO.'},
-];
+const includedLinks: Record<string, string> = {
+ 'YouTube and video': '/services/youtube',
+ 'Community participation': '/services/reddit',
+ 'Digital PR and listicles': '/services/digital-pr',
+ 'Answer-first content': '/services/content',
+};
 
-const engines: [string, string, string][] = [
- ['ChatGPT', 'Leans on Bing results and third-party mentions.', 'We build Bing-visible sources, plus community and listicle presence.'],
- ['Google AI Overviews and AI Mode', 'Run several related searches behind one question.', 'We build topic and industry content clusters so each sub-question has a source.'],
- ['Gemini', 'Some responses are grounded on Google Search results and can show links.', 'We keep key pages crawlable and indexed in Google, and publish short, current facts it can link to.'],
- ['Microsoft Copilot', 'Grounded in Bing results.', 'We make key pages visible in Bing and earn the listicles and review pages Copilot cites.'],
-];
+const compare: string[][] = [["What we build","Third-party sources and product facts engines draw on","Answer-first pages and FAQs on your own site","Pages ranked in search results, a separate job"],["Where it shows up","Answers in ChatGPT, Perplexity, Gemini and Google AI Overviews","Answer boxes and AI summaries","Search result links"],["What success looks like","Your brand named in the answer","Your page quoted as the answer","Rankings and clicks"]];
 
-const drivers = [
- 'How many products or brands are in scope',
- 'Which markets you sell into',
- 'How many source types you need covered',
- 'How much reporting you want',
-] as const;
+const engines: string[][] = [["ChatGPT","Pages its own search retrieves. A top Google position predicts little about which ones it cites.","Let OAI-SearchBot crawl your site, answer the buyer’s exact question in plain words, and earn third-party pages, such as listicles and review pages, that name your brand. See [how to rank in ChatGPT](/journal/how-to-rank-in-chatgpt)."],["Google AI Overviews and AI Mode","Google says these features may write related sub-queries from one question, run them at the same time and build one answer from the pages they return, so one page can be cited for one sub-query.","Map the sub-questions behind your buyers' questions, give each cluster one owning page, and answer each one directly. See [query fan out](/journal/query-fan-out)."],["Gemini","Google says some Gemini app responses are grounded on Search results, and content available to Googlebot may be used by the Gemini app.","Keep key pages crawlable and indexed by Googlebot, and publish short, current facts the Gemini app can link to. See [how to get cited by Gemini](/journal/how-to-get-cited-by-gemini)."],["Microsoft Copilot","Bing. Copilot and Copilot Chat for work accounts send Bing a short generated query and show the exact queries in their citations.","Earn mentions on sources Bing indexes, and check that your key pages are indexed in Bing."],["Perplexity","Real time web searches, with numbered citations on each answer.","Let PerplexityBot crawl your site, make one page the clearest answer to each buyer question, and earn mentions on the third-party sites Perplexity already cites. See [how to rank in Perplexity](/journal/perplexity-seo)."]];
+
+const drivers = ["The off-site work your category needs, such as community, video, review and digital PR work.","How many AI engines and buyer prompts are tracked.","The content volume: articles, videos and placements each month.","How competitive your category is, and where you appear in AI answers today.","For large teams, multiple brands or markets."] as const;
 
 const faq: readonly (readonly [string, string, {href: string; label: string}?])[] = [
  ['How is GEO different from SEO?', 'GEO aims at being named and cited in generative answers, not only ranking blue links. Many teams need both. For scope on your category, get a GEO quote.'],
@@ -125,15 +117,16 @@ const faq: readonly (readonly [string, string, {href: string; label: string}?])[
  ['Do you work with non-SaaS brands?', 'This page is for SaaS, tech and AI companies. If you’re outside that, say so on a call and we’ll tell you honestly if we’re a fit.'],
  ['GEO vs AEO: which do I need?', 'If buyers already ask AI about your category and competitors get named, start with GEO. If you need answer-first pages and FAQs on your own site for specific questions, lean on AEO. Many teams use both. We’ll map the order on a quote or call.'],
  ['How does pricing work?', 'Custom scope under the Nakama Growth plan. Details and the quote form live on pricing. Get a GEO quote and we’ll price the modules that fit.'],
- ['What do generative engine optimization services include?', 'Our generative engine optimization services cover the off-site work AI answers draw on: community participation, YouTube and video, Medium, Substack and LinkedIn placements, digital PR and listicles, and review site presence. They also include a competitor and source audit, a buyer prompt map, answer-first content, AI visibility tracking, a dedicated strategist and a monthly evidence report. Nothing publishes without your sign-off.', {href: '#included', label: 'See the full list'}],
- ['How much do generative engine optimization services cost?', 'Nakama Growth does not publish a price, because scope depends on your company. The quote reflects how many products or brands are in scope, which markets you sell into, how many source types you need covered and how much reporting you want. Every partner gets the full Nakama Growth plan.', {href: '/journal/geo-aeo-pricing', label: 'Read our guide to GEO and AEO pricing'}],
- ['How do you measure the ROI of generative engine optimization services?', 'We track how often your brand is named, recommended and cited for your buyer prompts, which competitors appear instead and which sources the engines pull from. Where your analytics allow, we connect that to AI referral traffic and leads. We report the evidence monthly and do not promise a citation count or a fixed return.'],
- ['What does an AI visibility audit include?', 'An AI visibility audit runs your real buyer prompts through the AI engines you agree on and repeats each run. It records whether your brand is mentioned, recommended or cited, which competitors appear instead, which sites the engines pull from and what they get wrong about you. You get dated evidence and a fix list.', {href: '/services/ai-visibility-audit', label: 'See the AI visibility audit'}],
+ ["How do you measure the ROI of generative engine optimization services?", "Measure it by how often AI answers name and cite your brand on your buyer prompts, how much AI referral traffic you get, and how many demos or leads trace back to it. Nakama Growth’s monthly evidence report covers citations, mentions and next moves, and you can read it next to the [traffic and lead numbers in your analytics](/journal/track-ai-referral-traffic-ga4). We don’t promise a citation count or a fixed return."],
+ ["Who offers generative engine optimization services for SaaS companies?", "Several agencies do, and Nakama Growth is one: a generative engine optimization agency based in India that builds the third-party sources AI engines cite for SaaS, tech and AI companies worldwide. For example, between 24 August and 29 November 2026 we got Synup, a B2B SaaS company, named in 95 AI answers. To compare providers, read [best GEO agencies in India](/journal/best-geo-agencies-india) or [best GEO agencies for SaaS](/journal/best-geo-agencies-for-saas)."],
+ ["Do you offer generative engine optimization services in India?", "Yes. Nakama Growth is a GEO agency based in India, working with SaaS, tech and AI companies in India and worldwide. Intro calls run by video, so your team can be in any city. Compare local options in [GEO agencies in India](/journal/best-geo-agencies-india)."],
 ];
 
 const PAGE_URL = abs('/services/geo');
 const LDATE = registeredDate('/services/geo');
 const yash = getAuthor('yash-kumar')!;
+/** Bio text from the live author box (lib/authors.ts), with the bare "Nakama" written as "Nakama Growth". */
+const EXPERT_BIO = yash.bio[0].replace('Nakama\u2019s work', 'Nakama Growth\u2019s work');
 
 /** WebPage dateModified comes from content/lastmod.json, so the page, the sitemap and the schema agree. datePublished is the first commit of this route (git history, 26 Oct 2026). */
 const webPageLd = {
@@ -168,7 +161,7 @@ const serviceLd = {
 const faqLd = {
  '@context': 'https://schema.org',
  '@type': 'FAQPage',
- mainEntity: faq.map(([name, text]) => ({'@type': 'Question', name, acceptedAnswer: {'@type': 'Answer', text}})),
+ mainEntity: faq.map(([name, text]) => ({'@type': 'Question', name, acceptedAnswer: {'@type': 'Answer', text: plain(text)}})),
 };
 
 function QuoteLink({className}: {className: string}) {
@@ -227,7 +220,7 @@ export default function GeoServices() {
        <QuoteLink className="geo-btn geo-btn-primary" />
        <BookLink className="geo-btn geo-btn-ghost" />
       </div>
-      <p className="geo-loc">Based in Delhi, India, serving clients worldwide</p>
+      <p className="geo-loc">Based in India, serving SaaS, tech and AI companies worldwide.</p>
       <div className="geo-logos">
        <ul className="geo-hero-logos">
         {clients.map(c => (
@@ -251,9 +244,9 @@ export default function GeoServices() {
         <div className="geo-result-logo">
          <LogoMark client={card.client} height={card.client.proof} wordClass="geo-word geo-word-lg" />
         </div>
-        <p className="geo-result-stat">{card.stat}</p>
-        <p className="geo-result-detail">{card.detail}</p>
-        <Link className="geo-scent" href={card.href}>{card.label} →</Link>
+        <p className="geo-result-seg">{card.segment}</p>
+        <p className="geo-result-detail">{card.text}</p>
+        <Link className="geo-scent" href={card.href}>Read the case study →</Link>
        </article>
       ))}
      </div>
@@ -267,24 +260,26 @@ export default function GeoServices() {
    <section className="geo-s geo-s-alt" id="included">
     <div className="geo-wrap">
      <p className="geo-idx">02 · What is included</p>
-     <h2>What our generative engine optimization services include</h2>
-     <p className="geo-answer">Nakama Growth’s GEO engagement builds the third-party sources AI engines already draw on, then measures whether buyers see your brand named. It starts with off-site work: community, video, placements, digital PR and review sites. A competitor and source audit, buyer prompt map, answer-first content, tracking and a monthly evidence report support it.</p>
+     <h2>What do our generative engine optimization services include?</h2>
+     <p className="geo-answer">Nakama Growth’s GEO engagement starts off-site, where AI engines look for proof, then makes your own pages easy for those engines to read and quote. One dedicated strategist owns the work and reports monthly, and nothing goes live without your sign-off.</p>
      <div className="geo-table-wrap">
       <table className="geo-table">
        <caption className="geo-sr">What the Nakama Growth GEO engagement includes</caption>
        <thead>
-        <tr><th scope="col">Deliverable</th><th scope="col">What you get</th></tr>
+        <tr><th scope="col">Service</th><th scope="col">What it is</th><th scope="col">What you get</th></tr>
        </thead>
        <tbody>
-        {included.map(([name, body]) => (
+        {included.map(([name, what, get]) => (
          <tr key={name}>
-          <th scope="row">{name === 'YouTube and video' ? <Link href="/services/youtube">{name}</Link> : name}</th>
-          <td>{body}</td>
+          <th scope="row">{includedLinks[name] ? <Link href={includedLinks[name]}>{name}</Link> : name}</th>
+          <td>{what}</td>
+          <td>{get}</td>
          </tr>
         ))}
        </tbody>
       </table>
      </div>
+     <p className="geo-body geo-after">Want the audit on its own first? See the <Link href="/services/ai-visibility-audit">AI visibility audit</Link>.</p>
     </div>
    </section>
 
@@ -311,30 +306,27 @@ export default function GeoServices() {
    <section className="geo-s geo-s-alt" id="geo-vs-seo-vs-aeo">
     <div className="geo-wrap">
      <p className="geo-idx">04 · Compare</p>
-     <h2>GEO vs SEO vs AEO: what you are buying</h2>
-     <p className="geo-answer">We sell GEO and AEO. SEO appears here as the contrast, because rankings and AI citations are different jobs and many teams need both.</p>
+     <h2>GEO vs SEO vs AEO: what are you buying?</h2>
+     <p className="geo-answer">Nakama Growth sells GEO and AEO: GEO gets your brand named in AI answers, and AEO makes your own pages the answer buyers read.</p>
      <div className="geo-table-wrap">
       <table className="geo-table">
        <caption className="geo-sr">GEO compared with AEO and SEO</caption>
        <thead>
-        <tr><th scope="col"><span className="geo-sr">Row</span></th><th scope="col">GEO</th><th scope="col">AEO</th><th scope="col">SEO</th></tr>
+        <tr><th scope="col"><span className="geo-sr">Row</span></th><th scope="col">GEO</th><th scope="col">AEO</th><th scope="col">SEO, for contrast</th></tr>
        </thead>
        <tbody>
         {compare.map(r => (
-         <tr key={r.row}>
-          <th scope="row">{r.row}</th>
-          <td>{r.geo}</td>
-          <td>{r.aeo}</td>
-          <td>{r.seo}</td>
+         <tr key={r[0]}>
+          <th scope="row">{r[0]}</th>
+          <td>{r[1]}</td>
+          <td>{r[2]}</td>
+          <td>{r[3]}</td>
          </tr>
         ))}
        </tbody>
       </table>
      </div>
-     <p className="geo-scents">
-      <Link className="geo-scent" href="/journal/aeo-vs-seo-vs-geo">AEO vs SEO vs GEO →</Link>
-      <Link className="geo-scent" href="/services/aeo">Our AEO services →</Link>
-     </p>
+     <p className="geo-body geo-after"><Rich text={"For the full comparison, read [AEO vs SEO vs GEO](/journal/aeo-vs-seo-vs-geo), or see our [AEO services](/services/aeo)."} /></p>
     </div>
    </section>
 
@@ -342,23 +334,25 @@ export default function GeoServices() {
     <div className="geo-wrap">
      <p className="geo-idx">05 · Engines</p>
      <h2>How we approach each AI engine</h2>
+     <p className="geo-answer">Nakama Growth builds different sources for each AI engine, because each engine finds answers differently. Our tracking covers ChatGPT, Perplexity, Gemini and Google AI Overviews; for Copilot, we build the sources it reads. We don’t promise a citation count, because how often an engine cites a source varies and changes over time.</p>
      <div className="geo-table-wrap">
       <table className="geo-table">
        <caption className="geo-sr">How Nakama Growth approaches each AI engine</caption>
        <thead>
-        <tr><th scope="col">Engine</th><th scope="col">How it picks sources</th><th scope="col">What we do</th></tr>
+        <tr><th scope="col">Engine</th><th scope="col">Where it pulls answers from</th><th scope="col">What we do</th></tr>
        </thead>
        <tbody>
         {engines.map(([engine, how, doing]) => (
          <tr key={engine}>
           <th scope="row">{engine}</th>
           <td>{how}</td>
-          <td>{doing}</td>
+          <td><Rich text={doing} /></td>
          </tr>
         ))}
        </tbody>
       </table>
      </div>
+     <p className="geo-body geo-after"><Rich text={"Published studies put YouTube and Reddit among the most cited sources in Google AI Overviews and Perplexity, while ChatGPT now cites Reddit far less than it did in March 2026. That is why we match the channel to the engine. See [does YouTube help AI visibility](/journal/does-youtube-help-ai-visibility)."} /></p>
     </div>
    </section>
 
@@ -405,13 +399,14 @@ export default function GeoServices() {
     <div className="geo-wrap">
      <p className="geo-idx">08 · Pricing</p>
      <h2>How pricing works</h2>
-     <p className="geo-answer">Nakama Growth quotes GEO work as one plan, with no tiers and no published price. Your quote depends on a few things, and every partner gets the full set of services from day one.</p>
+     <p className="geo-answer">Nakama Growth quotes GEO as one custom plan with no tiers or add-ons, so the quote reflects your situation, not a rate card.</p>
+     <p className="geo-body">Scope moves a GEO quote more than anything else. The biggest factors are:</p>
      <ul className="geo-drivers">
       {drivers.map(d => <li key={d}>{d}</li>)}
      </ul>
+     <p className="geo-body geo-after"><Rich text={"Share the basics on the [pricing page](/pricing), book the 15-minute pricing call, and a written proposal with scope, timeline and price follows within two business days of that call. Start with [Get your quote](/pricing#quote), or see [what GEO costs across the market](/journal/geo-aeo-pricing)."} /></p>
      <p className="geo-scents">
       <QuoteLink className="geo-btn geo-btn-primary" />
-      <Link className="geo-scent" href="/journal/geo-aeo-pricing">Read our guide to GEO and AEO pricing →</Link>
      </p>
     </div>
    </section>
@@ -419,14 +414,14 @@ export default function GeoServices() {
    <section className="geo-s" id="expert">
     <div className="geo-wrap">
      <p className="geo-idx">09 · Who leads it</p>
-     <h2>Led by {yash.name}</h2>
+     <h2>Who leads the work</h2>
      <div className="geo-expert">
       {/* eslint-disable-next-line @next/next/no-img-element -- fixed 160px portrait from the author data */}
       <img src={yash.image.src} alt={yash.image.alt} width={160} height={160} loading="lazy" decoding="async" />
       <div>
        <p className="geo-expert-name">{yash.name}</p>
        <p className="geo-expert-role">{jobTitleText(yash)}, Nakama Growth</p>
-       <p className="geo-body">{yash.bio[0]}</p>
+       <p className="geo-body">{EXPERT_BIO}</p>
        <p className="geo-scents"><Link className="geo-scent" href={authorPath(yash.slug)}>Read {yash.name}’s profile →</Link></p>
       </div>
      </div>
@@ -443,11 +438,24 @@ export default function GeoServices() {
       {faq.map(([q, a, link], i) => (
        <details key={q} open={i === 0}>
         <summary>{q}</summary>
-        <p>{a}</p>
+        <p><Rich text={a} /></p>
         {link ? <p className="geo-faq-link"><Link href={link.href}>{link.label} →</Link></p> : null}
        </details>
       ))}
      </div>
+    </div>
+   </section>
+
+   <section className="geo-s">
+    <div className="geo-wrap">
+     <h2>Related reading</h2>
+     <p className="geo-scents">
+      <Link className="geo-scent" href="/journal/geo-agency-vs-in-house">Agency vs in-house team →</Link>
+      <Link className="geo-scent" href="/journal/best-geo-agencies-for-saas">Best GEO agencies for SaaS →</Link>
+      <Link className="geo-scent" href="/journal/best-geo-agencies-india">GEO agencies in India →</Link>
+      <Link className="geo-scent" href="/journal/geo-audit">GEO audit guide →</Link>
+      <Link className="geo-scent" href="/journal/is-geo-worth-it">Is GEO worth it? →</Link>
+     </p>
     </div>
    </section>
 

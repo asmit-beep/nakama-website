@@ -10,7 +10,7 @@ export const metadata:Metadata=pageMeta('/careers',{title:'Careers | Nakama Grow
 
 const values=[
  ['Craft over volume','We would rather publish one piece people quote than ten nobody reads.'],
- ['Honest by default','Disclosed participation, real evidence and plain reporting, every time.'],
+ ['Honest by default','Real evidence and plain reporting, every time.'],
  ['Small team, real ownership','You own your work end to end and see exactly where it lands.'],
 ] as const;
 
