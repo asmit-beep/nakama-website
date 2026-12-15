@@ -332,7 +332,7 @@ export default function GeoServices() {
     <div className="geo-wrap">
      <p className="geo-idx">05 · Compare</p>
      <h2>GEO vs SEO vs AEO: what are you buying?</h2>
-     <p className="geo-answer">Nakama Growth sells GEO and AEO. GEO gets your brand named and cited in AI answers, AEO makes your own pages the direct answer buyers read, and SEO is the separate job of ranking pages in search results. Most teams need GEO and AEO together.</p>
+     <p className="geo-answer">Nakama Growth sells GEO and AEO. GEO gets your brand named and cited in AI answers, AEO makes your own pages the direct answer buyers read, and SEO is the separate job of ranking pages in search results. Many teams need GEO and AEO together.</p>
      <div className="geo-table-wrap">
       <table className="geo-table">
        <caption className="geo-sr">GEO compared with AEO and SEO</caption>
@@ -359,7 +359,7 @@ export default function GeoServices() {
     <div className="geo-wrap">
      <p className="geo-idx">06 · Engines</p>
      <h2>How we approach each AI engine</h2>
-     <p className="geo-answer">Nakama Growth builds different sources for each AI engine, because each engine finds answers differently. Our tracking covers ChatGPT, Perplexity, Gemini and Google AI Overviews; for Copilot, we build the sources it reads.</p>
+     <p className="geo-answer">Nakama Growth builds different sources for each AI engine, because each engine finds answers differently. Our tracking covers ChatGPT, Perplexity, Gemini and Google AI Overviews; for Copilot, we build the sources it reads. We don’t promise a citation count, because how often an engine cites a source changes over time.</p>
      <div className="geo-table-wrap">
       <table className="geo-table">
        <caption className="geo-sr">How Nakama Growth approaches each AI engine</caption>
@@ -377,7 +377,7 @@ export default function GeoServices() {
        </tbody>
       </table>
      </div>
-     <p className="geo-body geo-after"><Rich text={"Studies we cover in [does YouTube help AI visibility](/journal/does-youtube-help-ai-visibility) put YouTube among the most cited sources in Google AI Overviews, while standalone assistants such as Perplexity and ChatGPT cite it far less often. That is why we match the channel to the engine."} /></p>
+     <p className="geo-body geo-after"><Rich text={"Studies we cover in [does YouTube help AI visibility](/journal/does-youtube-help-ai-visibility) put YouTube among the most cited sources in Google AI Overviews, while standalone assistants such as Perplexity and ChatGPT cite it in a far smaller share of answers. That is why we match the channel to the engine."} /></p>
     </div>
    </section>
 
