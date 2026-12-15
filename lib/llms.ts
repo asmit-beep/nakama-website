@@ -6,7 +6,7 @@ import {authors,authorUrl,articlesBy,jobTitleText} from '@/lib/authors';
 const services=[
  ['AEO (answer engines)','Buyer-question research, answer-first content and FAQ structure, citation tracking.'],
  ['GEO (generative engines)','AI answer and competitor audits, consistent product and category context, source strategy so ChatGPT, Perplexity, Gemini and Google understand where a product fits.'],
- ['Reddit and community','Participation on Reddit, Quora and Discord, within each community’s rules.'],
+ ['Reddit and community','Participation on Reddit and Quora, within each community’s rules.'],
  ['Content and editorial','Expert-led articles on Medium, Substack and LinkedIn, comparison pages and buyer guides.'],
  ['YouTube and video','Strategy, scripts, editing, thumbnails, titles, chapters and publishing.'],
  ['Digital PR and links','Publisher research, editorial outreach and linkable assets.'],

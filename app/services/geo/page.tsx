@@ -109,7 +109,7 @@ const includedLinks: Record<string, string> = {
 
 const compare: string[][] = [["What we build","Third-party sources and product facts engines draw on","Answer-first pages and FAQs on your own site","Pages ranked in search results, a separate job"],["Where it shows up","Answers in ChatGPT, Perplexity, Gemini and Google AI Overviews","Answer boxes and AI summaries","Search result links"],["What success looks like","Your brand named in the answer","Your page quoted as the answer","Rankings and clicks"]];
 
-const engines: string[][] = [["ChatGPT","Pages its own search retrieves. A top Google position predicts little about which ones it cites.","Let OAI-SearchBot crawl your site, answer the buyer’s exact question in plain words, and earn third-party pages, such as listicles and review pages, that name your brand. See [how to rank in ChatGPT](/journal/how-to-rank-in-chatgpt)."],["Google AI Overviews and AI Mode","Google says these features may write related sub-queries from one question, run them at the same time and build one answer from the pages they return, so one page can be cited for one sub-query.","Map the sub-questions behind your buyers' questions, give each cluster one owning page, and answer each one directly. See [query fan out](/journal/query-fan-out)."],["Gemini","Google says some Gemini app responses are grounded on Search results, and content available to Googlebot may be used by the Gemini app.","Keep key pages crawlable and indexed by Googlebot, and publish short, current facts the Gemini app can link to. See [how to get cited by Gemini](/journal/how-to-get-cited-by-gemini)."],["Microsoft Copilot","Bing. Copilot and Copilot Chat for work accounts send Bing a short generated query and show the exact queries in their citations.","Earn mentions on sources Bing indexes, and check that your key pages are indexed in Bing."],["Perplexity","Real time web searches, with numbered citations on each answer.","Let PerplexityBot crawl your site, make one page the clearest answer to each buyer question, and earn mentions on the third-party sites Perplexity already cites. See [how to rank in Perplexity](/journal/perplexity-seo)."]];
+const engines: string[][] = [["ChatGPT","Pages its own search retrieves. A top Google position predicts little about which ones it cites.","Let OAI-SearchBot crawl your site, answer the buyer’s exact question in plain words, and earn third-party pages, such as listicles and review pages, that name your brand. See [how to rank in ChatGPT](/journal/how-to-rank-in-chatgpt)."],["Google AI Overviews and AI Mode","Google says these features may write related sub-queries from one question, run them at the same time and build one answer from the pages they return, so one page can be cited for one sub-query.","Map the sub-questions behind your buyers’ questions, give each cluster one owning page, and answer each one directly. See [query fan out](/journal/query-fan-out)."],["Gemini","Google says some Gemini app responses are grounded on Search results, and content available to Googlebot may be used by the Gemini app.","Keep key pages crawlable and indexed by Googlebot, and publish short, current facts the Gemini app can link to. See [how to get cited by Gemini](/journal/how-to-get-cited-by-gemini)."],["Microsoft Copilot","Bing. Copilot and Copilot Chat for work accounts send Bing a short generated query and show the exact queries in their citations.","Earn mentions on sources Bing indexes, and check that your key pages are indexed in Bing."],["Perplexity","Real time web searches, with numbered citations on each answer.","Let PerplexityBot crawl your site, make one page the clearest answer to each buyer question, and earn mentions on the third-party sites Perplexity already cites. See [how to rank in Perplexity](/journal/perplexity-seo)."]];
 
 const drivers = ["The off-site work your category needs, such as community, video, review and digital PR work.","How many AI engines and buyer prompts are tracked.","The content volume: articles, videos and placements each month.","How competitive your category is, and where you appear in AI answers today.","For large teams, multiple brands or markets."] as const;
 
@@ -309,9 +309,28 @@ export default function GeoServices() {
     </div>
    </section>
 
-   <section className="geo-s geo-s-alt" id="geo-vs-seo-vs-aeo">
+   <section className="geo-s geo-s-alt geo-problem">
     <div className="geo-wrap">
-     <p className="geo-idx">04 · Compare</p>
+     <p className="geo-idx">04 · Problem</p>
+     <h2>Buyers ask AI first. Is your brand in the answer?</h2>
+     <div className="geo-cards">
+      {pains.map(p => (
+       <article className="geo-card" key={p.n}>
+        <div className="geo-pain-n">
+         {p.n}
+         <svg viewBox="0 0 120 46" aria-hidden="true"><path d={p.path} /></svg>
+        </div>
+        <h3>{p.title}</h3>
+        <p>{p.body}</p>
+       </article>
+      ))}
+     </div>
+    </div>
+   </section>
+
+   <section className="geo-s" id="geo-vs-seo-vs-aeo">
+    <div className="geo-wrap">
+     <p className="geo-idx">05 · Compare</p>
      <h2>GEO vs SEO vs AEO: what are you buying?</h2>
      <p className="geo-answer">Nakama Growth sells GEO and AEO. GEO gets your brand named and cited in AI answers, AEO makes your own pages the direct answer buyers read, and SEO is the separate job of ranking pages in search results. Most teams need GEO and AEO together.</p>
      <div className="geo-table-wrap">
@@ -336,9 +355,9 @@ export default function GeoServices() {
     </div>
    </section>
 
-   <section className="geo-s" id="engines">
+   <section className="geo-s geo-s-alt" id="engines">
     <div className="geo-wrap">
-     <p className="geo-idx">05 · Engines</p>
+     <p className="geo-idx">06 · Engines</p>
      <h2>How we approach each AI engine</h2>
      <p className="geo-answer">Nakama Growth builds different sources for each AI engine, because each engine finds answers differently. Our tracking covers ChatGPT, Perplexity, Gemini and Google AI Overviews; for Copilot, we build the sources it reads. We don’t promise a citation count, because how often an engine cites a source varies and changes over time.</p>
      <div className="geo-table-wrap">
@@ -359,25 +378,6 @@ export default function GeoServices() {
       </table>
      </div>
      <p className="geo-body geo-after"><Rich text={"Published studies put YouTube and Reddit among the most cited sources in Google AI Overviews and Perplexity, while ChatGPT now cites Reddit far less than it did in March 2026. That is why we match the channel to the engine. See [does YouTube help AI visibility](/journal/does-youtube-help-ai-visibility)."} /></p>
-    </div>
-   </section>
-
-   <section className="geo-s geo-s-alt geo-problem">
-    <div className="geo-wrap">
-     <p className="geo-idx">06 · Problem</p>
-     <h2>Buyers ask AI first. Is your brand in the answer?</h2>
-     <div className="geo-cards">
-      {pains.map(p => (
-       <article className="geo-card" key={p.n}>
-        <div className="geo-pain-n">
-         {p.n}
-         <svg viewBox="0 0 120 46" aria-hidden="true"><path d={p.path} /></svg>
-        </div>
-        <h3>{p.title}</h3>
-        <p>{p.body}</p>
-       </article>
-      ))}
-     </div>
     </div>
    </section>
 
