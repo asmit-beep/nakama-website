@@ -30,7 +30,7 @@ const beats: {n: string; title: string; body: ReactNode}[] = [
  {n: '04', title: 'Promo / non-promo mix', body: <>We keep a strict mix of promotional and non-promotional posts. Starting mix we use unless you set another: about <b>10 promotional to 5 non-promotional</b>. Edit this ratio per engagement; it is not a removal-rate promise.</>},
  {n: '05', title: 'Brand inside the conversation', body: 'Brand placement sits inside the conversation: natural, helpful answers, not a hard sell or "we\'re promoting a brand" energy.'},
  {n: '06', title: 'Read the rules first', body: 'Before we post, we read each subreddit\'s rules and posting norms.'},
- {n: '07', title: 'Several aged accounts', body: 'We run several aged accounts with real history so the engagement isn\'t dependent on one or two profiles. Clearly identified; never fake personas or sockpuppets.'},
+ {n: '07', title: 'Several aged accounts', body: 'We run several aged accounts with real history so the engagement isn\'t dependent on one or two profiles. Never fake personas or sockpuppets.'},
 ];
 
 const steps = [

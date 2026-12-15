@@ -6,7 +6,7 @@ import {IpAtmos,IpHero,IpHead,IpSection,BookBtn,LinkBtn,IpCta,LogoRow} from '../
 export const metadata:Metadata=pageMeta('/about',{title:'About Nakama: The AI Visibility Team | Nakama Growth',description:'Nakama means companion. Meet the team of writers, researchers and strategists that gets brands named in AI answers, and the rules we hold ourselves to.'});
 
 const principles=[
- ['01','Disclosed, always','Every community post is open about who is behind it. No fake reviews, no hidden endorsements. A mention that can’t survive being traced back isn’t worth having.'],
+ ['01','Honest, always','No fake reviews, no hidden endorsements. A mention that can’t survive being traced back isn’t worth having.'],
  ['02','Useful first','If a piece wouldn’t help a buyer who never picks you, it doesn’t ship. Usefulness is what gets content quoted.'],
  ['03','Proof you can check','Results come with the query and the link, so you see them with your own eyes rather than in a screenshot.'],
  ['04','A small roster','We take on a small number of partners at a time, so each one gets the founding team’s attention.'],

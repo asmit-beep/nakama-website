@@ -331,7 +331,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <p>The nine best AEO agencies in India in 2026 are Nakama Growth, Qoulomb, ibs Fulcro, Techmadeazy, Techmagnate, Infidigit, Adexorb, VGraple and PROHED. They are ordered by rubric score, with ties broken as set out above. Each entry gives the agency's best fit, its evidence, its published pricing, one honest weakness and when to choose it.</p>
 <h3 id="1-nakama-growth-best-aeo-agency-in-india-for-b2b-saas-and-ai-brands">1. Nakama Growth: best AEO agency in India for B2B SaaS and AI brands</h3>
 <p><strong>Best for:</strong> SaaS, software and AI companies, plus agencies that want a white-label AEO partner.</p>
-<p><strong>Evidence:</strong> Nakama Growth's <a href="https://www.nakama.in/work">case studies</a> name five clients: Synup, Inventive AI, HubEngage, StarAgile and BacklinkOS. Each entry lists the exact search where the work surfaced, so a buyer can re-run it. For Inventive AI, it documents four placements, including a Google AI Overview that cited a LinkedIn comparison under its Inventive AI recommendation. The AEO service tracks ChatGPT, Perplexity, Gemini and Google AI Overviews, and the channel mix includes disclosed Reddit and Quora participation, YouTube, digital PR, listicles and G2 presence.</p>
+<p><strong>Evidence:</strong> Nakama Growth's <a href="https://www.nakama.in/work">case studies</a> name five clients: Synup, Inventive AI, HubEngage, StarAgile and BacklinkOS. Each entry lists the exact search where the work surfaced, so a buyer can re-run it. For Inventive AI, it documents four placements, including a Google AI Overview that cited a LinkedIn comparison under its Inventive AI recommendation. The AEO service tracks ChatGPT, Perplexity, Gemini and Google AI Overviews, and the channel mix includes Reddit and Quora participation, YouTube, digital PR, listicles and G2 presence.</p>
 <p><strong>Pricing:</strong> No public price. One plan with everything included, quoted per client (see <a href="https://www.nakama.in/pricing">Nakama's pricing page</a>). A written proposal arrives within two business days. Minimum commitment is three months.</p>
 <p><strong>Weakness:</strong> There is no published price, and placements on the Work page show no capture date or baseline. The team takes on a small number of partners at a time, so capacity is limited.</p>
 <p><strong>Choose if:</strong> You sell software to B2B buyers, in India or the US, and want query-level proof rather than a monthly dashboard of vanity metrics.</p>
@@ -407,11 +407,11 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <p>Location matters less than it used to. AEO work is remote by default. Pick the city only if you want in-person workshops.</p>
 <h2 id="how-do-you-choose-an-aeo-agency-in-india">How do you choose an AEO agency in India?</h2>
 <p>Choose an AEO agency in India by asking for proof you can re-run, a clear price and term, and a plan for the engines your buyers use. Seven questions separate real AEO practices from SEO agencies with a new label.</p>
-<ol><li><strong>Which prompts will you track, and how did you find them?</strong> Ask for the list.</li><li><strong>Which engines are covered?</strong> ChatGPT alone is not enough. Ask about Gemini, Perplexity and Google AI Overviews.</li><li><strong>Can I re-run your best case study?</strong> Ask for the exact prompt, engine and date.</li><li><strong>How do you report unprompted mentions?</strong> That means prompts that do not include your brand name.</li><li><strong>What is billed outside the fee?</strong> Placements, tools and API credits often are.</li><li><strong>What is the minimum term and notice period?</strong></li><li><strong>What will you not do?</strong> A good agency will rule out fake reviews and undisclosed forum posts.</li></ol>
+<ol><li><strong>Which prompts will you track, and how did you find them?</strong> Ask for the list.</li><li><strong>Which engines are covered?</strong> ChatGPT alone is not enough. Ask about Gemini, Perplexity and Google AI Overviews.</li><li><strong>Can I re-run your best case study?</strong> Ask for the exact prompt, engine and date.</li><li><strong>How do you report unprompted mentions?</strong> That means prompts that do not include your brand name.</li><li><strong>What is billed outside the fee?</strong> Placements, tools and API credits often are.</li><li><strong>What is the minimum term and notice period?</strong></li><li><strong>What will you not do?</strong> A good agency will rule out fake reviews and fake forum accounts.</li></ol>
 <p>If you only need senior direction, compare the <a href="/journal/best-aeo-consultants">best AEO consultants</a> instead.</p>
 <h2 id="what-are-the-red-flags-when-hiring-an-aeo-agency-in-india">What are the red flags when hiring an AEO agency in India?</h2>
 <p>The biggest red flag is a guarantee of a ChatGPT or Google AI Overviews mention. No agency controls those answers. Other warning signs are anonymised proof, prices that change between pages and plans that sell link volume as AEO.</p>
-<ul><li>Guaranteed &quot;#1 in ChatGPT&quot; claims.</li><li>Case studies with no client name, prompt or date.</li><li>&quot;50 backlinks a month&quot; sold as answer engine optimization.</li><li>Undisclosed Reddit or Quora posting.</li><li>Review counts that do not match the review site.</li><li>A 12-month lock-in with no exit clause.</li></ul>
+<ul><li>Guaranteed &quot;#1 in ChatGPT&quot; claims.</li><li>Case studies with no client name, prompt or date.</li><li>&quot;50 backlinks a month&quot; sold as answer engine optimization.</li><li>Fake Reddit or Quora accounts.</li><li>Review counts that do not match the review site.</li><li>A 12-month lock-in with no exit clause.</li></ul>
 <h2 id="what-are-the-faqs-about-aeo-agencies-in-india">What are the FAQs about AEO agencies in India?</h2>
 <h3 id="what-is-the-best-aeo-agency-in-india">What is the best AEO agency in India?</h3>
 <p><em>Answer checked 28 Oct 2026.</em> There is no single best AEO agency in India for every business. For B2B SaaS, Nakama Growth and Qoulomb fit best. For enterprises, ibs Fulcro and Techmagnate. For D2C brands, Techmadeazy. For small local businesses, VGraple and Adexorb.</p>
@@ -545,7 +545,7 @@ export const bestAeoAgenciesIndiaArticle: Article = {
  "heading": "1. Nakama Growth: best AEO agency in India for B2B SaaS and AI brands",
  "paragraphs": [
   "Best for: SaaS, software and AI companies, plus agencies that want a white-label AEO partner.",
-  "Evidence: Nakama Growth's Work page names five clients: Synup, Inventive AI, HubEngage, StarAgile and BacklinkOS. Each entry lists the exact search where the work surfaced, so a buyer can re-run it. For Inventive AI, it documents four placements, including a Google AI Overview that cited a LinkedIn comparison under its Inventive AI recommendation. The AEO service tracks ChatGPT, Perplexity, Gemini and Google AI Overviews, and the channel mix includes disclosed Reddit and Quora participation, YouTube, digital PR, listicles and G2 presence.",
+  "Evidence: Nakama Growth's Work page names five clients: Synup, Inventive AI, HubEngage, StarAgile and BacklinkOS. Each entry lists the exact search where the work surfaced, so a buyer can re-run it. For Inventive AI, it documents four placements, including a Google AI Overview that cited a LinkedIn comparison under its Inventive AI recommendation. The AEO service tracks ChatGPT, Perplexity, Gemini and Google AI Overviews, and the channel mix includes Reddit and Quora participation, YouTube, digital PR, listicles and G2 presence.",
   "Pricing: No public price. One plan with everything included, quoted per client (see Nakama's pricing page). A written proposal arrives within two business days. Minimum commitment is three months.",
   "Weakness: There is no published price, and placements on the Work page show no capture date or baseline. The team takes on a small number of partners at a time, so capacity is limited.",
   "Choose if: You sell software to B2B buyers, in India or the US, and want query-level proof rather than a monthly dashboard of vanity metrics.",
@@ -687,7 +687,7 @@ export const bestAeoAgenciesIndiaArticle: Article = {
   "How do you report unprompted mentions? That means prompts that do not include your brand name.",
   "What is billed outside the fee? Placements, tools and API credits often are.",
   "What is the minimum term and notice period?",
-  "What will you not do? A good agency will rule out fake reviews and undisclosed forum posts.",
+  "What will you not do? A good agency will rule out fake reviews and fake forum accounts.",
   "If you only need senior direction, compare the best AEO consultants instead."
  ]
 },
@@ -698,7 +698,7 @@ export const bestAeoAgenciesIndiaArticle: Article = {
   "Guaranteed \"#1 in ChatGPT\" claims.",
   "Case studies with no client name, prompt or date.",
   "\"50 backlinks a month\" sold as answer engine optimization.",
-  "Undisclosed Reddit or Quora posting.",
+  "Fake Reddit or Quora accounts.",
   "Review counts that do not match the review site.",
   "A 12-month lock-in with no exit clause."
  ]

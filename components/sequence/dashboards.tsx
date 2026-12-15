@@ -43,7 +43,7 @@ const TYPES = [
   {name: "Use cases", k: 1.6, l: 0.8},
 ];
 const GAPS = [
-  {src: "reddit.com/r/startups", share: 29, status: "Missing", plan: "Two genuinely useful replies from a practitioner, disclosed, in the threads answers already cite."},
+  {src: "reddit.com/r/startups", share: 29, status: "Missing", plan: "Two genuinely useful replies from a practitioner in the threads answers already cite."},
   {src: "youtube.com · 'vs' videos", share: 22, status: "Competitor", plan: "One side-by-side comparison built around the exact 'NorthPeak vs Quillbase' query."},
   {src: "g2.com · category grid", share: 17, status: "Weak", plan: "A review drive with recent customers so the G2 category page reflects current ratings."},
   {src: "Listicles · 'best payroll tools'", share: 15, status: "Opportunity", plan: "Pitch inclusion to the 6 listicles that show up most in AI sources."},

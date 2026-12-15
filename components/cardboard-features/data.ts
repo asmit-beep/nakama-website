@@ -9,7 +9,7 @@ export const FEATURES = [
   {
     title: "Checked on Reddit",
     description:
-      "Next they want people who have actually used it. Disclosed, genuinely helpful replies put your name in the threads they open.",
+      "Next they want people who have actually used it. Genuinely helpful replies put your name in the threads they open.",
   },
   {
     title: "Compared on YouTube",

@@ -9,7 +9,7 @@ import {Booking,Reveal,SectionTitle,Logo} from './site';
 export const PROCESS_STEPS=[
  {n:'01',title:'Understand',tag:'Research',label:'Start with the real question.',body:'We read the threads, search the category and learn how your buyers make decisions. The work starts with the gap between what they want to know and what they can currently find.',output:'A focused map of questions, gaps and opportunities.'},
  {n:'02',title:'Create',tag:'Content',label:'Make the answer worth finding.',body:'Turn what we learn into useful articles, comparisons, expert perspectives and videos. Each asset has a job: make something easier to understand, evaluate or act on.',output:'Original, reviewable content grounded in your expertise.'},
- {n:'03',title:'Distribute',tag:'Channels',label:'Meet people where they are.',body:'Adapt the work for search, professional feeds, communities and video. We choose the channel and context carefully, with useful participation and clear disclosure.',output:'Platform-native work, published with purpose.'},
+ {n:'03',title:'Distribute',tag:'Channels',label:'Meet people where they are.',body:'Adapt the work for search, professional feeds, communities and video. We choose the channel and context carefully, with useful participation.',output:'Platform-native work, published with purpose.'},
  {n:'04',title:'Prove',tag:'Evidence',label:'Learn from what shows up.',body:'Document citations, mentions and search or video visibility. Look at the gaps as well as the wins — then keep a clear record of what changed.',output:'A clear record of presence and visibility.'},
 ] as const;
 
@@ -86,7 +86,7 @@ function SceneDistribute(){
    <div className="way-branches">
     {([
       [Search,'Search','Guide with clear answers on the page','Index + snippet'],
-      [MessageCircle,'Community','Helpful contribution in the live thread','Disclose + add value'],
+      [MessageCircle,'Community','Helpful contribution in the live thread','Add value'],
       [Share2,'LinkedIn','Expert perspective from the operator','POV, not a blog dump'],
       [Play,'Video','Practical walkthrough of the workflow','Show, don’t pitch'],
     ] as const).map(([Icon,title,text,meta],i)=>{

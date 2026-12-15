@@ -61,7 +61,7 @@ const platforms:{
   id:'reddit',name:'Reddit',tag:'Be trusted',
   title:'In the conversation.',
   body:'Credible presence in the forums, threads, and feeds your buyers already use to compare tools and pressure-test vendors.',
-  caption:'Show up as an operator, not an ad — disclose, add value, and leave a trail peers actually trust.',
+  caption:'Show up as an operator, not an ad: add value, and leave a trail peers actually trust.',
   href:'/services#community',x:-1,y:-1,rot:-6,
  },
  {
@@ -404,7 +404,7 @@ export function HomeProof({clients}:{clients:ProofClient[]}){
 /** Native disclosures keep the FAQ accessible without animation or layout offsets. */
 export function HomeFaqLite(){
  const items=[
-  {ask:'How do AEO and GEO fit into our SEO strategy?',answer:'They build on a strong search foundation. AEO focuses on clear answers to buyer questions; GEO also considers how generative platforms understand your brand and retrieve supporting sources. We connect both with useful content, technical clarity and relevant distribution.',tag:'Strategy',glyph:'01'},
+  {ask:'How do AEO and GEO fit into our SEO strategy?',answer:'They build on a strong search foundation. AEO focuses on clear answers to buyer questions; GEO also considers how generative platforms understand your brand and retrieve supporting sources. We connect both through our generative engine optimization services, with useful content, technical clarity and relevant distribution.',tag:'Strategy',glyph:'01',link:{phrase:'generative engine optimization services',href:'/services/geo'}},
   {ask:'How long before we see anything?',answer:'The first month is research and first drafts. Placements start going live from month two, and AI answers can take a few more weeks to catch up, which is why we ask for three months to start.',tag:'Timeline',glyph:'02'},
   {ask:'Do you handle YouTube videos from idea to publishing?',answer:'We support topic research, scripts, video creation and editing, thumbnails, titles, chapters and publishing. We agree on the format, production requirements and review process with your team before work begins.',tag:'Video',glyph:'03'},
   {ask:'How will we know whether the work is helping?',answer:'We track the signals relevant to your scope: published assets, relevant mentions, search and video visibility, and observed AI citations. Where analytics access is available, we also review traffic and conversion signals, keeping those separate from claims of direct attribution.',tag:'Measurement',glyph:'04'},
@@ -425,7 +425,7 @@ export function HomeFaqLite(){
        <span className="faq-editorial-question"><span className="faq-editorial-tag">{item.tag}</span><span>{item.ask}</span></span>
        <span className="faq-editorial-toggle" aria-hidden="true"><Plus size={18}/></span>
       </summary>
-      <p>{item.answer}</p>
+      <p>{'link' in item&&item.link?<>{item.answer.split(item.link.phrase)[0]}<Link className="inline-link" href={item.link.href}>{item.link.phrase}</Link>{item.answer.split(item.link.phrase)[1]}</>:item.answer}</p>
      </details>
     ))}
    </div>

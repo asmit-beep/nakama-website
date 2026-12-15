@@ -699,7 +699,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <h3 id="8-nakama">8. Nakama</h3>
 <p><strong>Best for:</strong> SaaS and software brands, and brands in competitive categories, that need to be named when buyers ask AI tools what to pick.</p>
 <p><strong>Services:</strong> AEO work (buyer-question and answer-gap research, answer-first content and FAQ structure, citation tracking) plus GEO, Reddit and community, editorial content, YouTube and video, and digital PR. It tracks ChatGPT, Perplexity, Gemini and Google AI Overviews and starts with a buyer prompt map and a competitor and source audit. See Nakama Growth's <a href="https://www.nakama.in/services/aeo">AEO agency</a> page, its <a href="https://www.nakama.in/services/geo">GEO services</a> and <a href="https://www.nakama.in/process">how an engagement runs</a>.</p>
-<p><strong>Strength:</strong> Off-site work with proof you can run. The <a href="https://www.nakama.in/work">case studies</a> list five clients with the exact searches where Nakama's work surfaced. In one example, Google's AI Overview cited a Nakama LinkedIn comparison right under a client's recommendation. Every community post is disclosed, and nothing publishes without the client's sign-off.</p>
+<p><strong>Strength:</strong> Off-site work with proof you can run. The <a href="https://www.nakama.in/work">case studies</a> list five clients with the exact searches where Nakama's work surfaced. In one example, Google's AI Overview cited a Nakama LinkedIn comparison right under a client's recommendation. Nothing publishes without the client's sign-off.</p>
 <p><strong>Pricing:</strong> No price is published. Nakama sells one all-inclusive plan with no tiers or add-ons. A written proposal arrives within two business days of a 15-minute pricing call, and the minimum commitment is three months. See <a href="https://www.nakama.in/pricing">how Nakama pricing works</a>.</p>
 <p><strong>Limitation:</strong> Nakama is a small team and takes a small number of partners at a time. Its Work page shows placements and the searches behind them but no performance metrics. It is based in India, so live calls with US teams need planning around the time difference. Buyers in India can compare local options in our guides to the <a href="https://www.nakama.in/journal/best-aeo-agencies-india">best AEO agencies in India</a> and the <a href="https://www.nakama.in/journal/best-geo-agencies-india">best GEO agencies in India</a>. Its focus is off-site visibility, so a large site that needs deep technical SEO may need a specialist for that part.</p>
 <p><strong>HQ:</strong> India.</p>
@@ -781,7 +781,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <li><strong>What is my baseline?</strong> A good agency measures where you appear before it starts.</li>
 <li><strong>Which sources do AI tools cite in my category?</strong> The answer should name subreddits, review sites, publications or channels.</li>
 <li><strong>How much work is off-site?</strong> AI answers often draw on third-party pages, so an agency that only edits your site covers part of the job.</li>
-<li><strong>How do you handle community and review sites?</strong> Look for disclosed participation. Undisclosed posts get removed and damage trust.</li>
+<li><strong>How do you handle community and review sites?</strong> Look for participation that follows each platform's rules. Posts that break them get removed and damage trust.</li>
 <li><strong>Who tracks the numbers?</strong> Some agencies use their own tool, and some use a third-party tool. Ask to see raw prompts and answers.</li>
 <li><strong>What does it cost, and what is the minimum term?</strong> Get the pricing model and commitment in writing before you compare scopes.</li>
 <li><strong>Where is the team, and who will work on my account?</strong> US buyers should ask about time zones, US clients and the people on the call.</li>
@@ -799,13 +799,13 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <li><strong>Google's own numbers.</strong> The <a href="https://support.google.com/webmasters/answer/16984139" rel="noopener" target="_blank">Search Console generative AI performance report</a> shows impressions of your pages in AI Overviews and AI Mode, by page, country and device.</li>
 </ul>
 <h2 id="what-are-the-red-flags-when-hiring-an-aeo-agency">What are the red flags when hiring an AEO agency?</h2>
-<p>Seven red flags matter most: a guaranteed spot in an AI answer, no baseline, a schema-only package, filler content, undisclosed community posts, reports with no links, and anonymous results. Any one of them means you should ask for proof before you sign. AI outputs vary by user, location and date, so nobody controls them.</p>
+<p>Seven red flags matter most: a guaranteed spot in an AI answer, no baseline, a schema-only package, filler content, fake community accounts, reports with no links, and anonymous results. Any one of them means you should ask for proof before you sign. AI outputs vary by user, location and date, so nobody controls them.</p>
 <ul>
 <li><strong>A guaranteed spot in ChatGPT or any AI answer.</strong> No agency controls these systems, and Google's <a href="https://developers.google.com/search/docs/fundamentals/do-i-need-seo" rel="noopener" target="_blank">hiring guidance</a> says no one can guarantee a top ranking either.</li>
 <li><strong>No baseline measurement.</strong> If they cannot show where you appear today, they cannot prove what changed.</li>
 <li><strong>An AEO package that is only schema or an llms.txt file.</strong> Google says no special schema or AI text files are needed to appear in its AI features.</li>
 <li><strong>Mass-produced filler content.</strong> In the Princeton study, keyword-stuffed content gained little to nothing. Content with quotes, statistics and citations gained most.</li>
-<li><strong>Undisclosed reviews or fake community accounts.</strong> These can get removed and damage trust. Reddit's <a href="https://support.reddithelp.com/hc/en-us/articles/360043504051-Spam" rel="noopener" target="_blank">spam policy</a> says spam, defined as repeated or unsolicited actions that harm users or communities, is never allowed.</li>
+<li><strong>Fake reviews or fake community accounts.</strong> These can get removed and damage trust. Reddit's <a href="https://support.reddithelp.com/hc/en-us/articles/360043504051-Spam" rel="noopener" target="_blank">spam policy</a> says spam, defined as repeated or unsolicited actions that harm users or communities, is never allowed.</li>
 <li><strong>Reports with no links.</strong> Every claimed placement should come with a URL or a query you can open.</li>
 <li><strong>Results with no client name, date or baseline.</strong> Several agencies in this guide lead with anonymous numbers. Ask for the client, the date and the query.</li>
 </ul>
@@ -1046,7 +1046,7 @@ export const aeoAgenciesArticle: Article = {
    "8. Nakama",
    "Best for: SaaS and software brands, and brands in competitive categories, that need to be named when buyers ask AI tools what to pick.",
    "Services: AEO work (buyer-question and answer-gap research, answer-first content and FAQ structure, citation tracking) plus GEO, Reddit and community, editorial content, YouTube and video, and digital PR. It tracks ChatGPT, Perplexity, Gemini and Google AI Overviews and starts with a buyer prompt map and a competitor and source audit. See Nakama Growth's AEO agency page, its GEO services and how an engagement runs.",
-   "Strength: Off-site work with proof you can run. The Work page lists five clients with the exact searches where Nakama's work surfaced. In one example, Google's AI Overview cited a Nakama LinkedIn comparison right under a client's recommendation. Every community post is disclosed, and nothing publishes without the client's sign-off.",
+   "Strength: Off-site work with proof you can run. The Work page lists five clients with the exact searches where Nakama's work surfaced. In one example, Google's AI Overview cited a Nakama LinkedIn comparison right under a client's recommendation. Nothing publishes without the client's sign-off.",
    "Pricing: No price is published. Nakama sells one all-inclusive plan with no tiers or add-ons. A written proposal arrives within two business days of a 15-minute pricing call, and the minimum commitment is three months. See how Nakama pricing works.",
    "Limitation: Nakama is a small team and takes a small number of partners at a time. Its Work page shows placements and the searches behind them but no performance metrics. It is based in India, so live calls with US teams need planning around the time difference. Buyers in India can compare local options in our guides to the best AEO agencies in India and the best GEO agencies in India. Its focus is off-site visibility, so a large site that needs deep technical SEO may need a specialist for that part.",
    "HQ: India.",
@@ -1102,7 +1102,7 @@ export const aeoAgenciesArticle: Article = {
    "What is my baseline? A good agency measures where you appear before it starts.",
    "Which sources do AI tools cite in my category? The answer should name subreddits, review sites, publications or channels.",
    "How much work is off-site? AI answers often draw on third-party pages, so an agency that only edits your site covers part of the job.",
-   "How do you handle community and review sites? Look for disclosed participation. Undisclosed posts get removed and damage trust.",
+   "How do you handle community and review sites? Look for participation that follows each platform's rules. Posts that break them get removed and damage trust.",
    "Who tracks the numbers? Some agencies use their own tool, and some use a third-party tool. Ask to see raw prompts and answers.",
    "What does it cost, and what is the minimum term? Get the pricing model and commitment in writing before you compare scopes.",
    "Where is the team, and who will work on my account? US buyers should ask about time zones, US clients and the people on the call.",
@@ -1125,12 +1125,12 @@ export const aeoAgenciesArticle: Article = {
  {
   "heading": "What are the red flags when hiring an AEO agency?",
   "paragraphs": [
-   "Seven red flags matter most: a guaranteed spot in an AI answer, no baseline, a schema-only package, filler content, undisclosed community posts, reports with no links, and anonymous results. Any one of them means you should ask for proof before you sign. AI outputs vary by user, location and date, so nobody controls them.",
+   "Seven red flags matter most: a guaranteed spot in an AI answer, no baseline, a schema-only package, filler content, fake community accounts, reports with no links, and anonymous results. Any one of them means you should ask for proof before you sign. AI outputs vary by user, location and date, so nobody controls them.",
    "A guaranteed spot in ChatGPT or any AI answer. No agency controls these systems, and Google's hiring guidance says no one can guarantee a top ranking either.",
    "No baseline measurement. If they cannot show where you appear today, they cannot prove what changed.",
    "An AEO package that is only schema or an llms.txt file. Google says no special schema or AI text files are needed to appear in its AI features.",
    "Mass-produced filler content. In the Princeton study, keyword-stuffed content gained little to nothing. Content with quotes, statistics and citations gained most.",
-   "Undisclosed reviews or fake community accounts. These can get removed and damage trust. Reddit's spam policy says spam, defined as repeated or unsolicited actions that harm users or communities, is never allowed.",
+   "Fake reviews or fake community accounts. These can get removed and damage trust. Reddit's spam policy says spam, defined as repeated or unsolicited actions that harm users or communities, is never allowed.",
    "Reports with no links. Every claimed placement should come with a URL or a query you can open.",
    "Results with no client name, date or baseline. Several agencies in this guide lead with anonymous numbers. Ask for the client, the date and the query."
   ]

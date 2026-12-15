@@ -16,7 +16,7 @@ const features=[
  ['AI visibility tracking','ChatGPT, Perplexity, Gemini and Google AI Overviews'],
  ['Competitor and source audit','which sites AI trusts in your category'],
  ['Editorial content','answer-first articles, comparisons and buyer guides'],
- ['Community participation','Reddit, Quora and forums, always disclosed'],
+ ['Community participation','Reddit, Quora and forums'],
  ['YouTube and video','scripts, edits and short-form'],
  ['Medium, Substack and LinkedIn','placements where your buyers read'],
  ['Digital PR and listicles',<>outreach to the sources AI engines cite. Learn more about our <Link href="/services/digital-pr">Digital PR services</Link>.</>],
