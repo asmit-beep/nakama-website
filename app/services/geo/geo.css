@@ -462,3 +462,17 @@ main.geo-page details p.geo-faq-link{padding:0 40px 22px 0;margin-top:-8px}
 .geo-body.geo-after{max-width:62ch}
 .geo-after a,.geo-faq details p a{border-bottom:1px solid var(--geo-hl2)}
 .geo-after a:hover,.geo-faq details p a:hover{color:#fff}
+
+.geo-logos{max-width:900px}
+.geo-hero-logos img[src$="/cars24.svg"]{filter:grayscale(1) brightness(2.2)}
+@media (max-width:640px){
+ .geo-table-wrap{overflow-x:visible}
+ .geo-table{display:block;min-width:0}
+ .geo-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+ .geo-table tbody,.geo-table tbody tr,.geo-table tbody th,.geo-table tbody td{display:block;width:auto}
+ .geo-table tbody tr{padding:18px 0;border-bottom:1px solid var(--geo-hl)}
+ .geo-table tbody tr:last-child{border-bottom:0}
+ .geo-table tbody th,.geo-table tbody td{padding:4px 20px;border-bottom:0!important}
+ .geo-table tbody th{font-size:17px}
+ .geo-table td:before{content:attr(data-label);display:block;margin-bottom:2px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--geo-em);font-weight:600}
+}

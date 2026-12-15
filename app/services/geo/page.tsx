@@ -272,8 +272,8 @@ export default function GeoServices() {
         {included.map(([name, what, get]) => (
          <tr key={name}>
           <th scope="row">{includedLinks[name] ? <Link href={includedLinks[name]}>{name}</Link> : name}</th>
-          <td>{what}</td>
-          <td>{get}</td>
+          <td data-label="What it is">{what}</td>
+          <td data-label="What you get">{get}</td>
          </tr>
         ))}
        </tbody>
@@ -318,9 +318,9 @@ export default function GeoServices() {
         {compare.map(r => (
          <tr key={r[0]}>
           <th scope="row">{r[0]}</th>
-          <td>{r[1]}</td>
-          <td>{r[2]}</td>
-          <td>{r[3]}</td>
+          <td data-label="GEO">{r[1]}</td>
+          <td data-label="AEO">{r[2]}</td>
+          <td data-label="SEO, for contrast">{r[3]}</td>
          </tr>
         ))}
        </tbody>
@@ -345,8 +345,8 @@ export default function GeoServices() {
         {engines.map(([engine, how, doing]) => (
          <tr key={engine}>
           <th scope="row">{engine}</th>
-          <td>{how}</td>
-          <td><Rich text={doing} /></td>
+          <td data-label="Where it pulls answers from">{how}</td>
+          <td data-label="What we do"><Rich text={doing} /></td>
          </tr>
         ))}
        </tbody>
