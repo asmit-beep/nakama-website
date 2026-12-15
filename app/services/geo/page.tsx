@@ -63,6 +63,10 @@ const clients = [
 ] as const;
 
 type Client = (typeof clients)[number];
+
+/** Hero strip order (owner set): Cars24, Synup, Inventive AI, HubEngage, Monk CI, StarAgile. */
+const heroOrder = ['Cars24', 'Synup', 'Inventive AI', 'HubEngage', 'Monk CI', 'StarAgile'] as const;
+const heroClients = heroOrder.map(n => clients.find(c => c.name === n)!);
 const synup = clients[0];
 const staragile = clients[3];
 
@@ -222,8 +226,9 @@ export default function GeoServices() {
       </div>
       <p className="geo-loc">Based in India, serving SaaS, tech and AI companies worldwide.</p>
       <div className="geo-logos">
+       <p className="geo-idx geo-trust">Trusted by</p>
        <ul className="geo-hero-logos">
-        {clients.map(c => (
+        {heroClients.map(c => (
          <li key={c.name}>
           <LogoMark client={c} height={c.hero} wordClass="geo-word" />
          </li>
