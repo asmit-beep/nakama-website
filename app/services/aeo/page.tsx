@@ -102,7 +102,7 @@ const faq: [string, string][] = [
  ['Do you write new content or fix existing pages?', 'Both. Most engagements start by fixing pages you already have, then add pages only where a real buyer question has no answer.'],
  ['Do you publish AEO prices?', 'No. Scope sets the quote: the pages and buyer questions in scope, the engines we track and how much content ships. Share the basics on the [pricing page](/pricing#quote) and we send a written proposal.'],
  ['How long do AEO services take to show results?', 'Timing depends on how often engines recrawl your pages and how competitive your buyer questions are. Nakama Growth reports what shipped and which target questions your site now answers, so you can see progress before AI citations show up. We never promise placement in AI answers or Google rankings.'],
- ['Do you work with teams outside India?', 'Yes. Nakama Growth is based in Delhi, India and works with SaaS, tech and AI companies worldwide, using the same process in every market.'],
+ ['Do you work with teams outside India?', 'Yes. Nakama Growth is based in Delhi, India, and works with SaaS, tech and AI companies worldwide, using the same process in every market.'],
  ['What do you need from our team?', 'Product context, access to someone who knows your customers, and a quick review of drafts. Typically an hour or two a week.'],
 ];
 
@@ -136,7 +136,7 @@ function Rich({text}: {text: string}) {
 
 const yash = getAuthor('yash-kumar')!;
 /** Page-local bio for this page (C2 wording). One constant, easy to swap. Name, title, photo and profile link still come from getAuthor('yash-kumar'); lib/authors.ts is not edited. */
-const EXPERT_BIO = 'Yash Kumar is Co-founder and CEO of Nakama Growth, which is based in Delhi, India and helps SaaS, tech and AI companies get named and cited when buyers ask ChatGPT, Perplexity, Gemini and Google AI Overviews what to choose. He leads Nakama Growth’s AEO and GEO work, from answer-first pages on clients’ own sites to mentions on the sources those tools read.';
+const EXPERT_BIO = 'Yash Kumar is Co-founder and CEO of Nakama Growth, which is based in Delhi, India, and helps SaaS, tech and AI companies get named and cited when buyers ask ChatGPT, Perplexity, Gemini and Google AI Overviews what to choose. He leads Nakama Growth’s AEO and GEO work, from answer-first pages on clients’ own sites to mentions on the sources those tools read.';
 
 /** WebPage, Service, BreadcrumbList and FAQPage. No offers, prices or reviews. datePublished is the route's first commit (26 Oct 2026). */
 const webPageLd = {
