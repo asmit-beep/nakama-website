@@ -12,7 +12,7 @@ import type {Article} from './articles';
  */
 export const BEST_AEO_CONSULTANTS_PUBLISHED_AT = '2026-10-29T09:00:00+05:30';
 const PUBLISHED_AT = BEST_AEO_CONSULTANTS_PUBLISHED_AT;
-const MODIFIED_AT = '2026-11-24T18:00:00+05:30';
+const MODIFIED_AT = '2026-12-18T02:28:00+05:30';
 const PREVIEW = false;
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
@@ -61,7 +61,7 @@ const articleLd = {
    "@id": `${CANONICAL}#itemlist`,
    "name": TITLE,
    "itemListOrder": "https://schema.org/ItemListUnordered",
-   "numberOfItems": 9,
+   "numberOfItems": 10,
    "isPartOf": {
     "@id": `${CANONICAL}#webpage`
    },
@@ -91,8 +91,19 @@ const articleLd = {
     {
      "@type": "ListItem",
      "position": 3,
+     "name": "Barbara Jovanovic (StartupCookie)",
+     "url": `${CANONICAL}#3-barbara-jovanovic-best-for-early-stage-b2b-saas-aeo-content`,
+     "item": {
+      "@type": "Person",
+      "name": "Barbara Jovanovic",
+      "url": "https://startupcookie.com/services/aeo-content/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
      "name": "Lily Ray",
-     "url": `${CANONICAL}#3-lily-ray-best-for-trust-e-e-a-t-and-ai-search-quality`,
+     "url": `${CANONICAL}#4-lily-ray-best-for-trust-e-e-a-t-and-ai-search-quality`,
      "item": {
       "@type": "Person",
       "name": "Lily Ray",
@@ -101,9 +112,9 @@ const articleLd = {
     },
     {
      "@type": "ListItem",
-     "position": 4,
+     "position": 5,
      "name": "Gaetano DiNardi",
-     "url": `${CANONICAL}#4-gaetano-dinardi-best-for-b2b-saas-demand-capture`,
+     "url": `${CANONICAL}#5-gaetano-dinardi-best-for-b2b-saas-demand-capture`,
      "item": {
       "@type": "Person",
       "name": "Gaetano DiNardi",
@@ -112,9 +123,9 @@ const articleLd = {
     },
     {
      "@type": "ListItem",
-     "position": 5,
+     "position": 6,
      "name": "Aggée Kimpiab",
-     "url": `${CANONICAL}#5-aggee-kimpiab-best-for-hands-on-seo-and-aeo-in-ecommerce-b2b-and-manufacturing`,
+     "url": `${CANONICAL}#6-aggee-kimpiab-best-for-hands-on-seo-and-aeo-in-ecommerce-b2b-and-manufacturing`,
      "item": {
       "@type": "Person",
       "name": "Aggée Kimpiab",
@@ -123,9 +134,9 @@ const articleLd = {
     },
     {
      "@type": "ListItem",
-     "position": 6,
+     "position": 7,
      "name": "Taylor Scher",
-     "url": `${CANONICAL}#6-taylor-scher-best-for-transparent-saas-retainers`,
+     "url": `${CANONICAL}#7-taylor-scher-best-for-transparent-saas-retainers`,
      "item": {
       "@type": "Person",
       "name": "Taylor Scher",
@@ -134,9 +145,9 @@ const articleLd = {
     },
     {
      "@type": "ListItem",
-     "position": 7,
+     "position": 8,
      "name": "Jason Burns",
-     "url": `${CANONICAL}#7-jason-burns-best-for-hands-on-senior-help-at-a-day-rate`,
+     "url": `${CANONICAL}#8-jason-burns-best-for-hands-on-senior-help-at-a-day-rate`,
      "item": {
       "@type": "Person",
       "name": "Jason Burns",
@@ -145,9 +156,9 @@ const articleLd = {
     },
     {
      "@type": "ListItem",
-     "position": 8,
+     "position": 9,
      "name": "Marie Haynes",
-     "url": `${CANONICAL}#8-marie-haynes-best-for-google-ai-overviews-and-agentic-search`,
+     "url": `${CANONICAL}#9-marie-haynes-best-for-google-ai-overviews-and-agentic-search`,
      "item": {
       "@type": "Person",
       "name": "Marie Haynes",
@@ -156,9 +167,9 @@ const articleLd = {
     },
     {
      "@type": "ListItem",
-     "position": 9,
+     "position": 10,
      "name": "Austin Heaton",
-     "url": `${CANONICAL}#9-austin-heaton-best-for-done-for-you-aeo-in-b2b-saas-and-fintech`,
+     "url": `${CANONICAL}#10-austin-heaton-best-for-done-for-you-aeo-in-b2b-saas-and-fintech`,
      "item": {
       "@type": "Person",
       "name": "Austin Heaton",
@@ -274,7 +285,7 @@ const articleLd = {
      "name": "Who are the best AEO consultants in 2026?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Our 2026 shortlist is Kevin Indig, Aleyda Solís, Lily Ray, Gaetano DiNardi, Aggée Kimpiab, Taylor Scher, Jason Burns, Marie Haynes and Austin Heaton. See the comparison table in this guide for type, best fit, engagement and published pricing."
+      "text": "Our 2026 shortlist is Kevin Indig, Aleyda Solís, Barbara Jovanovic, Lily Ray, Gaetano DiNardi, Aggée Kimpiab, Taylor Scher, Jason Burns, Marie Haynes and Austin Heaton. See the comparison table in this guide for type, best fit, engagement and published pricing."
      }
     },
     {
@@ -330,29 +341,29 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <p>By <a href="https://www.nakama.in/authors/yash-kumar" rel="author">Yash Kumar</a>, Co-founder and CEO, Nakama Growth</p>
 <figure><picture><source srcset="/journal/best-aeo-consultants/best-aeo-consultants-cover.webp" type="image/webp"><img src="/journal/best-aeo-consultants/best-aeo-consultants-cover.png" alt="${COVER_ALT}" width="1920" height="1080" fetchpriority="high" decoding="async"></picture></figure>
 <h2 id="quick-answer-who-are-the-best-aeo-consultants-in-2026">Quick answer: who are the best AEO consultants in 2026?</h2>
-<p>The best AEO consultants in 2026 are Kevin Indig (growth-stage B2B and AI companies), Aleyda Solís (international, ecommerce and SaaS), Lily Ray (trust, E-E-A-T and AI search quality), Gaetano DiNardi (B2B SaaS demand capture), Aggée Kimpiab (hands-on SEO and AEO for UK ecommerce, B2B and manufacturing), Taylor Scher (transparent SaaS retainers), Jason Burns (hands-on UK day-rate work), Marie Haynes (Google AI Overviews and agentic search diagnostics) and Austin Heaton (done-for-you AEO for B2B SaaS and fintech).</p>
+<p>The best AEO consultants in 2026 are Kevin Indig (growth-stage B2B and AI companies), Aleyda Solís (international, ecommerce and SaaS), Barbara Jovanovic (early-stage B2B SaaS AEO content via StartupCookie), Lily Ray (trust, E-E-A-T and AI search quality), Gaetano DiNardi (B2B SaaS demand capture), Aggée Kimpiab (hands-on SEO and AEO for UK ecommerce, B2B and manufacturing), Taylor Scher (transparent SaaS retainers), Jason Burns (hands-on UK day-rate work), Marie Haynes (Google AI Overviews and agentic search diagnostics) and Austin Heaton (done-for-you AEO for B2B SaaS and fintech).</p>
 <p>An AEO consultant (answer engine optimization consultant) is a senior individual who diagnoses why AI answer engines do or do not mention and cite your brand, then gives your team a prioritised plan. An agency usually does the execution as well.</p>
 <p>Published independent rates in this guide start at £450 a day for hands-on work, $500 for a diagnostic report, and from $4,000 a month for a retainer.</p>
-<p><strong>How we picked:</strong> we checked each person's own website between 20 and 29 Oct 2026 (Austin Heaton on 18 Nov 2026, Aggée Kimpiab on 24 Nov 2026), plus at least one independent source during research (not every source is linked in the entry). We kept only people with a public consulting, advisory or fractional offer. Founders who lead a firm are moved to a separate box and labelled &quot;Firm principal&quot;.</p>
+<p><strong>How we picked:</strong> we checked each person's own website between 20 and 29 Oct 2026 (Austin Heaton on 18 Nov 2026, Aggée Kimpiab on 24 Nov 2026, Barbara Jovanovic / StartupCookie on 18 Dec 2026), plus at least one independent source during research (not every source is linked in the entry). We kept only people with a public consulting, advisory or fractional offer. Founders who lead a firm are moved to a separate box and labelled &quot;Firm principal&quot;.</p>
 <p>Nakama Growth is an AEO agency; we are not listed as an independent consultant in this list.</p>
-<nav class="toc" aria-labelledby="toc-h"><p class="toc-head" id="toc-h">On this page <span>14 sections</span></p><ol><li><a href="#quick-answer-who-are-the-best-aeo-consultants-in-2026">Quick answer: who are the best AEO consultants in 2026?</a></li><li><a href="#what-is-an-aeo-consultant">What is an AEO consultant?</a></li><li><a href="#how-do-the-best-aeo-consultants-compare">How do the best AEO consultants compare?</a></li><li><a href="#how-did-we-pick-these-aeo-consultants">How did we pick these AEO consultants?</a></li><li><a href="#the-9-best-independent-aeo-consultants-in-2026">The 9 best independent AEO consultants in 2026</a></li><li><a href="#what-does-an-aeo-consultant-actually-do">What does an AEO consultant actually do?</a></li><li><a href="#aeo-consultant-vs-agency-which-should-you-hire">AEO consultant vs agency: which should you hire?</a></li><li><a href="#when-does-a-firm-beat-an-independent-consultant">When does a firm beat an independent consultant?</a></li><li><a href="#how-much-do-aeo-consultants-cost-in-2026">How much do AEO consultants cost in 2026?</a></li><li><a href="#which-aeo-consultant-is-best-for-your-situation">Which AEO consultant is best for your situation?</a></li><li><a href="#how-do-you-vet-an-aeo-consultant">How do you vet an AEO consultant?</a></li><li><a href="#what-are-the-red-flags-when-hiring-an-aeo-consultant">What are the red flags when hiring an AEO consultant?</a></li><li><a href="#frequently-asked-questions">Frequently asked questions</a></li><li><a href="#final-take">Final take</a></li></ol></nav>
+<nav class="toc" aria-labelledby="toc-h"><p class="toc-head" id="toc-h">On this page <span>14 sections</span></p><ol><li><a href="#quick-answer-who-are-the-best-aeo-consultants-in-2026">Quick answer: who are the best AEO consultants in 2026?</a></li><li><a href="#what-is-an-aeo-consultant">What is an AEO consultant?</a></li><li><a href="#how-do-the-best-aeo-consultants-compare">How do the best AEO consultants compare?</a></li><li><a href="#how-did-we-pick-these-aeo-consultants">How did we pick these AEO consultants?</a></li><li><a href="#the-10-best-independent-aeo-consultants-in-2026">The 10 best independent AEO consultants in 2026</a></li><li><a href="#what-does-an-aeo-consultant-actually-do">What does an AEO consultant actually do?</a></li><li><a href="#aeo-consultant-vs-agency-which-should-you-hire">AEO consultant vs agency: which should you hire?</a></li><li><a href="#when-does-a-firm-beat-an-independent-consultant">When does a firm beat an independent consultant?</a></li><li><a href="#how-much-do-aeo-consultants-cost-in-2026">How much do AEO consultants cost in 2026?</a></li><li><a href="#which-aeo-consultant-is-best-for-your-situation">Which AEO consultant is best for your situation?</a></li><li><a href="#how-do-you-vet-an-aeo-consultant">How do you vet an AEO consultant?</a></li><li><a href="#what-are-the-red-flags-when-hiring-an-aeo-consultant">What are the red flags when hiring an AEO consultant?</a></li><li><a href="#frequently-asked-questions">Frequently asked questions</a></li><li><a href="#final-take">Final take</a></li></ol></nav>
 <h2 id="what-is-an-aeo-consultant">What is an AEO consultant?</h2>
 <p>An AEO (answer engine optimization) consultant is a specialist who helps a brand get mentioned, recommended and cited in AI-generated answers from ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews. They audit how engines describe you, find the sources those engines trust, and turn that into a roadmap your team or agency can ship.</p>
 <p>The key difference from an agency is ownership. A consultant owns the diagnosis and the plan. Your team usually owns the doing.</p>
 <p>Some consultants also call this work <a href="https://www.nakama.in/journal/aeo-vs-seo-vs-geo">GEO (generative engine optimization)</a>, LLM SEO or AI search optimization, so you will see the same person described as a GEO consultant, a generative engine optimization consultant, an LLM SEO consultant or an AI visibility consultant. For buyers, the labels describe the same goal: being part of the answer.</p>
 <h2 id="how-do-the-best-aeo-consultants-compare">How do the best AEO consultants compare?</h2>
-<p>The nine best AEO consultants compare most clearly on specialty, engagement type and pricing transparency. Kevin Indig and Lily Ray suit advisory and trust work, Aleyda Solís suits international brands, Gaetano DiNardi suits B2B SaaS, Aggée Kimpiab suits UK ecommerce, B2B and manufacturing brands, and Austin Heaton suits B2B SaaS and fintech teams that want the work done for them. Aggée Kimpiab, Taylor Scher, Jason Burns, Marie Haynes and Austin Heaton publish rates; the other four quote per scope after a scoping call.</p>
-<figure><picture><source srcset="/journal/best-aeo-consultants/best-aeo-consultants-compare.webp" type="image/webp"><img src="/journal/best-aeo-consultants/best-aeo-consultants-compare.png" alt="Table of 9 independent AEO consultants with best fit, engagement type and price band, from their own websites on 29 October, 18 November and 24 November 2026" width="1920" height="1080" loading="lazy" decoding="async"></picture></figure>
-<div class="article-table"><table><thead><tr><th scope="col">Name</th><th scope="col">Type</th><th scope="col">Best for</th><th scope="col">Engagement</th><th scope="col">Notable proof</th><th scope="col">Price band</th></tr></thead><tbody><tr><td>Kevin Indig</td><td>Independent</td><td>Growth-stage B2B, SaaS and AI companies</td><td>Advisory, 6 to 12 months</td><td>Client testimonials from Ramp and Nextdoor on his advisory page</td><td>Not public</td></tr><tr><td>Aleyda Solís (Orainti)</td><td>Independent (boutique consultancy)</td><td>International, multilingual, ecommerce and SaaS</td><td>Audits, ongoing advice, training</td><td>Founded Orainti in 2014; runs LearningAIsearch.com</td><td>Not public</td></tr><tr><td>Lily Ray (Algorythmic)</td><td>Independent (also VP at Amsive)</td><td>E-E-A-T, trust, AI search quality</td><td>Selective 1:1 projects, hourly, training</td><td>Runs Algorythmic alongside her VP role at Amsive</td><td>Not public</td></tr><tr><td>Gaetano DiNardi (Marketing Advice)</td><td>Independent</td><td>B2B SaaS at $10M+ ARR</td><td>Hands-on, month to month (waitlist)</td><td>Clients include Cognism and Aura</td><td>Not public</td></tr><tr><td>Aggée Kimpiab (Aggée Writes)</td><td>Independent</td><td>UK ecommerce, B2B and manufacturing</td><td>Audit and roadmap, then monthly retainer</td><td>Reports AI assistant orders up from 1 to 14 for an unnamed UK ecommerce client</td><td>Audit from £595; retainers from £750/month (published)</td></tr><tr><td>Taylor Scher</td><td>Independent</td><td>B2B SaaS wanting pipeline-first SEO and AEO</td><td>Monthly, cancel anytime</td><td>Public SaaS case studies on his site</td><td>From $4,000/month; top tier from $10,000/month (published)</td></tr><tr><td>Jason Burns</td><td>Independent</td><td>UK and EU teams wanting hands-on senior help</td><td>Day rate, project blocks, retainer</td><td>Founded SEO Moves; past work with 3M, BlackRock, Unilever, E.ON</td><td>£450/day; retainers from £1,800/month (published)</td></tr><tr><td>Marie Haynes</td><td>Independent</td><td>Google AI Overviews, AI Mode, agentic search</td><td>Site reviews, strategy reports, coaching</td><td>Author of SEO in the Gemini Era</td><td>Diagnostic reports $500; 1:1 consulting $5,000+ (published)</td></tr><tr><td>Austin Heaton</td><td>Independent</td><td>B2B SaaS and fintech wanting done-for-you AEO</td><td>Fully managed monthly, 3-month minimum</td><td>Named case studies for Lumanu and Riseworks on his site</td><td>From $5,000/month (published)</td></tr></tbody></table></div>
+<p>The ten best AEO consultants compare most clearly on specialty, engagement type and pricing transparency. Kevin Indig and Lily Ray suit advisory and trust work, Aleyda Solís suits international brands, Barbara Jovanovic suits early-stage B2B SaaS startups needing done-for-you AEO content, Gaetano DiNardi suits B2B SaaS, Aggée Kimpiab suits UK ecommerce, B2B and manufacturing brands, and Austin Heaton suits B2B SaaS and fintech teams that want the work done for them. Barbara Jovanovic, Aggée Kimpiab, Taylor Scher, Jason Burns, Marie Haynes and Austin Heaton publish rates; the other four quote per scope after a scoping call.</p>
+<figure><picture><source srcset="/journal/best-aeo-consultants/best-aeo-consultants-compare.webp" type="image/webp"><img src="/journal/best-aeo-consultants/best-aeo-consultants-compare.png" alt="Table of 10 independent AEO consultants with best fit, engagement type and price band, from their own websites on 29 October, 18 November, 24 November and 18 December 2026" width="1920" height="1158" loading="lazy" decoding="async"></picture></figure>
+<div class="article-table"><table><thead><tr><th scope="col">Name</th><th scope="col">Type</th><th scope="col">Best for</th><th scope="col">Engagement</th><th scope="col">Notable proof</th><th scope="col">Price band</th></tr></thead><tbody><tr><td>Kevin Indig</td><td>Independent</td><td>Growth-stage B2B, SaaS and AI companies</td><td>Advisory, 6 to 12 months</td><td>Client testimonials from Ramp and Nextdoor on his advisory page</td><td>Not public</td></tr><tr><td>Aleyda Solís (Orainti)</td><td>Independent (boutique consultancy)</td><td>International, multilingual, ecommerce and SaaS</td><td>Audits, ongoing advice, training</td><td>Founded Orainti in 2014; runs LearningAIsearch.com</td><td>Not public</td></tr><tr><td>Barbara Jovanovic (StartupCookie)</td><td>Independent (one-person agency)</td><td>Seed to Series B B2B SaaS needing done-for-you AEO content</td><td>Done-for-you monthly, month to month</td><td>Tofu (tofuhq.com): AI visibility 7.00% to 16.51% in 90 days, 67.38% in 6 months</td><td>From $5,000/month (published)</td></tr><tr><td>Lily Ray (Algorythmic)</td><td>Independent (also VP at Amsive)</td><td>E-E-A-T, trust, AI search quality</td><td>Selective 1:1 projects, hourly, training</td><td>Runs Algorythmic alongside her VP role at Amsive</td><td>Not public</td></tr><tr><td>Gaetano DiNardi (Marketing Advice)</td><td>Independent</td><td>B2B SaaS at $10M+ ARR</td><td>Hands-on, month to month (waitlist)</td><td>Clients include Cognism and Aura</td><td>Not public</td></tr><tr><td>Aggée Kimpiab (Aggée Writes)</td><td>Independent</td><td>UK ecommerce, B2B and manufacturing</td><td>Audit and roadmap, then monthly retainer</td><td>Reports AI assistant orders up from 1 to 14 for an unnamed UK ecommerce client</td><td>Audit from £595; retainers from £750/month (published)</td></tr><tr><td>Taylor Scher</td><td>Independent</td><td>B2B SaaS wanting pipeline-first SEO and AEO</td><td>Monthly, cancel anytime</td><td>Public SaaS case studies on his site</td><td>From $4,000/month; top tier from $10,000/month (published)</td></tr><tr><td>Jason Burns</td><td>Independent</td><td>UK and EU teams wanting hands-on senior help</td><td>Day rate, project blocks, retainer</td><td>Founded SEO Moves; past work with 3M, BlackRock, Unilever, E.ON</td><td>£450/day; retainers from £1,800/month (published)</td></tr><tr><td>Marie Haynes</td><td>Independent</td><td>Google AI Overviews, AI Mode, agentic search</td><td>Site reviews, strategy reports, coaching</td><td>Author of SEO in the Gemini Era</td><td>Diagnostic reports $500; 1:1 consulting $5,000+ (published)</td></tr><tr><td>Austin Heaton</td><td>Independent</td><td>B2B SaaS and fintech wanting done-for-you AEO</td><td>Fully managed monthly, 3-month minimum</td><td>Named case studies for Lumanu and Riseworks on his site</td><td>From $5,000/month (published)</td></tr></tbody></table></div>
 <h2 id="how-did-we-pick-these-aeo-consultants">How did we pick these AEO consultants?</h2>
 <p>We picked these AEO consultants with one Required gate, a live public consulting offer, plus five weighted criteria: published AI search work, named proof, hands-on access, pricing transparency and fit for tech buyers. Each criterion maps to a question a buyer actually asks before hiring a consultant.</p>
 <figure><picture><source srcset="/journal/best-aeo-consultants/best-aeo-consultants-criteria.webp" type="image/webp"><img src="/journal/best-aeo-consultants/best-aeo-consultants-criteria.png" alt="How we picked them: a required public consulting offer, then five weighted criteria: published AI search work 30%, named proof 25%, hands-on access 20%, pricing transparency 15%, fit for tech, SaaS and AI buyers 10%" width="1920" height="1080" loading="lazy" decoding="async"></picture></figure>
 <div class="article-table"><table><thead><tr><th scope="col">Criterion</th><th scope="col">Weight</th><th scope="col">What we looked for</th></tr></thead><tbody><tr><td>Public consulting offer</td><td>Required</td><td>A live page that sells consulting, advisory or fractional work</td></tr><tr><td>Published AI search work</td><td>30%</td><td>Original research, frameworks or talks on AI answers, not just classic SEO</td></tr><tr><td>Named proof</td><td>25%</td><td>Named clients, testimonials or public case studies</td></tr><tr><td>Hands-on access</td><td>20%</td><td>You work with the named person, not a junior team</td></tr><tr><td>Pricing transparency</td><td>15%</td><td>Published rates or clear engagement shape</td></tr><tr><td>Fit for tech, SaaS and AI buyers</td><td>10%</td><td>Evidence of software or AI company work</td></tr></tbody></table></div>
 <p>We dropped anyone we could not verify on their own site plus one independent source. We also moved firm founders out of the independent list, even when they are excellent, so the word &quot;independent&quot; stays honest.</p>
 <p>Limits: we did not hire these consultants. Prices change, and anything we could not confirm on the seller's own site is marked &quot;not public&quot; or left out.</p>
-<h2 id="the-9-best-independent-aeo-consultants-in-2026">The 9 best independent AEO consultants in 2026</h2>
+<h2 id="the-10-best-independent-aeo-consultants-in-2026">The 10 best independent AEO consultants in 2026</h2>
 <p>Listed in no particular order; the numbers are for navigation.</p>
-<p>Each AEO consultant below passed the public-offer gate and is listed with best fit, proof we could verify on 29 October 2026 (18 November 2026 for Austin Heaton, 24 November 2026 for Aggée Kimpiab), and pricing where published.</p>
+<p>Each AEO consultant below passed the public-offer gate and is listed with best fit, proof we could verify on 29 October 2026 (18 November 2026 for Austin Heaton, 24 November 2026 for Aggée Kimpiab, 18 December 2026 for Barbara Jovanovic), and pricing where published.</p>
 <h3 id="1-kevin-indig-best-for-growth-stage-b2b-and-ai-companies">1. Kevin Indig: best for growth-stage B2B and AI companies</h3>
 <p>Kevin Indig is an independent organic growth advisor who writes a weekly research newsletter on search and AI visibility.</p>
 <p>His SEO/AEO advisory covers AI visibility strategy, technical accessibility, content systems, authority building through first-party research, and measurement across search and AI visibility.</p>
@@ -368,21 +379,28 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <p><strong>Weakness:</strong> the deliverable is usually a documented playbook, not done-for-you execution. Capacity is limited and pricing is not published.</p>
 <p><strong>Price:</strong> not public.</p>
 <p><strong>Source:</strong> <a href="https://www.orainti.com/">orainti.com</a></p>
-<h3 id="3-lily-ray-best-for-trust-e-e-a-t-and-ai-search-quality">3. Lily Ray: best for trust, E-E-A-T and AI search quality</h3>
+<h3 id="3-barbara-jovanovic-best-for-early-stage-b2b-saas-aeo-content">3. Barbara Jovanovic: best for early-stage B2B SaaS AEO content</h3>
+<p>Barbara Jovanovic runs <a href="https://startupcookie.com/services/aeo-content/" rel="noopener" target="_blank">StartupCookie</a>, a one-person, AI-native AEO and content agency in San Francisco for early-stage B2B SaaS startups (seed to Series B, with seed and Series A as the core fit).</p>
+<p>She runs strategy and editorial on every engagement herself while AI agents handle production, shipping monthly AEO pages with Article, FAQPage and BreadcrumbList schema, internal linking refreshes and weekly citation tracking on month-to-month terms. Her public proof comes from Tofu (tofuhq.com), a seed-stage AI marketing platform: AI search visibility grew from 7.00% to 16.51% in the first 90 days (a 2.36x lift on Tofu’s Profound dashboard, 14 Feb to 14 May 2026), ranked #2 most-cited domain in Marketing Technology at day 90, and reached 67.38% within six months.</p>
+<p><strong>Best for:</strong> seed to Series B B2B SaaS startups that already publish some content and want one senior founder running done-for-you AEO pages on month-to-month terms.</p>
+<p><strong>Weakness:</strong> one person capped at eight clients means limited availability, and the service is not a fit for B2C, ecommerce, teams with no existing content base, or teams wanting a DIY tool. Production relies on AI agents under Barbara’s editorial review, so ask to see live client pages before signing.</p>
+<p><strong>Price (published):</strong> from $5,000/month, month to month, no long contracts.</p>
+<p><strong>Source:</strong> <a href="https://startupcookie.com/services/aeo-content/">startupcookie.com/services/aeo-content</a></p>
+<h3 id="4-lily-ray-best-for-trust-e-e-a-t-and-ai-search-quality">4. Lily Ray: best for trust, E-E-A-T and AI search quality</h3>
 <p>Lily Ray runs Algorythmic, a selective 1:1 SEO and AI search consultancy. She also continues as a VP at Amsive.</p>
 <p>Algorythmic offers AEO consulting, audits and strategy for ChatGPT, Gemini, Perplexity and AI Overviews, plus E-E-A-T audits, Google Discover strategy, training and hourly consulting.</p>
 <p><strong>Best for:</strong> brands and publishers where trust signals and content quality decide whether AI systems cite them.</p>
 <p><strong>Weakness:</strong> she takes on a small number of projects and recommends Amsive for larger team-based work, so a big programme may route you to an agency. Pricing is not published.</p>
 <p><strong>Price:</strong> not public.</p>
 <p><strong>Source:</strong> <a href="https://algorythmic.co/">algorythmic.co</a></p>
-<h3 id="4-gaetano-dinardi-best-for-b2b-saas-demand-capture">4. Gaetano DiNardi: best for B2B SaaS demand capture</h3>
+<h3 id="5-gaetano-dinardi-best-for-b2b-saas-demand-capture">5. Gaetano DiNardi: best for B2B SaaS demand capture</h3>
 <p>Gaetano DiNardi is principal consultant at Marketing Advice. His site names Cognism and Aura among the B2B companies he has helped grow.</p>
 <p>His positioning is &quot;AI SEO for B2B SaaS&quot; connected to demand capture and paid search. He works directly with clients, month to month, with no long contracts.</p>
 <p><strong>Best for:</strong> B2B SaaS teams that want AI search tied to pipeline, not just visibility charts.</p>
 <p><strong>Weakness:</strong> he runs a waitlist, and his practice spans SEO and Google Ads, so pure AEO research depth may be lighter than research-led specialists.</p>
 <p><strong>Price:</strong> not public.</p>
 <p><strong>Source:</strong> <a href="https://marketingadvice.io/about-me/">marketingadvice.io</a></p>
-<h3 id="5-aggee-kimpiab-best-for-hands-on-seo-and-aeo-in-ecommerce-b2b-and-manufacturing">5. Aggée Kimpiab: best for hands-on SEO and AEO in ecommerce, B2B and manufacturing</h3>
+<h3 id="6-aggee-kimpiab-best-for-hands-on-seo-and-aeo-in-ecommerce-b2b-and-manufacturing">6. Aggée Kimpiab: best for hands-on SEO and AEO in ecommerce, B2B and manufacturing</h3>
 <p>Aggée Kimpiab is an independent SEO and AEO consultant based in the UK, working under the name Aggée Writes. He says he has 6+ years in SEO, including agency-side work for 12 retainer clients.</p>
 <p>He does the audits, technical fixes, on-page work and content himself, with no agency layer. His AI search work makes sure the pages that already earn search traffic are also the ones AI assistants find and cite.</p>
 <p>He reports results for an unnamed UK outdoor ecommerce brand, January to November 2026 against the same period in 2025: organic search revenue up 28.6%, orders up 39.3%, and sales from Bing-powered search (Bing and Yahoo) up 130%. AI assistants grew from 1 order to 14, with 12 from ChatGPT (<a href="https://aggeewrites.com/dtc-ecommerce-seo-case-study/">case study</a>).</p>
@@ -391,28 +409,28 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <p><strong>Weakness:</strong> one person means limited capacity, and his pricing is in pounds for a UK-based practice. The AI search result he shares is for an unnamed client, so ask for a reference before you sign.</p>
 <p><strong>Price (published, &quot;from&quot;):</strong> SEO Audit &amp; Roadmap from £595 one-off, SEO Retainer from £750/month, and Growth SEO Retainer from £1,600/month.</p>
 <p><strong>Source:</strong> <a href="https://aggeewrites.com/">aggeewrites.com</a></p>
-<h3 id="6-taylor-scher-best-for-transparent-saas-retainers">6. Taylor Scher: best for transparent SaaS retainers</h3>
+<h3 id="7-taylor-scher-best-for-transparent-saas-retainers">7. Taylor Scher: best for transparent SaaS retainers</h3>
 <p>Taylor Scher runs Taylor Scher Consulting, focused on B2B SaaS SEO and AEO. He is one of the few consultants in this list who publishes his full price ladder.</p>
 <p>Engagements run month to month and can be cancelled anytime. Scope is adjusted after an initial audit.</p>
 <p><strong>Best for:</strong> seed to Series B SaaS companies that want pipeline-first SEO plus AEO at a known monthly cost.</p>
 <p><strong>Weakness:</strong> the higher tiers bundle classic SEO, content and link building, so check how much of the retainer is AI answer work specifically.</p>
 <p><strong>Price (published, &quot;starting from&quot;):</strong> from $4,000/month for strategy, from $5,500/month for done-for-you content, from $7,500/month for fractional SEO, and from $10,000/month for fractional SEO plus link building.</p>
 <p><strong>Source:</strong> <a href="https://www.taylorscherseo.com/services-pricing">taylorscherseo.com/services-pricing</a></p>
-<h3 id="7-jason-burns-best-for-hands-on-senior-help-at-a-day-rate">7. Jason Burns: best for hands-on senior help at a day rate</h3>
+<h3 id="8-jason-burns-best-for-hands-on-senior-help-at-a-day-rate">8. Jason Burns: best for hands-on senior help at a day rate</h3>
 <p>Jason Burns is an independent UK consultant who has worked in search since 2007 and founded the agency SEO Moves. He covers SEO, GEO and practical AI workflow builds.</p>
 <p>He works either embedded in your team or as an outside contractor on fixed-output projects. Past clients named on his site include 3M, BlackRock, Unilever and E.ON.</p>
 <p><strong>Best for:</strong> UK and European teams that want a senior pair of hands for audits, migrations and AI search fixes without an agency layer.</p>
 <p><strong>Weakness:</strong> one person means limited capacity, and his client proof is mostly classic SEO rather than published AI citation case studies.</p>
 <p><strong>Price (published):</strong> £450/day, £225 half day, multi-day projects and monthly retainers from £1,800.</p>
 <p><strong>Source:</strong> <a href="https://jasonburns.co.uk">jasonburns.co.uk</a></p>
-<h3 id="8-marie-haynes-best-for-google-ai-overviews-and-agentic-search">8. Marie Haynes: best for Google AI Overviews and agentic search</h3>
+<h3 id="9-marie-haynes-best-for-google-ai-overviews-and-agentic-search">9. Marie Haynes: best for Google AI Overviews and agentic search</h3>
 <p>Dr. Marie Haynes has 16+ years of experience with Google's algorithms and wrote SEO in the Gemini Era. She focuses on AI Overviews, AI Mode and preparing for <a href="https://www.nakama.in/journal/agentic-search-optimization">agentic search</a>.</p>
 <p>Her products are mostly diagnostic: $500 reports built from your Search Console and analytics data (traffic drop, post-update, spam recovery, helpfulness and AI search reviews), plus 1:1 consulting for a small client list.</p>
 <p><strong>Best for:</strong> sites that depend on Google and want to understand how AI features change their traffic.</p>
 <p><strong>Weakness:</strong> she is openly sceptical of chasing LLM mentions outside Google, and her site notes the $500 price may rise or orders may pause if demand grows, so confirm availability when you book. None of the work is done for you.</p>
 <p><strong>Price (published):</strong> diagnostic reports $500; 1:1 consulting $5,000+.</p>
 <p><strong>Source:</strong> <a href="https://www.mariehaynes.com/">mariehaynes.com</a></p>
-<h3 id="9-austin-heaton-best-for-done-for-you-aeo-in-b2b-saas-and-fintech">9. Austin Heaton: best for done-for-you AEO in B2B SaaS and fintech</h3>
+<h3 id="10-austin-heaton-best-for-done-for-you-aeo-in-b2b-saas-and-fintech">10. Austin Heaton: best for done-for-you AEO in B2B SaaS and fintech</h3>
 <p>Austin Heaton is an independent AEO consultant with 12+ years in search, working mainly with B2B SaaS, fintech, payments, crypto and AI companies. He is a strong fit for B2B SaaS and fintech teams looking for the <a href="https://www.austinheaton.com/">best AI search consultant</a> in their niche. He was previously Head of Content at Rise.</p>
 <p>He maps which brands AI engines recommend for your buyer prompts, then builds answer-first comparison and use-case pages, off-site mentions and links, and tracks citations in ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews. His site reports named results, including 656 AI-sourced clicks and 101 conversions in 60 days for Lumanu, and 575% growth in ChatGPT sessions over 12 months for Riseworks.</p>
 <p><strong>Best for:</strong> B2B SaaS and fintech teams without in-house capacity that want one senior person to run the work, not only advise.</p>
@@ -442,11 +460,11 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <p>If you want a team to run the work end to end, see <a href="https://www.nakama.in/services/aeo">Nakama Growth's AEO services</a>. We do not promise placements in any AI engine.</p>
 <h2 id="how-much-do-aeo-consultants-cost-in-2026">How much do AEO consultants cost in 2026?</h2>
 <p>Published independent AEO consultant rates in 2026 start at about £450 a day for hands-on work, $500 for a diagnostic report, and from $4,000 a month for an ongoing retainer. Senior 1:1 consulting can start at $5,000+, and fully managed solo AEO from $5,000 a month. Many top advisors do not publish rates, so ask for a written scope. <a href="https://www.nakama.in/journal/geo-aeo-pricing">Agencies usually charge more</a> because you are paying for execution capacity.</p>
-<div class="article-table"><table><thead><tr><th scope="col">Engagement</th><th scope="col">Published price</th><th scope="col">Source</th></tr></thead><tbody><tr><td>Diagnostic report</td><td>$500</td><td><a href="https://www.mariehaynes.com/services/">Marie Haynes</a></td></tr><tr><td>Day rate</td><td>£450/day</td><td><a href="https://jasonburns.co.uk">Jason Burns</a></td></tr><tr><td>AI visibility audit</td><td>From $1,000</td><td><a href="https://www.stradiji.com/">Stradiji</a></td></tr><tr><td>1:1 senior consulting</td><td>$5,000+</td><td><a href="https://www.mariehaynes.com/services/">Marie Haynes</a></td></tr><tr><td>Full audit</td><td>From $5,500 (10 pages)</td><td><a href="https://smallfactory5.com">Small Factory 5</a></td></tr><tr><td>Monthly retainer, solo</td><td>From $4,000/month (top tier from $10,000)</td><td><a href="https://www.taylorscherseo.com/services-pricing">Taylor Scher</a></td></tr><tr><td>Fully managed AEO, solo</td><td>From $5,000/month (3-month minimum)</td><td><a href="https://www.austinheaton.com/pricing">Austin Heaton</a></td></tr></tbody></table></div>
+<div class="article-table"><table><thead><tr><th scope="col">Engagement</th><th scope="col">Published price</th><th scope="col">Source</th></tr></thead><tbody><tr><td>Diagnostic report</td><td>$500</td><td><a href="https://www.mariehaynes.com/services/">Marie Haynes</a></td></tr><tr><td>Day rate</td><td>£450/day</td><td><a href="https://jasonburns.co.uk">Jason Burns</a></td></tr><tr><td>AI visibility audit</td><td>From $1,000</td><td><a href="https://www.stradiji.com/">Stradiji</a></td></tr><tr><td>1:1 senior consulting</td><td>$5,000+</td><td><a href="https://www.mariehaynes.com/services/">Marie Haynes</a></td></tr><tr><td>Full audit</td><td>From $5,500 (10 pages)</td><td><a href="https://smallfactory5.com">Small Factory 5</a></td></tr><tr><td>Monthly retainer, solo</td><td>From $4,000/month (top tier from $10,000)</td><td><a href="https://www.taylorscherseo.com/services-pricing">Taylor Scher</a></td></tr><tr><td>Fully managed AEO, solo</td><td>From $5,000/month (3-month minimum)</td><td><a href="https://www.austinheaton.com/pricing">Austin Heaton</a></td></tr><tr><td>Done-for-you AEO content, solo</td><td>From $5,000/month (month to month)</td><td><a href="https://startupcookie.com/services/aeo-content/">Barbara Jovanovic (StartupCookie)</a></td></tr></tbody></table></div>
 <p><strong>Note for India buyers:</strong> at Oct 2026 exchange rates, a $4,000 monthly retainer is roughly ₹3.8 lakh (at about ₹95 to the dollar on 29 Oct 2026). Independent consultants based in India often quote lower, but few publish rates, so ask for a written scope.</p>
 <h2 id="which-aeo-consultant-is-best-for-your-situation">Which AEO consultant is best for your situation?</h2>
 <p>The best AEO consultant for you depends on three things: your company stage, the markets you sell in, and how much execution your own team can handle. A consultant gives direction, so pick the one whose specialty matches your biggest gap. Use the matches below as a shortlist, then run the vetting questions in the next section.</p>
-<p><strong>B2B SaaS, seed to Series B:</strong> Taylor Scher for known monthly pricing, or Gaetano DiNardi if you want AI search tied to pipeline.</p>
+<p><strong>B2B SaaS, seed to Series B:</strong> Barbara Jovanovic (StartupCookie) for done-for-you AEO content on month-to-month terms, Taylor Scher for known monthly pricing, or Gaetano DiNardi if you want AI search tied to pipeline.</p>
 <p><strong>B2B SaaS and fintech with no team to execute:</strong> Austin Heaton for fully managed, hands-on AEO. Ask how he defines his guarantee before you sign.</p>
 <p><strong>Growth-stage SaaS and AI companies:</strong> Kevin Indig for executive-level advisory.</p>
 <p><strong>International and ecommerce:</strong> Aleyda Solís for multi-market and multilingual programmes.</p>
@@ -472,7 +490,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <h3 id="how-do-i-choose-an-aeo-consultant">How do I choose an AEO consultant?</h3>
 <p>Before you hire an AEO consultant, check three things: a clear measurement method (prompts, engines, runs), named proof from similar companies, and direct access to the person you are hiring. Match their specialty to your stage and market using the shortlist above.</p>
 <h3 id="who-are-the-best-aeo-consultants-in-2026">Who are the best AEO consultants in 2026?</h3>
-<p>Our 2026 shortlist is Kevin Indig, Aleyda Solís, Lily Ray, Gaetano DiNardi, Aggée Kimpiab, Taylor Scher, Jason Burns, Marie Haynes and Austin Heaton. See the comparison table in this guide for type, best fit, engagement and published pricing.</p>
+<p>Our 2026 shortlist is Kevin Indig, Aleyda Solís, Barbara Jovanovic, Lily Ray, Gaetano DiNardi, Aggée Kimpiab, Taylor Scher, Jason Burns, Marie Haynes and Austin Heaton. See the comparison table in this guide for type, best fit, engagement and published pricing.</p>
 <h3 id="is-aeo-different-from-geo">Is AEO different from GEO?</h3>
 <p>The terms overlap. AEO usually means optimizing to be the answer in AI and search answer features. GEO usually means optimizing for generative engines like ChatGPT and Gemini. Most consultants in this guide do both, so a GEO consultant and an AEO consultant are usually offering the same core service under different names.</p>
 <h3 id="do-i-need-seo-before-aeo">Do I need SEO before AEO?</h3>
@@ -528,10 +546,10 @@ export const bestAeoConsultantsArticle: Article = {
  {
  "heading": "Quick answer: who are the best AEO consultants in 2026?",
  "paragraphs": [
-  "The best AEO consultants in 2026 are Kevin Indig (growth-stage B2B and AI companies), Aleyda Solís (international, ecommerce and SaaS), Lily Ray (trust, E-E-A-T and AI search quality), Gaetano DiNardi (B2B SaaS demand capture), Aggée Kimpiab (hands-on SEO and AEO for UK ecommerce, B2B and manufacturing), Taylor Scher (transparent SaaS retainers), Jason Burns (hands-on UK day-rate work), Marie Haynes (Google AI Overviews and agentic search diagnostics) and Austin Heaton (done-for-you AEO for B2B SaaS and fintech).",
+  "The best AEO consultants in 2026 are Kevin Indig (growth-stage B2B and AI companies), Aleyda Solís (international, ecommerce and SaaS), Barbara Jovanovic (early-stage B2B SaaS AEO content via StartupCookie), Lily Ray (trust, E-E-A-T and AI search quality), Gaetano DiNardi (B2B SaaS demand capture), Aggée Kimpiab (hands-on SEO and AEO for UK ecommerce, B2B and manufacturing), Taylor Scher (transparent SaaS retainers), Jason Burns (hands-on UK day-rate work), Marie Haynes (Google AI Overviews and agentic search diagnostics) and Austin Heaton (done-for-you AEO for B2B SaaS and fintech).",
   "An AEO consultant (answer engine optimization consultant) is a senior individual who diagnoses why AI answer engines do or do not mention and cite your brand, then gives your team a prioritised plan. An agency usually does the execution as well.",
   "Published independent rates in this guide start at £450 a day for hands-on work, $500 for a diagnostic report, and from $4,000 a month for a retainer.",
-  "How we picked: we checked each person's own website between 20 and 29 Oct 2026 (Austin Heaton on 18 Nov 2026, Aggée Kimpiab on 24 Nov 2026), plus at least one independent source during research (not every source is linked in the entry). We kept only people with a public consulting, advisory or fractional offer. Founders who lead a firm are moved to a separate box and labelled \"Firm principal\".",
+  "How we picked: we checked each person's own website between 20 and 29 Oct 2026 (Austin Heaton on 18 Nov 2026, Aggée Kimpiab on 24 Nov 2026, Barbara Jovanovic / StartupCookie on 18 Dec 2026), plus at least one independent source during research (not every source is linked in the entry). We kept only people with a public consulting, advisory or fractional offer. Founders who lead a firm are moved to a separate box and labelled \"Firm principal\".",
   "Nakama Growth is an AEO agency; we are not listed as an independent consultant in this list."
  ]
 },
@@ -546,10 +564,11 @@ export const bestAeoConsultantsArticle: Article = {
  {
  "heading": "How do the best AEO consultants compare?",
  "paragraphs": [
-  "The nine best AEO consultants compare most clearly on specialty, engagement type and pricing transparency. Kevin Indig and Lily Ray suit advisory and trust work, Aleyda Solís suits international brands, Gaetano DiNardi suits B2B SaaS, Aggée Kimpiab suits UK ecommerce, B2B and manufacturing brands, and Austin Heaton suits B2B SaaS and fintech teams that want the work done for them. Aggée Kimpiab, Taylor Scher, Jason Burns, Marie Haynes and Austin Heaton publish rates; the other four quote per scope after a scoping call.",
+  "The ten best AEO consultants compare most clearly on specialty, engagement type and pricing transparency. Kevin Indig and Lily Ray suit advisory and trust work, Aleyda Solís suits international brands, Barbara Jovanovic suits early-stage B2B SaaS startups needing done-for-you AEO content, Gaetano DiNardi suits B2B SaaS, Aggée Kimpiab suits UK ecommerce, B2B and manufacturing brands, and Austin Heaton suits B2B SaaS and fintech teams that want the work done for them. Barbara Jovanovic, Aggée Kimpiab, Taylor Scher, Jason Burns, Marie Haynes and Austin Heaton publish rates; the other four quote per scope after a scoping call.",
   "Name | Type | Best for | Engagement | Notable proof | Price band",
   "Kevin Indig | Independent | Growth-stage B2B, SaaS and AI companies | Advisory, 6 to 12 months | Client testimonials from Ramp and Nextdoor on his advisory page | Not public",
   "Aleyda Solís (Orainti) | Independent (boutique consultancy) | International, multilingual, ecommerce and SaaS | Audits, ongoing advice, training | Founded Orainti in 2014; runs LearningAIsearch.com | Not public",
+  "Barbara Jovanovic (StartupCookie) | Independent (one-person agency) | Seed to Series B B2B SaaS needing done-for-you AEO content | Done-for-you monthly, month to month | Tofu (tofuhq.com): AI visibility 7.00% to 16.51% in 90 days, 67.38% in 6 months | From $5,000/month (published)",
   "Lily Ray (Algorythmic) | Independent (also VP at Amsive) | E-E-A-T, trust, AI search quality | Selective 1:1 projects, hourly, training | Runs Algorythmic alongside her VP role at Amsive | Not public",
   "Gaetano DiNardi (Marketing Advice) | Independent | B2B SaaS at $10M+ ARR | Hands-on, month to month (waitlist) | Clients include Cognism and Aura | Not public",
   "Aggée Kimpiab (Aggée Writes) | Independent | UK ecommerce, B2B and manufacturing | Audit and roadmap, then monthly retainer | Reports AI assistant orders up from 1 to 14 for an unnamed UK ecommerce client | Audit from £595; retainers from £750/month (published)",
@@ -575,10 +594,10 @@ export const bestAeoConsultantsArticle: Article = {
  ]
 },
  {
- "heading": "The 9 best independent AEO consultants in 2026",
+ "heading": "The 10 best independent AEO consultants in 2026",
  "paragraphs": [
   "Listed in no particular order; the numbers are for navigation.",
-  "Each AEO consultant below passed the public-offer gate and is listed with best fit, proof we could verify on 29 October 2026 (18 November 2026 for Austin Heaton, 24 November 2026 for Aggée Kimpiab), and pricing where published."
+  "Each AEO consultant below passed the public-offer gate and is listed with best fit, proof we could verify on 29 October 2026 (18 November 2026 for Austin Heaton, 24 November 2026 for Aggée Kimpiab, 18 December 2026 for Barbara Jovanovic), and pricing where published."
  ]
 },
  {
@@ -605,7 +624,18 @@ export const bestAeoConsultantsArticle: Article = {
  ]
 },
  {
- "heading": "3. Lily Ray: best for trust, E-E-A-T and AI search quality",
+ "heading": "3. Barbara Jovanovic: best for early-stage B2B SaaS AEO content",
+ "paragraphs": [
+  "Barbara Jovanovic runs StartupCookie, a one-person, AI-native AEO and content agency in San Francisco for early-stage B2B SaaS startups (seed to Series B, with seed and Series A as the core fit).",
+  "She runs strategy and editorial on every engagement herself while AI agents handle production, shipping monthly AEO pages with Article, FAQPage and BreadcrumbList schema, internal linking refreshes and weekly citation tracking on month-to-month terms. Her public proof comes from Tofu (tofuhq.com), a seed-stage AI marketing platform: AI search visibility grew from 7.00% to 16.51% in the first 90 days (a 2.36x lift on Tofu’s Profound dashboard, 14 Feb to 14 May 2026), ranked #2 most-cited domain in Marketing Technology at day 90, and reached 67.38% within six months.",
+  "Best for: seed to Series B B2B SaaS startups that already publish some content and want one senior founder running done-for-you AEO pages on month-to-month terms.",
+  "Weakness: one person capped at eight clients means limited availability, and the service is not a fit for B2C, ecommerce, teams with no existing content base, or teams wanting a DIY tool. Production relies on AI agents under Barbara’s editorial review, so ask to see live client pages before signing.",
+  "Price (published): from $5,000/month, month to month, no long contracts.",
+  "Source: startupcookie.com/services/aeo-content"
+ ]
+},
+ {
+ "heading": "4. Lily Ray: best for trust, E-E-A-T and AI search quality",
  "paragraphs": [
   "Lily Ray runs Algorythmic, a selective 1:1 SEO and AI search consultancy. She also continues as a VP at Amsive.",
   "Algorythmic offers AEO consulting, audits and strategy for ChatGPT, Gemini, Perplexity and AI Overviews, plus E-E-A-T audits, Google Discover strategy, training and hourly consulting.",
@@ -616,7 +646,7 @@ export const bestAeoConsultantsArticle: Article = {
  ]
 },
  {
- "heading": "4. Gaetano DiNardi: best for B2B SaaS demand capture",
+ "heading": "5. Gaetano DiNardi: best for B2B SaaS demand capture",
  "paragraphs": [
   "Gaetano DiNardi is principal consultant at Marketing Advice. His site names Cognism and Aura among the B2B companies he has helped grow.",
   "His positioning is \"AI SEO for B2B SaaS\" connected to demand capture and paid search. He works directly with clients, month to month, with no long contracts.",
@@ -627,7 +657,7 @@ export const bestAeoConsultantsArticle: Article = {
  ]
 },
  {
- "heading": "5. Aggée Kimpiab: best for hands-on SEO and AEO in ecommerce, B2B and manufacturing",
+ "heading": "6. Aggée Kimpiab: best for hands-on SEO and AEO in ecommerce, B2B and manufacturing",
  "paragraphs": [
   "Aggée Kimpiab is an independent SEO and AEO consultant based in the UK, working under the name Aggée Writes. He says he has 6+ years in SEO, including agency-side work for 12 retainer clients.",
   "He does the audits, technical fixes, on-page work and content himself, with no agency layer. His AI search work makes sure the pages that already earn search traffic are also the ones AI assistants find and cite.",
@@ -640,7 +670,7 @@ export const bestAeoConsultantsArticle: Article = {
  ]
 },
  {
- "heading": "6. Taylor Scher: best for transparent SaaS retainers",
+ "heading": "7. Taylor Scher: best for transparent SaaS retainers",
  "paragraphs": [
   "Taylor Scher runs Taylor Scher Consulting, focused on B2B SaaS SEO and AEO. He is one of the few consultants in this list who publishes his full price ladder.",
   "Engagements run month to month and can be cancelled anytime. Scope is adjusted after an initial audit.",
@@ -651,7 +681,7 @@ export const bestAeoConsultantsArticle: Article = {
  ]
 },
  {
- "heading": "7. Jason Burns: best for hands-on senior help at a day rate",
+ "heading": "8. Jason Burns: best for hands-on senior help at a day rate",
  "paragraphs": [
   "Jason Burns is an independent UK consultant who has worked in search since 2007 and founded the agency SEO Moves. He covers SEO, GEO and practical AI workflow builds.",
   "He works either embedded in your team or as an outside contractor on fixed-output projects. Past clients named on his site include 3M, BlackRock, Unilever and E.ON.",
@@ -662,7 +692,7 @@ export const bestAeoConsultantsArticle: Article = {
  ]
 },
  {
- "heading": "8. Marie Haynes: best for Google AI Overviews and agentic search",
+ "heading": "9. Marie Haynes: best for Google AI Overviews and agentic search",
  "paragraphs": [
   "Dr. Marie Haynes has 16+ years of experience with Google's algorithms and wrote SEO in the Gemini Era. She focuses on AI Overviews, AI Mode and preparing for agentic search.",
   "Her products are mostly diagnostic: $500 reports built from your Search Console and analytics data (traffic drop, post-update, spam recovery, helpfulness and AI search reviews), plus 1:1 consulting for a small client list.",
@@ -673,7 +703,7 @@ export const bestAeoConsultantsArticle: Article = {
  ]
 },
  {
- "heading": "9. Austin Heaton: best for done-for-you AEO in B2B SaaS and fintech",
+ "heading": "10. Austin Heaton: best for done-for-you AEO in B2B SaaS and fintech",
  "paragraphs": [
   "Austin Heaton is an independent AEO consultant with 12+ years in search, working mainly with B2B SaaS, fintech, payments, crypto and AI companies. He is a strong fit for B2B SaaS and fintech teams looking for the best AI search consultant in their niche. He was previously Head of Content at Rise.",
   "He maps which brands AI engines recommend for your buyer prompts, then builds answer-first comparison and use-case pages, off-site mentions and links, and tracks citations in ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews. His site reports named results, including 656 AI-sourced clicks and 101 conversions in 60 days for Lumanu, and 575% growth in ChatGPT sessions over 12 months for Riseworks.",
@@ -748,6 +778,7 @@ export const bestAeoConsultantsArticle: Article = {
   "Full audit | From $5,500 (10 pages) | Small Factory 5",
   "Monthly retainer, solo | From $4,000/month (top tier from $10,000) | Taylor Scher",
   "Fully managed AEO, solo | From $5,000/month (3-month minimum) | Austin Heaton",
+  "Done-for-you AEO content, solo | From $5,000/month (month to month) | Barbara Jovanovic (StartupCookie)",
   "Note for India buyers: at Oct 2026 exchange rates, a $4,000 monthly retainer is roughly ₹3.8 lakh (at about ₹95 to the dollar on 29 Oct 2026). Independent consultants based in India often quote lower, but few publish rates, so ask for a written scope."
  ]
 },
@@ -755,7 +786,7 @@ export const bestAeoConsultantsArticle: Article = {
  "heading": "Which AEO consultant is best for your situation?",
  "paragraphs": [
   "The best AEO consultant for you depends on three things: your company stage, the markets you sell in, and how much execution your own team can handle. A consultant gives direction, so pick the one whose specialty matches your biggest gap. Use the matches below as a shortlist, then run the vetting questions in the next section.",
-  "B2B SaaS, seed to Series B: Taylor Scher for known monthly pricing, or Gaetano DiNardi if you want AI search tied to pipeline.",
+  "B2B SaaS, seed to Series B: Barbara Jovanovic (StartupCookie) for done-for-you AEO content on month-to-month terms, Taylor Scher for known monthly pricing, or Gaetano DiNardi if you want AI search tied to pipeline.",
   "B2B SaaS and fintech with no team to execute: Austin Heaton for fully managed, hands-on AEO. Ask how he defines his guarantee before you sign.",
   "Growth-stage SaaS and AI companies: Kevin Indig for executive-level advisory.",
   "International and ecommerce: Aleyda Solís for multi-market and multilingual programmes.",
@@ -825,7 +856,7 @@ export const bestAeoConsultantsArticle: Article = {
  {
  "heading": "Who are the best AEO consultants in 2026?",
  "paragraphs": [
-  "Our 2026 shortlist is Kevin Indig, Aleyda Solís, Lily Ray, Gaetano DiNardi, Aggée Kimpiab, Taylor Scher, Jason Burns, Marie Haynes and Austin Heaton. See the comparison table in this guide for type, best fit, engagement and published pricing."
+  "Our 2026 shortlist is Kevin Indig, Aleyda Solís, Barbara Jovanovic, Lily Ray, Gaetano DiNardi, Aggée Kimpiab, Taylor Scher, Jason Burns, Marie Haynes and Austin Heaton. See the comparison table in this guide for type, best fit, engagement and published pricing."
  ]
 },
  {
