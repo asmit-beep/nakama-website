@@ -258,7 +258,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <li><strong>Unveilr</strong> shows the only named client result we found on these nine sites with a prompt count, engines and a date window.</li>
 <li><strong>Social Beat</strong> publishes the most detailed measurement method and tracks Hindi and regional-language prompts.</li>
 </ul>
-<p>Buying for the US or global market? See our <a href="https://www.nakama.in/journal/best-generative-engine-optimization-agencies">global GEO agency comparison</a> and our <a href="https://www.nakama.in/journal/best-aeo-agencies">AEO agency guide for US buyers</a>.</p>
+<p>Buying for the US or global market? See our <a href="https://www.nakama.in/journal/best-generative-engine-optimization-agencies">global GEO agency comparison</a> and our <a href="https://www.nakama.in/journal/best-aeo-agencies">AEO agency guide for US buyers</a>. If your brief is AEO in India, compare <a href="https://www.nakama.in/journal/best-aeo-agencies-india">AEO agencies in India on pricing and proof</a>.</p>
 <h2 id="comparison">Which are the best GEO agencies in India in 2026?</h2>
 <p>Our order is Nakama Growth, Unveilr, Infidigit, Qoulomb, Social Beat, TripleDart, Pepper, Techmagnate and PageTraffic. Every cell comes from that agency's own pages, checked on 19 Oct 2026.</p>
 <div class="article-table"><table>
@@ -481,7 +481,7 @@ export const bestGeoAgenciesIndiaArticle: Article = {
    "Nakama Growth names the widest set of off-site channels of the nine, from Reddit to G2, but publishes no price and only two full dated case studies so far.",
    "Unveilr shows the only named client result we found on these nine sites with a prompt count, engines and a date window.",
    "Social Beat publishes the most detailed measurement method and tracks Hindi and regional-language prompts.",
-   "Buying for the US or global market? See our global GEO agency comparison and our AEO agency guide for US buyers ."
+   "Buying for the US or global market? See our global GEO agency comparison and our AEO agency guide for US buyers . If your brief is AEO in India, compare AEO agencies in India on pricing and proof."
   ]
  },
  {

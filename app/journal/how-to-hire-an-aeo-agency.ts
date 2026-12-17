@@ -287,7 +287,7 @@ ${cta1}
 </ul>
 <h2 id="hiring-from-india-or-for-india-buyers">Hiring from India or for India buyers</h2>
 <p>If you are hiring an agency based in India, or hiring for buyers in India, the same process applies with three extra checks. Confirm working-hour overlap for calls and approvals. Ask which engines and languages they track for each market. Ask for proof from your target market, not only from another region.</p>
-<p>For ranked options, see the <a href="https://www.nakama.in/journal/best-aeo-agencies-india">best AEO agencies in India</a>.</p>
+<p>For ranked options, see the <a href="https://www.nakama.in/journal/best-aeo-agencies-india">India AEO agency comparison</a>.</p>
 <h2 id="talking-to-us">Talking to us</h2>
 <p>Nakama Growth is one option to put through this process. We run AEO and GEO for SaaS, tech and AI companies with one dedicated strategist per account, and nothing goes live without your sign-off. One honest limit: we ask for a three-month minimum, because the first month is mostly research, so we are not a fit for a one-off sprint.</p>
 <p>If AI answers are your main goal, see our <a href="https://www.nakama.in/services/aeo">AEO service</a>. If you want broader generative engine coverage, see our <a href="https://www.nakama.in/services/geo">GEO service</a>.</p>
@@ -438,7 +438,7 @@ export const howToHireAnAeoAgencyArticle: Article = {
    heading: 'Hiring from India or for India buyers',
    paragraphs: [
     'If you are hiring an agency based in India, or hiring for buyers in India, the same process applies with three extra checks. Confirm working-hour overlap for calls and approvals. Ask which engines and languages they track for each market. Ask for proof from your target market, not only from another region.',
-    'For ranked options, see the best AEO agencies in India.',
+    'For ranked options, see the India AEO agency comparison.',
    ],
   },
   {

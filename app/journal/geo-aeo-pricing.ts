@@ -13,7 +13,7 @@ import {journalCta} from './cta';
  */
 export const GEO_AEO_PRICING_PUBLISHED_AT = '2026-11-02T09:00:00+05:30';
 export const PUBLISHED_AT = GEO_AEO_PRICING_PUBLISHED_AT;
-const MODIFIED_AT = '2026-11-11T03:10:00+05:30';
+const MODIFIED_AT = '2026-12-17T20:44:00+05:30';
 const PREVIEW = false;
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
@@ -49,7 +49,7 @@ const FAQS: {q: string; a: string}[] = [
  },
  {
   q: 'What is the GEO agency cost in India?',
-  a: 'Indian agencies that publish prices charge from about ₹15,000 a month for small-business bundles to ₹2,75,000 a month for enterprise retainers, based on pages read on 28 October 2026.',
+  a: 'Indian agencies that publish prices charge from about ₹18,000 a month for small-business bundles to ₹2,75,000 a month for enterprise retainers, based on pages read on 17 December 2026.',
  },
  {
   q: 'What is a typical GEO retainer cost and term?',
@@ -224,13 +224,13 @@ ${figure('geo-aeo-pricing-cover', COVER_ALT, 1600, 900, true)}
 <p>AEO (answer engine optimization) is priced the same way, and most agencies sell the two together. This guide shows what each price band buys, why quoted prices run higher than published ones, how India pricing compares, and what a 90-day budget should get you.</p>
 <p>This is a pricing guide, not a shortlist and not a hiring process. For the hire process, read <a href="https://www.nakama.in/journal/how-to-hire-an-aeo-agency">how to hire an AEO agency</a>.</p>
 <h2 id="what-are-the-key-geo-cost-numbers-in-2026">What are the key GEO cost numbers in 2026?</h2>
-<p>The key GEO cost numbers in 2026 are a $3,000 typical published monthly retainer, a $6,850 survey median across 1,146 quotes, and an entry band of about $1,500 to $5,000 a month for done-for-you agency work. Indian published retainers span roughly ₹15,000 to ₹2,75,000 a month. Every source below is a seller, so treat the numbers as reference points.</p>
+<p>The key GEO cost numbers in 2026 are a $3,000 typical published monthly retainer, a $6,850 survey median across 1,146 quotes, and an entry band of about $1,500 to $5,000 a month for done-for-you agency work. Indian published retainers span roughly ₹18,000 to ₹2,75,000 a month. Every source below is a seller, so treat the numbers as reference points.</p>
 <ul>
 <li><strong>$3,000 a month:</strong> typical published GEO retainer, middle half $1,250 to $7,500 (<a href="https://johnlawson.dev/geo-agency-service-cost/">John Lawson</a>, checked August 2026).</li>
 <li><strong>$6,850 a month:</strong> median GEO and AEO retainer across 1,146 quotes from 214 agencies, Q3 2026 (<a href="https://firstpagesage.com/seo-blog/geo-aeo-pricing-statistics/">First Page Sage agency survey</a>).</li>
 <li><strong>66%:</strong> rise in that median since Q1 2024, against 6% for SEO retainers (<a href="https://firstpagesage.com/seo-blog/geo-aeo-pricing-statistics/">First Page Sage</a>).</li>
 <li><strong>$1,500 to $3,500 a month:</strong> where most entry-level done-for-you retainers sit among 21 sellers with a public price (<a href="https://fortyquestions.io/geo-pricing">Forty Questions</a>, read 5 October 2026).</li>
-<li><strong>₹15,000 to ₹2,75,000 a month:</strong> published AEO retainers from Indian agencies (<a href="https://www.nakama.in/journal/best-aeo-agencies-india">Nakama research</a>, 28 October 2026).</li>
+<li><strong>₹18,000 to ₹2,75,000 a month:</strong> published AEO retainers from Indian agencies (<a href="https://www.nakama.in/journal/best-aeo-agencies-india">Nakama research</a>, 17 December 2026).</li>
 </ul>
 <p>Every market-range article we found, including ours, is written by a seller. Treat each number as a reference point and check the seller's own page before you rely on it.</p>
 <h2 id="how-much-does-geo-cost-by-engagement-type">How much does GEO cost by engagement type?</h2>
@@ -256,9 +256,9 @@ ${figure('geo-aeo-pricing-tier-cards', TIERS_ALT, 1600, 900)}
 <p><a href="https://firstpagesage.com/seo-blog/geo-aeo-pricing-statistics/">First Page Sage saw</a> the same pattern from the other side. The median published starting price among the agencies it tracked was $4,500 a month, below its $6,850 market median, because pricing pages lead with the cheapest tier.</p>
 <p>So a published &quot;from&quot; price is a floor, not a forecast. Ask any seller what a client like you actually pays.</p>
 <h2 id="how-much-do-geo-and-aeo-agencies-cost-in-india-vs-globally">How much do GEO and AEO agencies cost in India vs globally?</h2>
-<p>Indian AEO agencies that publish prices charge about ₹15,000 to ₹20,000 a month for small-business bundles, ₹35,000 to ₹90,000 for mid-market, and ₹75,000 to ₹2,75,000 for enterprise retainers. That is far below US list prices, but only 4 of 9 agencies we reviewed publish a rupee price at all.</p>
-<p>These figures come from the agencies' own pages, read on 28 October 2026, for our <a href="https://www.nakama.in/journal/best-aeo-agencies-india">best AEO agencies in India</a> review.</p>
-<div class="article-table"><table><thead><tr><th scope="col">Tier</th><th scope="col">Published India range (INR a month)</th><th scope="col">Examples</th></tr></thead><tbody><tr><td>Small business bundle</td><td>₹15,000 to ₹20,000</td><td><a href="https://www.vgraple.com/services/aeo/">VGraple</a>, <a href="https://adexorb.com/results/">Adexorb</a></td></tr><tr><td>Mid-market</td><td>₹35,000 to ₹90,000</td><td><a href="https://www.vgraple.com/services/aeo/">VGraple</a> mid-market, <a href="https://techmadeazy.com/aeo-agency-india.html">Techmadeazy</a></td></tr><tr><td>Enterprise</td><td>₹75,000 to ₹2,75,000</td><td><a href="https://www.ibsfulcro.com/aeo-pricing-india">ibs Fulcro</a>, <a href="https://techmadeazy.com/aeo-agency-india.html">Techmadeazy</a> upper levels</td></tr><tr><td>US-facing B2B</td><td>Usually custom quote</td><td>Several India agencies serving US buyers</td></tr></tbody></table></div>
+<p>Indian AEO agencies that publish prices charge from ₹18,000 a month for small-business bundles, ₹40,000 to ₹90,000 for mid-market, and ₹75,000 to ₹2,75,000 for enterprise retainers. That is far below US list prices, but only 4 of 9 agencies we reviewed publish a rupee price at all.</p>
+<p>These figures come from the agencies' own pages, read on 17 December 2026, for our <a href="https://www.nakama.in/journal/best-aeo-agencies-india">best AEO agencies in India</a> review.</p>
+<div class="article-table"><table><thead><tr><th scope="col">Tier</th><th scope="col">Published India range (INR a month)</th><th scope="col">Examples</th></tr></thead><tbody><tr><td>Small business bundle</td><td>From ₹18,000</td><td><a href="https://adexorb.com/results/">Adexorb</a></td></tr><tr><td>Mid-market</td><td>₹40,000 to ₹90,000</td><td><a href="https://www.vgraple.com/services/aeo/">VGraple</a> mid-market, <a href="https://techmadeazy.com/aeo-agency-india.html">Techmadeazy</a></td></tr><tr><td>Enterprise</td><td>₹75,000 to ₹2,75,000</td><td><a href="https://www.ibsfulcro.com/aeo-pricing-india">ibs Fulcro</a>, <a href="https://techmadeazy.com/aeo-agency-india.html">Techmadeazy</a> upper levels</td></tr><tr><td>US-facing B2B</td><td>Usually custom quote</td><td>Several India agencies serving US buyers</td></tr></tbody></table></div>
 <p><em>Published prices exclude GST unless the agency states otherwise.</em></p>
 <h3 id="what-do-global-geo-prices-look-like-in-rupees">What do global GEO prices look like in rupees?</h3>
 <p>Converted at an estimated ₹95 to the dollar (market rate on 2 November 2026), global benchmarks are much higher than Indian list prices. This is a currency conversion of USD sources, not an India market survey. Indian agencies selling to US buyers often quote in dollars.</p>
@@ -286,7 +286,7 @@ ${figure('geo-aeo-pricing-tier-cards', TIERS_ALT, 1600, 900)}
 <div class="article-table"><table><thead><tr><th scope="col">Days</th><th scope="col">What your budget should buy</th><th scope="col">What you should see</th></tr></thead><tbody><tr><td>1 to 30</td><td>Buyer prompt map, baseline across engines, competitor and source review</td><td>Baseline report with named prompts and engines</td></tr><tr><td>31 to 60</td><td>On-site fixes, first answer-first content, first off-site placements</td><td>Published pages and placements you can open</td></tr><tr><td>61 to 90</td><td>More content and mentions, re-run of the same prompts</td><td>Per-engine change against the day-1 baseline</td></tr></tbody></table></div>
 ${figure('geo-aeo-pricing-90-day', TIMELINE_ALT, 1600, 700)}
 <p>If day 90 arrives with only a dashboard and no published work, you paid retainer prices for a tracking tool.</p>
-<p>For context on cost: at the $6,850 median, the same quarter is about $20,550. At Indian mid-market list prices (₹35,000 to ₹90,000 a month), it is about ₹1,05,000 to ₹2,70,000.</p>
+<p>For context on cost: at the $6,850 median, the same quarter is about $20,550. At Indian mid-market list prices (₹40,000 to ₹90,000 a month), it is about ₹1,20,000 to ₹2,70,000.</p>
 <p>Not sure GEO deserves a budget line at all? See <a href="https://www.nakama.in/journal/is-geo-worth-it">is GEO worth it for B2B SaaS</a>.</p>
 <h2 id="what-changes-the-price-you-are-quoted">What changes the price you are quoted?</h2>
 <p>Scope moves price more than any market rate. The biggest factors are off-site work, how many engines and prompts are tracked, content volume and how competitive your category is. Our <a href="https://www.nakama.in/journal/how-to-hire-an-aeo-agency">guide to hiring an AEO agency</a> covers these cost drivers and the red flags to watch for.</p>
@@ -342,12 +342,12 @@ export const geoAeoPricingArticle: Article = {
   {
    heading: 'What are the key GEO cost numbers in 2026?',
    paragraphs: [
-    'The key GEO cost numbers in 2026 are a $3,000 typical published monthly retainer, a $6,850 survey median across 1,146 quotes, and an entry band of about $1,500 to $5,000 a month for done-for-you agency work. Indian published retainers span roughly ₹15,000 to ₹2,75,000 a month. Every source below is a seller, so treat the numbers as reference points.',
+    'The key GEO cost numbers in 2026 are a $3,000 typical published monthly retainer, a $6,850 survey median across 1,146 quotes, and an entry band of about $1,500 to $5,000 a month for done-for-you agency work. Indian published retainers span roughly ₹18,000 to ₹2,75,000 a month. Every source below is a seller, so treat the numbers as reference points.',
     '$3,000 a month: typical published GEO retainer, middle half $1,250 to $7,500 (John Lawson, checked August 2026).',
     '$6,850 a month: median GEO and AEO retainer across 1,146 quotes from 214 agencies, Q3 2026 (First Page Sage agency survey).',
     '66%: rise in that median since Q1 2024, against 6% for SEO retainers (First Page Sage).',
     '$1,500 to $3,500 a month: where most entry-level done-for-you retainers sit among 21 sellers with a public price (Forty Questions, read 5 October 2026).',
-    '₹15,000 to ₹2,75,000 a month: published AEO retainers from Indian agencies (Nakama research, 28 October 2026).',
+    '₹18,000 to ₹2,75,000 a month: published AEO retainers from Indian agencies (Nakama research, 17 December 2026).',
     "Every market-range article we found, including ours, is written by a seller. Treat each number as a reference point and check the seller's own page before you rely on it.",
    ],
   },
@@ -400,11 +400,11 @@ export const geoAeoPricingArticle: Article = {
   {
    heading: 'How much do GEO and AEO agencies cost in India vs globally?',
    paragraphs: [
-    'Indian AEO agencies that publish prices charge about ₹15,000 to ₹20,000 a month for small-business bundles, ₹35,000 to ₹90,000 for mid-market, and ₹75,000 to ₹2,75,000 for enterprise retainers. That is far below US list prices, but only 4 of 9 agencies we reviewed publish a rupee price at all.',
-    "These figures come from the agencies' own pages, read on 28 October 2026, for our best AEO agencies in India review.",
+    'Indian AEO agencies that publish prices charge from ₹18,000 a month for small-business bundles, ₹40,000 to ₹90,000 for mid-market, and ₹75,000 to ₹2,75,000 for enterprise retainers. That is far below US list prices, but only 4 of 9 agencies we reviewed publish a rupee price at all.',
+    "These figures come from the agencies' own pages, read on 17 December 2026, for our best AEO agencies in India review.",
     'Tier | Published India range (INR a month) | Examples',
-    'Small business bundle | ₹15,000 to ₹20,000 | VGraple, Adexorb',
-    'Mid-market | ₹35,000 to ₹90,000 | VGraple mid-market, Techmadeazy',
+    'Small business bundle | From ₹18,000 | Adexorb',
+    'Mid-market | ₹40,000 to ₹90,000 | VGraple mid-market, Techmadeazy',
     'Enterprise | ₹75,000 to ₹2,75,000 | ibs Fulcro, Techmadeazy upper levels',
     'US-facing B2B | Usually custom quote | Several India agencies serving US buyers',
     'Published prices exclude GST unless the agency states otherwise.',
@@ -458,7 +458,7 @@ export const geoAeoPricingArticle: Article = {
     '31 to 60 | On-site fixes, first answer-first content, first off-site placements | Published pages and placements you can open',
     '61 to 90 | More content and mentions, re-run of the same prompts | Per-engine change against the day-1 baseline',
     'If day 90 arrives with only a dashboard and no published work, you paid retainer prices for a tracking tool.',
-    'For context on cost: at the $6,850 median, the same quarter is about $20,550. At Indian mid-market list prices (₹35,000 to ₹90,000 a month), it is about ₹1,05,000 to ₹2,70,000.',
+    'For context on cost: at the $6,850 median, the same quarter is about $20,550. At Indian mid-market list prices (₹40,000 to ₹90,000 a month), it is about ₹1,20,000 to ₹2,70,000.',
     'Not sure GEO deserves a budget line at all? See is GEO worth it for B2B SaaS.',
    ],
   },

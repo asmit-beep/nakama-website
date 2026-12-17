@@ -454,7 +454,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <p><strong>Google-dependent sites:</strong> Marie Haynes for AI Overviews and AI Mode diagnostics.</p>
 <p><strong>UK ecommerce, B2B or manufacturing:</strong> Aggée Kimpiab for hands-on SEO and AEO from one person who does the work himself.</p>
 <p><strong>Small budget, UK or EU:</strong> Jason Burns for day-rate audits.</p>
-<p><strong>India and APAC:</strong> few independent AEO consultants publish verifiable proof yet. Ask any local candidate for before-and-after prompt screenshots and named references. If you would rather hire a team, see our guide to the <a href="https://www.nakama.in/journal/best-aeo-agencies-india">best AEO agencies in India</a>.</p>
+<p><strong>India and APAC:</strong> few independent AEO consultants publish verifiable proof yet. Ask any local candidate for before-and-after prompt screenshots and named references. If you would rather hire a team, see our guide to the <a href="https://www.nakama.in/journal/best-aeo-agencies-india">AEO agencies in India, with published prices</a>.</p>
 <h2 id="how-do-you-vet-an-aeo-consultant">How do you vet an AEO consultant?</h2>
 <p>Vet an AEO consultant by asking how they measure AI visibility, not just what they will change. A strong candidate can name the prompts, engines and number of runs they will track, show before-and-after evidence from real clients, and tell you who does the work. Use these 10 questions.</p>
 <ol><li>Which buyer prompts will you track, and who writes them?</li><li>Which engines do you test: ChatGPT, Perplexity, Gemini, Claude, Google AI Overviews, AI Mode?</li><li>How many runs per prompt, given that answers vary?</li><li>Can you show before-and-after screenshots from a past client, with dates?</li><li>How do you separate mentions from citations with links?</li><li>How do you find which third-party sources engines trust in our category?</li><li>What will you hand over: a report, a roadmap, rewritten pages?</li><li>Who does the work, you or someone else?</li><li>How will we connect AI visibility to traffic, signups or pipeline?</li><li>What would make you tell us not to hire you?</li></ol>
@@ -763,7 +763,7 @@ export const bestAeoConsultantsArticle: Article = {
   "Google-dependent sites: Marie Haynes for AI Overviews and AI Mode diagnostics.",
   "UK ecommerce, B2B or manufacturing: Aggée Kimpiab for hands-on SEO and AEO from one person who does the work himself.",
   "Small budget, UK or EU: Jason Burns for day-rate audits.",
-  "India and APAC: few independent AEO consultants publish verifiable proof yet. Ask any local candidate for before-and-after prompt screenshots and named references. If you would rather hire a team, see our guide to the best AEO agencies in India."
+  "India and APAC: few independent AEO consultants publish verifiable proof yet. Ask any local candidate for before-and-after prompt screenshots and named references. If you would rather hire a team, see our guide to the AEO agencies in India, with published prices."
  ]
 },
  {
