@@ -259,7 +259,7 @@ const articleLd = {
      "name": "What is the difference between AEO and SEO?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Neither is better on its own: AEO builds on SEO, so most brands need both. SEO aims to rank your pages in Google's blue links. AEO aims to make your brand the answer inside AI assistants and Google AI Overviews. AEO builds on SEO but adds answer-first content, entity consistency and third-party citations."
+      "text": "Neither is better on its own: AEO builds on SEO, so most brands need both. SEO aims to rank your pages in Google's blue links. AEO aims to make your brand the answer inside AI assistants and Google AI Overviews. AEO adds answer-first content, entity consistency and third-party citations."
      }
     },
     {
@@ -267,7 +267,7 @@ const articleLd = {
      "name": "Is AEO different from GEO?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "The two overlap heavily. AEO focuses on direct answers to questions. GEO focuses on being recommended in longer AI-generated answers. Most Indian agencies sell both together. See our GEO agencies in India guide for GEO-specific picks."
+      "text": "The two overlap heavily. AEO focuses on direct answers to questions. GEO focuses on being recommended in longer AI-generated answers. Most Indian agencies sell both together. See our GEO agencies in India guide for GEO-specific picks. For the full breakdown, read how AEO, SEO and GEO differ."
      }
     },
     {
@@ -438,9 +438,9 @@ ${ctaInline}
 <h3 id="how-much-do-aeo-services-cost-in-india">How much do AEO services cost in India?</h3>
 <p>Published AEO prices in India run from ₹18,000 a month (Adexorb) to ₹2,75,000 a month (ibs Fulcro enterprise tier). One-time audits range from ₹10,000 to ₹6 lakh. Most agencies quote custom prices.</p>
 <h3 id="what-is-the-difference-between-aeo-and-seo">What is the difference between AEO and SEO?</h3>
-<p>Neither is better on its own: AEO builds on SEO, so most brands need both. SEO aims to rank your pages in Google's blue links. AEO aims to make your brand the answer inside AI assistants and Google AI Overviews. AEO builds on SEO but adds answer-first content, entity consistency and third-party citations.</p>
+<p>Neither is better on its own: AEO builds on SEO, so most brands need both. SEO aims to rank your pages in Google's blue links. AEO aims to make your brand the answer inside AI assistants and Google AI Overviews. AEO adds answer-first content, entity consistency and third-party citations.</p>
 <h3 id="is-aeo-different-from-geo">Is AEO different from GEO?</h3>
-<p>The two overlap heavily. AEO focuses on direct answers to questions. GEO focuses on being recommended in longer AI-generated answers. Most Indian agencies sell both together. See our <a href="https://www.nakama.in/journal/best-geo-agencies-india">GEO agencies in India</a> guide for GEO-specific picks.</p>
+<p>The two overlap heavily. AEO focuses on direct answers to questions. GEO focuses on being recommended in longer AI-generated answers. Most Indian agencies sell both together. See our <a href="https://www.nakama.in/journal/best-geo-agencies-india">GEO agencies in India</a> guide for GEO-specific picks. For the full breakdown, read <a href="https://www.nakama.in/journal/aeo-vs-seo-vs-geo">how AEO, SEO and GEO differ</a>.</p>
 <h3 id="how-long-does-aeo-take-to-show-results-in-india">How long does AEO take to show results in India?</h3>
 <p>There is no independent benchmark, only agency-reported timelines. Adexorb reports a first Perplexity citation within 8 weeks for one client. Nakama Growth spends the first month of an engagement on prompt research before content ships. Durable mentions take longer, because they depend on third-party sources.</p>
 <h3 id="can-an-aeo-agency-guarantee-a-chatgpt-mention">Can an AEO agency guarantee a ChatGPT mention?</h3>
@@ -731,13 +731,13 @@ export const bestAeoAgenciesIndiaArticle: Article = {
  {
  "heading": "What is the difference between AEO and SEO?",
  "paragraphs": [
-  "Neither is better on its own: AEO builds on SEO, so most brands need both. SEO aims to rank your pages in Google's blue links. AEO aims to make your brand the answer inside AI assistants and Google AI Overviews. AEO builds on SEO but adds answer-first content, entity consistency and third-party citations."
+  "Neither is better on its own: AEO builds on SEO, so most brands need both. SEO aims to rank your pages in Google's blue links. AEO aims to make your brand the answer inside AI assistants and Google AI Overviews. AEO adds answer-first content, entity consistency and third-party citations."
  ]
 },
  {
  "heading": "Is AEO different from GEO?",
  "paragraphs": [
-  "The two overlap heavily. AEO focuses on direct answers to questions. GEO focuses on being recommended in longer AI-generated answers. Most Indian agencies sell both together. See our GEO agencies in India guide for GEO-specific picks."
+  "The two overlap heavily. AEO focuses on direct answers to questions. GEO focuses on being recommended in longer AI-generated answers. Most Indian agencies sell both together. See our GEO agencies in India guide for GEO-specific picks. For the full breakdown, read how AEO, SEO and GEO differ."
  ]
 },
  {

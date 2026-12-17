@@ -49,7 +49,7 @@ const FAQS: {q: string; a: string}[] = [
  },
  {
   q: 'What is the GEO agency cost in India?',
-  a: 'Indian agencies that publish prices charge from about ₹15,000 a month for small-business bundles to ₹2,75,000 a month for enterprise retainers, based on pages read on 28 October 2026.',
+  a: 'Indian agencies that publish prices charge from about ₹18,000 a month for small-business bundles to ₹2,75,000 a month for enterprise retainers, based on pages read on 17 December 2026.',
  },
  {
   q: 'What is a typical GEO retainer cost and term?',
@@ -224,13 +224,13 @@ ${figure('geo-aeo-pricing-cover', COVER_ALT, 1600, 900, true)}
 <p>AEO (answer engine optimization) is priced the same way, and most agencies sell the two together. This guide shows what each price band buys, why quoted prices run higher than published ones, how India pricing compares, and what a 90-day budget should get you.</p>
 <p>This is a pricing guide, not a shortlist and not a hiring process. For the hire process, read <a href="https://www.nakama.in/journal/how-to-hire-an-aeo-agency">how to hire an AEO agency</a>.</p>
 <h2 id="what-are-the-key-geo-cost-numbers-in-2026">What are the key GEO cost numbers in 2026?</h2>
-<p>The key GEO cost numbers in 2026 are a $3,000 typical published monthly retainer, a $6,850 survey median across 1,146 quotes, and an entry band of about $1,500 to $5,000 a month for done-for-you agency work. Indian published retainers span roughly ₹15,000 to ₹2,75,000 a month. Every source below is a seller, so treat the numbers as reference points.</p>
+<p>The key GEO cost numbers in 2026 are a $3,000 typical published monthly retainer, a $6,850 survey median across 1,146 quotes, and an entry band of about $1,500 to $5,000 a month for done-for-you agency work. Indian published retainers span roughly ₹18,000 to ₹2,75,000 a month. Every source below is a seller, so treat the numbers as reference points.</p>
 <ul>
 <li><strong>$3,000 a month:</strong> typical published GEO retainer, middle half $1,250 to $7,500 (<a href="https://johnlawson.dev/geo-agency-service-cost/">John Lawson</a>, checked August 2026).</li>
 <li><strong>$6,850 a month:</strong> median GEO and AEO retainer across 1,146 quotes from 214 agencies, Q3 2026 (<a href="https://firstpagesage.com/seo-blog/geo-aeo-pricing-statistics/">First Page Sage agency survey</a>).</li>
 <li><strong>66%:</strong> rise in that median since Q1 2024, against 6% for SEO retainers (<a href="https://firstpagesage.com/seo-blog/geo-aeo-pricing-statistics/">First Page Sage</a>).</li>
 <li><strong>$1,500 to $3,500 a month:</strong> where most entry-level done-for-you retainers sit among 21 sellers with a public price (<a href="https://fortyquestions.io/geo-pricing">Forty Questions</a>, read 5 October 2026).</li>
-<li><strong>₹15,000 to ₹2,75,000 a month:</strong> published AEO retainers from Indian agencies (<a href="https://www.nakama.in/journal/best-aeo-agencies-india">Nakama research</a>, 28 October 2026).</li>
+<li><strong>₹18,000 to ₹2,75,000 a month:</strong> published AEO retainers from Indian agencies (<a href="https://www.nakama.in/journal/best-aeo-agencies-india">Nakama research</a>, 17 December 2026).</li>
 </ul>
 <p>Every market-range article we found, including ours, is written by a seller. Treat each number as a reference point and check the seller's own page before you rely on it.</p>
 <h2 id="how-much-does-geo-cost-by-engagement-type">How much does GEO cost by engagement type?</h2>
@@ -342,12 +342,12 @@ export const geoAeoPricingArticle: Article = {
   {
    heading: 'What are the key GEO cost numbers in 2026?',
    paragraphs: [
-    'The key GEO cost numbers in 2026 are a $3,000 typical published monthly retainer, a $6,850 survey median across 1,146 quotes, and an entry band of about $1,500 to $5,000 a month for done-for-you agency work. Indian published retainers span roughly ₹15,000 to ₹2,75,000 a month. Every source below is a seller, so treat the numbers as reference points.',
+    'The key GEO cost numbers in 2026 are a $3,000 typical published monthly retainer, a $6,850 survey median across 1,146 quotes, and an entry band of about $1,500 to $5,000 a month for done-for-you agency work. Indian published retainers span roughly ₹18,000 to ₹2,75,000 a month. Every source below is a seller, so treat the numbers as reference points.',
     '$3,000 a month: typical published GEO retainer, middle half $1,250 to $7,500 (John Lawson, checked August 2026).',
     '$6,850 a month: median GEO and AEO retainer across 1,146 quotes from 214 agencies, Q3 2026 (First Page Sage agency survey).',
     '66%: rise in that median since Q1 2024, against 6% for SEO retainers (First Page Sage).',
     '$1,500 to $3,500 a month: where most entry-level done-for-you retainers sit among 21 sellers with a public price (Forty Questions, read 5 October 2026).',
-    '₹15,000 to ₹2,75,000 a month: published AEO retainers from Indian agencies (Nakama research, 28 October 2026).',
+    '₹18,000 to ₹2,75,000 a month: published AEO retainers from Indian agencies (Nakama research, 17 December 2026).',
     "Every market-range article we found, including ours, is written by a seller. Treat each number as a reference point and check the seller's own page before you rely on it.",
    ],
   },

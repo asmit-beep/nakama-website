@@ -216,7 +216,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <p>For tactics on the sister feature, read <a href="https://www.nakama.in/journal/how-to-rank-in-google-ai-overviews">how to rank in Google AI Overviews</a>. For ChatGPT SEO, see <a href="https://www.nakama.in/journal/how-to-rank-in-chatgpt">how to rank in ChatGPT</a>; for Perplexity, see our <a href="https://www.nakama.in/journal/perplexity-seo">Perplexity SEO guide</a>; for Claude, see <a href="https://www.nakama.in/journal/how-to-get-cited-by-claude">how to get cited by Claude</a>.</p>
 <h2 id="should-you-do-aeo-in-house-or-hire-help">Should you do AEO in-house or hire help?</h2>
 <p>Most SaaS teams can handle crawler access, fact pages and formatting in-house, since they own the product facts. The off-site work takes more time: tracking prompts across engines, finding cited pages and earning coverage there. Teams short on hours often bring in help for that part and keep fact pages in-house.</p>
-<p>If you are comparing providers, our guide to the <a href="https://www.nakama.in/journal/best-aeo-agencies">best AEO agencies</a> lists options with their strengths and weaknesses.</p>
+<p>If you are comparing providers, our guide to the <a href="https://www.nakama.in/journal/best-aeo-agencies">best AEO agencies</a> lists options with their strengths and weaknesses. If you are buying in India, our <a href="https://www.nakama.in/journal/best-aeo-agencies-india">answer engine optimization agencies in India</a> guide covers local prices and contract terms.</p>
 <p>If you want to see where your SaaS brand stands today, <a href="https://www.nakama.in/contact">Book a GEO audit call with Nakama Growth</a>.</p>
 <h2 id="faq">FAQ</h2>
 <h3 id="what-is-answer-engine-optimization">What is answer engine optimization?</h3>
@@ -410,7 +410,7 @@ export const answerEngineOptimizationArticle: Article = {
   "heading": "Should you do AEO in-house or hire help?",
   "paragraphs": [
    "Most SaaS teams can handle crawler access, fact pages and formatting in-house, since they own the product facts. The off-site work takes more time: tracking prompts across engines, finding cited pages and earning coverage there. Teams short on hours often bring in help for that part and keep fact pages in-house.",
-   "If you are comparing providers, our guide to the best AEO agencies lists options with their strengths and weaknesses.",
+   "If you are comparing providers, our guide to the best AEO agencies lists options with their strengths and weaknesses. If you are buying in India, our answer engine optimization agencies in India guide covers local prices and contract terms.",
    "If you want to see where your SaaS brand stands today, Book a GEO audit call with Nakama Growth."
   ]
  },

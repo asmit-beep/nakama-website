@@ -260,7 +260,7 @@ ${figure(`${SLUG}-matrix`, MATRIX_ALT, 1920, 1500)}
 <p>Scale is the second gate. A single-market team can stall when ten product lines or five regions each need their own prompt set, pages and sources.</p>
 <p>Governance is the third. Large brands need drafts to pass brand, legal and product review.</p>
 <p>Measurement is the fourth. AI answers vary between runs, so leadership needs repeated, dated tests and the raw answers, not a single screenshot.</p>
-<p>If you need the basics first, our explainer on <a href="/journal/aeo-vs-seo-vs-geo">AEO vs SEO vs GEO</a> covers the terms. For the full hiring process, see <a href="/journal/how-to-hire-an-aeo-agency">how to hire an AEO agency</a>.</p>
+<p>If you need the basics first, our explainer on <a href="/journal/aeo-vs-seo-vs-geo">AEO vs SEO vs GEO</a> covers the terms. For the full hiring process, see <a href="/journal/how-to-hire-an-aeo-agency">how to hire an AEO agency</a>. For India-based providers, compare <a href="/journal/best-aeo-agencies-india">AEO agencies in India by price and term</a>.</p>
 <h2 id="where-does-each-enterprise-agency-fit-and-where-does-it-fall-short">Where does each enterprise agency fit, and where does it fall short?</h2>
 <p>Each entry uses the same format: best for, what they do, enterprise signals, how they measure AI answers, price, weakness, and when to choose or skip. Figures come from each agency's own pages on 3 November 2026. "Self-reported" means we could not verify the number independently.</p>
 <h3 id="1-nakama-growth-best-for-a-measured-ai-answer-baseline-before-a-big-retainer">1. Nakama Growth: best for a measured AI-answer baseline before a big retainer</h3>
