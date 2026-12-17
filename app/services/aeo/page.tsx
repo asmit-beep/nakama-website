@@ -51,7 +51,7 @@ const proofCards: {client: Client; segment: string; text: string; href: string}[
 
 /** Section 02 table. These names live in the visible table only, not in schema. */
 const included: [string, string, string][] = [
- ['Buyer question map', 'The questions your buyers ask before they book a demo, drawn from sales calls, support tickets and search.', 'A map of which questions your site answers today and which it misses.'],
+ ['Buyer question map', 'The questions your buyers ask before they book a demo, drawn from real sales and support questions and from search.', 'A map of which questions your site answers today and which it misses.'],
  ['Answer-first page builds', 'Rewrites of your pricing, integration, comparison and use-case pages so each one opens with a direct answer.', 'Pages that answer the buyer question in their first lines, in words an AI answer can quote.'],
  ['Buyer FAQ blocks', 'FAQs built from real sales and support questions, not filler.', 'Short, plain answers on the pages where buyers look for them.'],
  ['On-site structure', 'Crawl, render, snippet and AI crawler access checks, including Bing for Copilot, plus clean Service, FAQ and breadcrumb markup as hygiene.', 'Pages that search engines and AI crawlers can reach, read and quote.'],
@@ -60,7 +60,7 @@ const included: [string, string, string][] = [
 ];
 
 const problems = [
- {n: '01', title: 'The answer sits too deep', body: 'Your SSO answer lives in a help doc three clicks down, so the AI answer quotes a page that says it up front.'},
+ {n: '01', title: 'The answer sits too deep', body: 'The answer a buyer needs sits in a help doc or a PDF, so the AI answer quotes a page that says it up front.'},
  {n: '02', title: 'A competitor answers first', body: 'A rival’s page opens with the direct answer to the buyer’s question, so that is the page AI tools quote.'},
  {n: '03', title: 'Your FAQ answers the wrong questions', body: 'Your FAQ covers questions nobody asked, while the questions buyers actually ask go unanswered.'},
 ] as const;
@@ -75,7 +75,7 @@ const compare: [string, string, string, string][] = [
 ];
 
 const steps = [
- {n: '01', title: 'Discovery', body: 'We learn your product, your buyers and the questions your sales and support teams hear most. Your team gives us site access and time with someone who knows your customers. You receive the buyer question map: the questions that matter, grouped by buying stage.'},
+ {n: '01', title: 'Discovery', body: 'We learn your product, your buyers and the questions your sales and support teams hear most. Your team gives us site access and time with someone who knows your customers. You receive the buyer question map: the questions that matter, and which ones your site answers today.'},
  {n: '02', title: 'Answer map', body: 'We audit your site against those questions and note which pages answer them, which bury the answer and which miss it. You review the findings with your strategist. You receive a prioritized gap list that sets the order of the work.'},
  {n: '03', title: 'Build', body: 'We rewrite and build the answer-first pages, FAQs and internal links, starting with the pages closest to a buying decision. Your team reviews every draft, and nothing publishes without your sign-off. You receive shipped pages, live on your site.'},
  {n: '04', title: 'Measure', body: 'We check which target questions your site now answers and whether AI answers name your brand for them. You see what changed and what did not. You receive the coverage report, then we pick the next set of questions together.'},
@@ -86,12 +86,14 @@ const drivers = [
  'How many buyer questions we cover',
  'How many answer engines we track',
  'How much new content ships',
+ 'How competitive your category is, and where you appear in AI answers today',
+ 'For large teams, multiple brands or markets',
 ] as const;
 
 /** One list renders the visible FAQ and the FAQPage markup (plain text), so the two cannot drift. 11 questions. */
 const faq: [string, string][] = [
- ['What does AEO stand for?', 'AEO stands for answer engine optimization: helping your own pages get cited when buyers put a question to an AI tool. The sections above show what the work includes.'],
- ['What does an AEO agency do for a SaaS, tech or AI company?', 'Our AEO services find the questions your buyers ask and make your site answer them clearly, starting with pricing, integrations and comparisons. [Get an AEO quote](/pricing#quote) to see the scope for your site.'],
+ ['What does AEO stand for?', 'AEO stands for answer engine optimization: helping your own pages get cited when buyers put a question to an AI tool. Nakama Growth’s AEO services map the questions buyers ask, rebuild key pages to answer them first and report which questions your site now answers.'],
+ ['What does an AEO agency do for a SaaS, tech or AI company?', 'Nakama Growth’s AEO services find the questions your buyers ask and make your site answer them clearly, starting with pricing, integrations and comparisons. [Get an AEO quote](/pricing#quote) to see the scope for your site.'],
  ['Is AEO legit, and can you guarantee results?', 'AEO is real work on your own pages. Nobody can promise placement in AI answers or Google results, so we don’t. We promise the work: clear answers on your pages and an honest report of what shipped and what it covers.'],
  ['Is AEO replacing SEO, and do you replace our SEO agency?', 'No. AEO sits alongside SEO and focuses on answers to buyer questions. We can work with your current SEO team or agency.'],
  ['How is AEO different from GEO?', 'AEO works on your own pages so they get cited in AI answers. GEO works off your site, on the sources AI tools draw from. Many teams start with one and add the other.'],
@@ -132,11 +134,8 @@ function Rich({text}: {text: string}) {
 }
 
 const yash = getAuthor('yash-kumar')!;
-/** Bio from the shared author data (lib/authors.ts is not edited). Page local wording only: this page's audience line, and "Nakama Growth" in full. */
-const EXPERT_BIO = yash.bio[0]
- .replace('an AEO and GEO agency in India that helps B2B and SaaS brands', 'based in Delhi, India, which helps SaaS, tech and AI companies')
- .replace('B2B and SaaS brands', 'SaaS, tech and AI companies')
- .replace('Nakama\u2019s work', 'Nakama Growth\u2019s work');
+/** Page-local bio for this page. Name, title, photo and profile link still come from getAuthor('yash-kumar'); lib/authors.ts is not edited. */
+const EXPERT_BIO = 'Yash Kumar is Co-founder and CEO of Nakama Growth, which is based in Delhi, India and helps SaaS, tech and AI companies get named and cited when buyers ask ChatGPT, Perplexity, Gemini and Google AI Overviews what to choose. He leads Nakama Growth’s AEO and GEO work, from answer-first pages on clients’ own sites to mentions on the sources those tools read.';
 
 /** WebPage, Service, BreadcrumbList and FAQPage. No offers, prices or reviews. datePublished is the route's first commit (26 Oct 2026). */
 const webPageLd = {
@@ -262,7 +261,7 @@ export default function AeoServices() {
     <div className="aeo-wrap">
      <p className="aeo-idx">01 · Proof</p>
      <h2>What results have Nakama Growth clients seen in AI answers?</h2>
-     <p className="aeo-answer">Nakama Growth measures results by how often AI answers name a client’s brand on the questions its buyers ask. The examples below are dated, come from Google AI Overviews, Google AI Mode, ChatGPT and Perplexity, and link to the full case studies, so you can check the method behind each number.</p>
+     <p className="aeo-answer">Nakama Growth measures results by how often AI answers name a client’s brand on the questions its buyers ask. The dated examples below come from full Nakama Growth programs across Google AI Overviews, Google AI Mode, ChatGPT and Perplexity, and each links to its case study, so you can check the method behind each number.</p>
      <div className="aeo-results">
       {proofCards.filter(card => card.client !== synup || synupStudy).map(card => (
        <article className="aeo-result" key={card.client.name}>
@@ -271,7 +270,7 @@ export default function AeoServices() {
         </div>
         <p className="aeo-result-seg">{card.segment}</p>
         <p className="aeo-result-detail">{card.text}</p>
-        <Link className="aeo-scent" href={card.href}>Read the case study →</Link>
+        <Link className="aeo-scent" href={card.href}>Read the case study<span className="aeo-sr"> for {card.client.name}</span> →</Link>
        </article>
       ))}
      </div>
@@ -345,7 +344,7 @@ export default function AeoServices() {
     <div className="aeo-wrap">
      <p className="aeo-idx">04 · The problem</p>
      <h2>Why does AI quote someone else’s page instead of yours?</h2>
-     <p className="aeo-answer">AI tools quote the page that answers a buyer’s question most directly. When your answer is buried, missing or vague, they pick a page that states it plainly, often a competitor’s. Three gaps cause most of it.</p>
+     <p className="aeo-answer">AI tools quote the page that answers a buyer’s question most directly. When your answer is buried in a help doc, missing or vague, they pick a page that states it plainly, often a competitor’s. The three gaps below are the common ones, and each one is fixed on your own pages, not off site.</p>
      <div className="aeo-cards">
       {problems.map(p => (
        <article className="aeo-card" key={p.n}>
@@ -379,7 +378,7 @@ export default function AeoServices() {
        </tbody>
       </table>
      </div>
-     <p className="aeo-body aeo-after">For the full split, read <Link href="/journal/aeo-vs-seo-vs-geo">AEO vs SEO vs GEO</Link>. Some agencies sell this work as AI search optimization services; at Nakama Growth, AEO means the work on your own pages.</p>
+     <p className="aeo-body aeo-after">For the full split, read <Link href="/journal/aeo-vs-seo-vs-geo">AEO vs SEO vs GEO</Link>. Some agencies sell both under the name AI search optimization services; at Nakama Growth, AEO is the work on your own pages and GEO is the work off them.</p>
     </div>
    </section>
 
@@ -387,7 +386,7 @@ export default function AeoServices() {
     <div className="aeo-wrap">
      <p className="aeo-idx">06 · Engines</p>
      <h2>Which AI engines and answer surfaces do you cover?</h2>
-     <p className="aeo-answer">Our tracking covers ChatGPT, Perplexity, Gemini, Google AI Overviews and Google AI Mode. Each engine picks sources differently, so we check your answer pages against each one. Microsoft Copilot answers from Bing, so we also check that Bing can crawl and read those pages. We never promise a citation count.</p>
+     <p className="aeo-answer">Nakama Growth tracks ChatGPT, Perplexity, Gemini, Google AI Overviews and Google AI Mode. Each engine picks sources differently, so we check your answer pages against each one. Microsoft Copilot answers from Bing, so we also check that Bing can crawl and read those pages. We never promise a citation count.</p>
     </div>
    </section>
 
@@ -395,7 +394,7 @@ export default function AeoServices() {
     <div className="aeo-wrap">
      <p className="aeo-idx">07 · Process</p>
      <h2>How does an AEO engagement work?</h2>
-     <p className="aeo-answer">An AEO engagement with Nakama Growth runs in four steps: discovery, answer map, build and measure. Each step ends with something you can check, and your team reviews the work before anything goes live.</p>
+     <p className="aeo-answer">An AEO engagement with Nakama Growth runs in four steps: discovery, answer map, build and measure. Each step ends with something you can check, and your team reviews the work before anything goes live. After each coverage report, we pick the next set of buyer questions together and the cycle repeats.</p>
      <div className="aeo-steps">
       {steps.map(s => (
        <div className="aeo-step" key={s.n}>
