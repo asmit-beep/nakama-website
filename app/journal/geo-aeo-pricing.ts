@@ -13,7 +13,7 @@ import {journalCta} from './cta';
  */
 export const GEO_AEO_PRICING_PUBLISHED_AT = '2026-11-02T09:00:00+05:30';
 export const PUBLISHED_AT = GEO_AEO_PRICING_PUBLISHED_AT;
-const MODIFIED_AT = '2026-11-11T03:10:00+05:30';
+const MODIFIED_AT = '2026-12-17T20:44:00+05:30';
 const PREVIEW = false;
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];

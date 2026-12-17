@@ -13,7 +13,7 @@ import {journalCta, QUOTE_URL} from './cta';
  */
 export const BEST_AEO_AGENCIES_INDIA_PUBLISHED_AT = '2026-10-28T09:00:00+05:30';
 const PUBLISHED_AT = BEST_AEO_AGENCIES_INDIA_PUBLISHED_AT;
-const MODIFIED_AT = '2026-11-04T21:05:00+05:30';
+const MODIFIED_AT = '2026-12-17T20:44:00+05:30';
 const PREVIEW = false;
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
