@@ -339,16 +339,6 @@ main.aeo-page summary:after{
 main.aeo-page details[open] summary:after{transform:rotate(45deg)}
 main.aeo-page details p{color:var(--aeo-mut);padding:0 40px 22px 0;font-size:16px;line-height:1.6}
 
-.aeo-wl-s{padding:56px 0}
-.aeo-wl{
- display:flex;justify-content:space-between;align-items:center;gap:18px;
- padding:24px 30px;
- border:1px dashed var(--aeo-hl2);
- border-radius:16px;
- color:var(--aeo-mut);
-}
-.aeo-wl a{color:var(--aeo-ink);font-weight:600;white-space:nowrap}
-.aeo-wl a:hover{color:#fff}
 
 .aeo-cta{
  position:relative;z-index:1;
@@ -398,7 +388,6 @@ main.aeo-page details p{color:var(--aeo-mut);padding:0 40px 22px 0;font-size:16p
  .aeo-proof-cell{height:136px}
  .aeo-proof-cell:nth-child(odd){border-left:0}
  .aeo-proof-cell:nth-child(n+3){border-top:1px solid var(--aeo-hl)}
- .aeo-wl{flex-direction:column;align-items:flex-start}
  .aeo-cta{padding:72px 0}
  .aeo-card:hover,.aeo-mod:hover{transform:none}
 }
@@ -455,8 +444,6 @@ main.aeo-page a.aeo-btn-primary,
 main.aeo-page a.aeo-btn-primary:hover{color:#140c06}
 main.aeo-page a.aeo-scent{color:var(--aeo-ink)}
 main.aeo-page a.aeo-scent:hover{color:#fff}
-main.aeo-page .aeo-wl a{color:var(--aeo-ink)}
-main.aeo-page .aeo-wl a:hover{color:#fff}
 main.aeo-page button.aeo-btn-ghost{color:var(--aeo-ink)}
 main.aeo-page button.aeo-btn-ghost:hover{color:#fff}
 

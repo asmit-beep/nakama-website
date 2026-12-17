@@ -6,6 +6,7 @@ import {Shell} from '../../site';
 import {BookCallButton} from '@/components/booking/BookCall';
 import {getAuthor, authorPath, jobTitleText} from '@/lib/authors';
 import {registeredDate} from '@/lib/lastmod';
+import {WhiteLabelBand} from '../WhiteLabelBand';
 import './aeo.css';
 import {PREVIEW as SYNUP_PREVIEW} from '@/app/work/synup/copy';
 
@@ -485,14 +486,7 @@ export default function AeoServices() {
     </div>
    </section>
 
-   <section className="aeo-s aeo-wl-s">
-    <div className="aeo-wrap">
-     <div className="aeo-wl">
-      <span>Agency? We also deliver AEO under your brand.</span>
-      <Link href="/white-label">White-label →</Link>
-     </div>
-    </div>
-   </section>
+   <WhiteLabelBand page="aeo" />
 
    <section className="aeo-cta" aria-label="Next step">
     <div className="aeo-wrap">
