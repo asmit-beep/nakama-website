@@ -331,7 +331,7 @@ ${h2('How do you choose between in-house and agency GEO?')}
 <p>To choose between in-house and agency generative engine optimization (GEO), answer five questions: who owns AI visibility today, where the gap is, how fast you need visible work, which skills you can actually hire and who will measure each engine. If three or more answers point the same way, that is your model.</p>
 <ol>
 <li><strong>Who owns AI visibility today?</strong> If the answer is nobody, lean agency or hybrid. A named owner with time points to in-house or hybrid.</li>
-<li><strong>Where is the gap?</strong> Start with a <a href="https://www.nakama.in/journal/geo-audit">GEO audit</a>. If you are missing mostly off-site, lean agency. If your own pages are the weak point, in-house can often fix them.</li>
+<li><strong>Where is the gap?</strong> Start with a <a href="https://www.nakama.in/journal/geo-audit">GEO audit</a>. If you are missing mostly off-site, lean agency. If your own pages are the weak point, in-house can often fix them, and that page-level work is what <a href="https://www.nakama.in/services/aeo">answer engine optimization services</a> cover.</li>
 <li><strong>How fast do you need visible work?</strong> This quarter points to an agency. Next year allows in-house.</li>
 <li><strong>Which skills can you actually hire?</strong> Be specific. Content is easier to hire than digital PR relationships or community credibility.</li>
 <li><strong>Who will measure, by engine?</strong> If the answer is "the tool", you still need someone to read it and act.</li>
