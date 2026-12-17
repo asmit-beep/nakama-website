@@ -134,7 +134,7 @@ function Rich({text}: {text: string}) {
 }
 
 const yash = getAuthor('yash-kumar')!;
-/** Page-local bio for this page. Name, title, photo and profile link still come from getAuthor('yash-kumar'); lib/authors.ts is not edited. */
+/** Page-local bio for this page (C2 wording). One constant, easy to swap. Name, title, photo and profile link still come from getAuthor('yash-kumar'); lib/authors.ts is not edited. */
 const EXPERT_BIO = 'Yash Kumar is Co-founder and CEO of Nakama Growth, which is based in Delhi, India and helps SaaS, tech and AI companies get named and cited when buyers ask ChatGPT, Perplexity, Gemini and Google AI Overviews what to choose. He leads Nakama Growth’s AEO and GEO work, from answer-first pages on clients’ own sites to mentions on the sources those tools read.';
 
 /** WebPage, Service, BreadcrumbList and FAQPage. No offers, prices or reviews. datePublished is the route's first commit (26 Oct 2026). */
