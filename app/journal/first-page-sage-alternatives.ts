@@ -46,7 +46,7 @@ const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 const FAQS: {q: string; a: string}[] = [
  {
   q: "Who are the main First Page Sage competitors?",
-  a: "The main First Page Sage competitors we checked on 19 Nov 2026 are Nakama Growth, Omniscient Digital, Siege Media, OutreachBloom, iPullRank, Directive, Rock The Rankings, Skale and Embarque. All sell SEO, GEO or AEO services. Petra Labs also competes at the top of the market, with software plus an in house team.",
+  a: "The main First Page Sage competitors we compared are Nakama Growth, Omniscient Digital, Siege Media, OutreachBloom, iPullRank, Directive, Rock The Rankings, Skale and Embarque. All sell SEO, GEO or AEO services. Petra Labs also competes at the top of the market, with software plus an in house team.",
  },
  {
   q: "Which agencies like First Page Sage publish their prices?",
@@ -359,8 +359,8 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <p>Siege Media's homepage title is "Full-Service GEO Agency for Brands", and it lists GEO consulting, SEO consulting, content, digital PR, affiliate and Reddit work (<a href="https://www.siegemedia.com/" rel="noopener" target="_blank">homepage</a>). Its <a href="https://www.siegemedia.com/services/saas-geo-agency" rel="noopener" target="_blank">SaaS GEO page</a> names Zendesk and Zapier as clients and says it has 50+ marketers in house. Its <a href="https://www.siegemedia.com/services/content-marketing" rel="noopener" target="_blank">content marketing page</a> says "Our minimums for content marketing are currently $8,000 per month" and that it asks for a 12-month contract with a 30 day out clause.</p>
 <p><strong>Versus First Page Sage:</strong> a better fit if your gap is earned coverage and content volume, not thought leadership alone. It asks for a 12 month contract, where First Page Sage states month to month terms.</p>
 <p><strong>Weakness:</strong> its headline proof is "over $148,646,000 in yearly client traffic value", a figure Siege calculates, and the Zendesk case reports "98% LLM visibility" without stating the prompts or engines.</p>
-<h3 id="outreachbloom"><a href="https://outreachbloom.com/" rel="noopener" target="_blank">OutreachBloom</a></h3>
-<p>OutreachBloom is a done-for-you B2B growth agency in Lacey, Washington. It runs AI SEO alongside cold email, LinkedIn and Reddit outreach, aiming to get B2B brands cited in ChatGPT, Perplexity and Google’s AI Overviews.</p>
+<h3 id="outreachbloom">OutreachBloom</h3>
+<p><a href="https://outreachbloom.com/" rel="noopener" target="_blank">OutreachBloom</a> is a done-for-you B2B growth agency in Lacey, Washington. It runs AI SEO alongside cold email, LinkedIn and Reddit outreach, aiming to get B2B brands cited in ChatGPT, Perplexity and Google’s AI Overviews. Its <a href="https://outreachbloom.com/pricing" rel="noopener" target="_blank">pricing page</a> lists AISEO at $4,900 a month on month-to-month terms.</p>
 <p><strong>Versus First Page Sage:</strong> First Page Sage is an SEO and content agency. OutreachBloom pairs AI search visibility with managed outbound, so one team covers both inbound and outbound pipeline.</p>
 <p><strong>Weakness:</strong> OutreachBloom only works with B2B companies, so it isn’t a fit for consumer brands.</p>
 <h3 id="ipullrank">iPullRank</h3>
@@ -554,7 +554,7 @@ export const firstPageSageAlternativesArticle: Article = {
    "Versus First Page Sage: a better fit if your gap is earned coverage and content volume, not thought leadership alone. It asks for a 12 month contract, where First Page Sage states month to month terms.",
    "Weakness: its headline proof is \"over $148,646,000 in yearly client traffic value\", a figure Siege calculates, and the Zendesk case reports \"98% LLM visibility\" without stating the prompts or engines.",
    "OutreachBloom",
-   "OutreachBloom is a done-for-you B2B growth agency in Lacey, Washington. It runs AI SEO alongside cold email, LinkedIn and Reddit outreach, aiming to get B2B brands cited in ChatGPT, Perplexity and Google’s AI Overviews.",
+   "OutreachBloom is a done-for-you B2B growth agency in Lacey, Washington. It runs AI SEO alongside cold email, LinkedIn and Reddit outreach, aiming to get B2B brands cited in ChatGPT, Perplexity and Google’s AI Overviews. Its pricing page lists AISEO at $4,900 a month on month-to-month terms.",
    "Versus First Page Sage: First Page Sage is an SEO and content agency. OutreachBloom pairs AI search visibility with managed outbound, so one team covers both inbound and outbound pipeline.",
    "Weakness: OutreachBloom only works with B2B companies, so it isn’t a fit for consumer brands.",
    "iPullRank",
