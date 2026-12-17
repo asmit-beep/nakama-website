@@ -423,8 +423,8 @@ export default function AeoServices() {
    <section className="aeo-s aeo-s-alt" id="india">
     <div className="aeo-wrap">
      <p className="aeo-idx">09 · India and worldwide</p>
-     <h2>Do you offer AEO services in India?</h2>
-     <p className="aeo-answer">Yes. Nakama Growth offers AEO services in India for SaaS, tech and AI companies from our base in Delhi, India, and works with teams worldwide. In every market we map the buyer questions, answer them on your own pages, and report what shipped. For a ranked view, read our guide to the <Link href="/journal/best-aeo-agencies-india">best AEO agencies in India</Link>.</p>
+     <h2>Do you offer answer engine optimization (AEO) services in India?</h2>
+     <p className="aeo-answer">Yes. Nakama Growth offers answer engine optimization (AEO) services to SaaS, tech and AI companies across India from our base in Delhi, India, and works with teams worldwide. In every market we map the buyer questions, answer them on your own pages, and report what shipped. For a ranked view, read our guide to the <Link href="/journal/best-aeo-agencies-india">best AEO agencies in India</Link>.</p>
     </div>
    </section>
 
