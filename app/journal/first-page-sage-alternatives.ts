@@ -14,7 +14,7 @@ import {journalCta} from './cta';
  */
 export const FIRST_PAGE_SAGE_ALTERNATIVES_PUBLISHED_AT = '2026-11-19T06:08:00+05:30';
 const PUBLISHED_AT = FIRST_PAGE_SAGE_ALTERNATIVES_PUBLISHED_AT;
-const MODIFIED_AT = '2026-11-19T06:08:00+05:30';
+const MODIFIED_AT = '2026-12-18T01:30:00+05:30';
 const PREVIEW = false;
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
@@ -26,12 +26,12 @@ const SLUG = 'first-page-sage-alternatives';
 const CANONICAL = `https://www.nakama.in/journal/${SLUG}`;
 const IMG = `${CANONICAL}`;
 const H1 = 'First Page Sage alternatives (2026): SEO and GEO agencies compared';
-const META_TITLE = 'First Page Sage Alternatives (2026): 8 GEO Agencies Compared';
+const META_TITLE = 'First Page Sage Alternatives (2026): 9 GEO Agencies Compared';
 const CRUMB_NAME = 'First Page Sage Alternatives (2026)';
-const DESCRIPTION = 'Compare 8 First Page Sage alternatives and competitors on price, terms and proof. SEO, GEO and AEO agencies with one weakness each. Checked 19 Nov 2026.';
+const DESCRIPTION = 'Compare 9 First Page Sage alternatives and competitors on price, terms and proof. SEO, GEO and AEO agencies with one weakness each. Checked 19 Nov 2026.';
 const KEYWORDS = 'first page sage alternatives, first page sage competitors, agencies like first page sage, first page sage vs petra labs, first page sage pricing, first page sage reviews';
-const HERO_ALT = 'First Page Sage alternatives 2026: eight SEO and GEO agencies compared on price, terms and proof';
-const TABLE_ALT = 'Table comparing First Page Sage with eight alternatives by best fit, published price, stated term and main weakness, checked 19 Nov 2026';
+const HERO_ALT = 'First Page Sage alternatives 2026: nine SEO and GEO agencies compared on price, terms and proof';
+const TABLE_ALT = 'Table comparing First Page Sage with nine alternatives by best fit, published price, stated term and main weakness, checked 19 Nov 2026 (OutreachBloom 18 Dec 2026)';
 const STAY_ALT = 'When to stay with First Page Sage and when to switch to an alternative';
 const OG_ALT = HERO_ALT;
 const HERO_URL = `${CANONICAL}/first-page-sage-alternatives-hero.png`;
@@ -46,15 +46,15 @@ const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 const FAQS: {q: string; a: string}[] = [
  {
   q: "Who are the main First Page Sage competitors?",
-  a: "The main First Page Sage competitors we checked on 19 Nov 2026 are Nakama Growth, Omniscient Digital, Siege Media, iPullRank, Directive, Rock The Rankings, Skale and Embarque. All sell SEO, GEO or AEO services. Petra Labs also competes at the top of the market, with software plus an in house team.",
+  a: "The main First Page Sage competitors we checked on 19 Nov 2026 are Nakama Growth, Omniscient Digital, Siege Media, OutreachBloom, iPullRank, Directive, Rock The Rankings, Skale and Embarque. All sell SEO, GEO or AEO services. Petra Labs also competes at the top of the market, with software plus an in house team.",
  },
  {
   q: "Which agencies like First Page Sage publish their prices?",
-  a: "On 19 Nov 2026, Embarque (from $2,500 a month), Rock The Rankings (from $5,500 a month at its 90 day rate), Siege Media ($8,000 a month content minimum), Omniscient Digital (full service from $120,000 a year) and iPullRank (from $30K) published prices on their own sites. Nakama Growth, Directive and Skale did not.",
+  a: "On 19 Nov 2026, Embarque (from $2,500 a month), Rock The Rankings (from $5,500 a month at its 90 day rate), Siege Media ($8,000 a month content minimum), OutreachBloom (AISEO $4,900 a month, checked 18 Dec 2026), Omniscient Digital (full service from $120,000 a year) and iPullRank (from $30K) published prices on their own sites. Nakama Growth, Directive and Skale did not.",
  },
  {
   q: "What are the best First Page Sage alternatives?",
-  a: "It depends on why you are leaving. Nakama Growth suits GEO plus content and editorial. Embarque and Rock The Rankings publish lower entry prices. iPullRank and Directive suit enterprise programs. Omniscient Digital suits research led B2B content, Siege Media content and PR volume, and Skale SaaS and tech only. Each has a weakness, listed above.",
+  a: "It depends on why you are leaving. Nakama Growth suits GEO plus content and editorial. Embarque and Rock The Rankings publish lower entry prices. iPullRank and Directive suit enterprise programs. Omniscient Digital suits research led B2B content, Siege Media content and PR volume, OutreachBloom AI visibility paired with B2B outbound, and Skale SaaS and tech only. Each has a weakness, listed above.",
  },
  {
   q: "Which agency is a good alternative to First Page Sage for GEO?",
@@ -170,7 +170,7 @@ const articleLd = {
    "@id": `${CANONICAL}#itemlist`,
    "name": "First Page Sage alternatives (2026)",
    "itemListOrder": "https://schema.org/ItemListUnordered",
-   "numberOfItems": 8,
+   "numberOfItems": 9,
    "isPartOf": {"@id": `${CANONICAL}#webpage`},
    "itemListElement": [
    {
@@ -207,6 +207,17 @@ const articleLd = {
    {
       "@type": "ListItem",
       "position": 4,
+      "name": "OutreachBloom",
+      "url": `${CANONICAL}#outreachbloom`,
+      "item": {
+         "@type": "Organization",
+         "name": "OutreachBloom",
+         "url": "https://outreachbloom.com/"
+      }
+   },
+   {
+      "@type": "ListItem",
+      "position": 5,
       "name": "iPullRank",
       "url": `${CANONICAL}#ipullrank`,
       "item": {
@@ -217,7 +228,7 @@ const articleLd = {
    },
    {
       "@type": "ListItem",
-      "position": 5,
+      "position": 6,
       "name": "Directive",
       "url": `${CANONICAL}#directive`,
       "item": {
@@ -228,7 +239,7 @@ const articleLd = {
    },
    {
       "@type": "ListItem",
-      "position": 6,
+      "position": 7,
       "name": "Rock The Rankings",
       "url": `${CANONICAL}#rock-the-rankings`,
       "item": {
@@ -239,7 +250,7 @@ const articleLd = {
    },
    {
       "@type": "ListItem",
-      "position": 7,
+      "position": 8,
       "name": "Skale",
       "url": `${CANONICAL}#skale`,
       "item": {
@@ -250,7 +261,7 @@ const articleLd = {
    },
    {
       "@type": "ListItem",
-      "position": 8,
+      "position": 9,
       "name": "Embarque",
       "url": `${CANONICAL}#embarque`,
       "item": {
@@ -291,13 +302,13 @@ const ctaBand = journalCta({
 
 const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol style="list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;padding:0;margin:0 0 1.25rem;font-size:.9rem"><li><a href="https://www.nakama.in/">Home</a></li><li aria-hidden="true">/</li><li><a href="https://www.nakama.in/resources">Resources</a></li><li aria-hidden="true">/</li><li aria-current="page">First Page Sage Alternatives (2026)</li></ol></nav>
 <h1 id="${slug(H1)}" style="${H1_STYLE}">${H1}</h1>
-<p>Updated ${modifiedDate} · Services, prices and terms checked on each agency's own website on 19 Nov 2026.</p>
+<p>Updated ${modifiedDate} · Services, prices and terms checked on each agency's own website on 19 Nov 2026 (OutreachBloom on 18 Dec 2026).</p>
 <p>By <a href="https://www.nakama.in/authors/yash-kumar" rel="author">Yash Kumar</a>, Co-founder and CEO, Nakama Growth</p>
 <figure><picture><source srcset="/journal/first-page-sage-alternatives/first-page-sage-alternatives-hero.webp" type="image/webp"><img src="/journal/first-page-sage-alternatives/first-page-sage-alternatives-hero.png" alt="${HERO_ALT}" width="1600" height="900" fetchpriority="high" decoding="async"></picture></figure>
-<blockquote><p><strong>Quick answer.</strong> The main First Page Sage alternatives and competitors in 2026 are Nakama Growth, Omniscient Digital, Siege Media, iPullRank, Directive, Rock The Rankings, Skale and Embarque. First Page Sage publishes a range of $6,000 to $12,000 a month on month to month terms (<a href="https://firstpagesage.com/seo-blog/geo-aeo-pricing-statistics/" rel="noopener" target="_blank">its October 2026 pricing report</a>). Of the eight, Embarque, Rock The Rankings, Siege Media, Omniscient Digital and iPullRank publish prices on their own sites.</p></blockquote>
+<blockquote><p><strong>Quick answer.</strong> The main First Page Sage alternatives and competitors in 2026 are Nakama Growth, Omniscient Digital, Siege Media, OutreachBloom, iPullRank, Directive, Rock The Rankings, Skale and Embarque. First Page Sage publishes a range of $6,000 to $12,000 a month on month to month terms (<a href="https://firstpagesage.com/seo-blog/geo-aeo-pricing-statistics/" rel="noopener" target="_blank">its October 2026 pricing report</a>). Of the nine, Embarque, OutreachBloom, Rock The Rankings, Siege Media, Omniscient Digital and iPullRank publish prices on their own sites.</p></blockquote>
 <h2 id="what-are-the-main-first-page-sage-alternatives-in-2026">What are the main First Page Sage alternatives in 2026?</h2>
-<p>The best alternatives to First Page Sage for GEO services depend on why you leave. For GEO plus content and editorial: Nakama Growth. For a lower published entry price: Embarque or Rock The Rankings. For enterprise scale: iPullRank or Directive. For research led B2B content: Omniscient Digital. For content and PR volume: Siege Media. For SaaS and tech only: Skale.</p>
-<p>All eight sell SEO, GEO or AEO work, so they are true First Page Sage competitors, not tools. We compared agencies like First Page Sage on the things a buyer can check before a call: published price, stated term, proof you can verify and fit. For a wider list that is not tied to First Page Sage, see the <a href="https://www.nakama.in/journal/best-aeo-agencies">best AEO agencies</a>. Buying in India instead? See our <a href="https://www.nakama.in/journal/best-aeo-agencies-india">AEO agency in India comparison</a>.</p>
+<p>The best alternatives to First Page Sage for GEO services depend on why you leave. For GEO plus content and editorial: Nakama Growth. For a lower published entry price: Embarque or Rock The Rankings. For enterprise scale: iPullRank or Directive. For research led B2B content: Omniscient Digital. For content and PR volume: Siege Media. For AI search visibility paired with B2B outbound: OutreachBloom. For SaaS and tech only: Skale.</p>
+<p>All nine sell SEO, GEO or AEO work, so they are true First Page Sage competitors, not tools. We compared agencies like First Page Sage on the things a buyer can check before a call: published price, stated term, proof you can verify and fit. For a wider list that is not tied to First Page Sage, see the <a href="https://www.nakama.in/journal/best-aeo-agencies">best AEO agencies</a>. Buying in India instead? See our <a href="https://www.nakama.in/journal/best-aeo-agencies-india">AEO agency in India comparison</a>.</p>
 <p>Every entry has a weakness, taken from the agency's own site.</p>
 <nav class="toc" aria-labelledby="toc-h"><p class="toc-head" id="toc-h">On this page <span>12 sections</span></p><ol><li><a href="#what-are-the-main-first-page-sage-alternatives-in-2026">What are the main First Page Sage alternatives in 2026?</a></li><li><a href="#what-does-first-page-sage-offer-and-what-does-it-cost">What does First Page Sage offer, and what does it cost?</a></li><li><a href="#is-first-page-sage-worth-it-what-do-reviews-say">Is First Page Sage worth it? What do reviews say?</a></li><li><a href="#why-do-teams-look-for-first-page-sage-alternatives">Why do teams look for First Page Sage alternatives?</a></li><li><a href="#how-did-we-compare-these-agencies">How did we compare these agencies?</a></li><li><a href="#first-page-sage-alternatives-compared">First Page Sage alternatives compared</a></li><li><a href="#what-is-each-first-page-sage-alternative-good-at-and-where-does-it-fall-short">What is each First Page Sage alternative good at, and where does it fall short?</a></li><li><a href="#first-page-sage-vs-petra-labs-which-should-you-choose">First Page Sage vs Petra Labs: which should you choose?</a></li><li><a href="#should-you-stay-with-first-page-sage">Should you stay with First Page Sage?</a></li><li><a href="#how-do-you-check-a-first-page-sage-alternative-before-you-sign">How do you check a First Page Sage alternative before you sign?</a></li><li><a href="#do-you-need-an-agency-a-consultant-or-a-tool">Do you need an agency, a consultant or a tool?</a></li><li><a href="#frequently-asked-questions-about-first-page-sage-alternatives">Frequently asked questions about First Page Sage alternatives</a></li></ol></nav>
 <h2 id="what-does-first-page-sage-offer-and-what-does-it-cost">What does First Page Sage offer, and what does it cost?</h2>
@@ -331,11 +342,11 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <p><strong>How we handle missing data.</strong> A price appears only if the agency publishes it. Otherwise the cell says "Not published on the pages we checked". We do not use third party price estimates. Client counts and results are the agency's own reports unless we say otherwise. Every entry has one weakness, taken from the agency's own pages.</p>
 <p>For a step by step buying process, see <a href="https://www.nakama.in/journal/how-to-hire-an-aeo-agency">how to hire an AEO agency</a>.</p>
 <h2 id="first-page-sage-alternatives-compared">First Page Sage alternatives compared</h2>
-<p>The table compares the eight First Page Sage alternatives on what each publishes on its own site, checked 19 Nov 2026. First Page Sage is the baseline row and is not counted. Published prices are monthly unless marked otherwise. Every row carries one weakness.</p>
+<p>The table compares the nine First Page Sage alternatives on what each publishes on its own site, checked 19 Nov 2026 (OutreachBloom 18 Dec 2026). First Page Sage is the baseline row and is not counted. Published prices are monthly unless marked otherwise. Every row carries one weakness.</p>
 <figure><picture><source srcset="/journal/first-page-sage-alternatives/first-page-sage-alternatives-table.webp" type="image/webp"><img src="/journal/first-page-sage-alternatives/first-page-sage-alternatives-table.png" alt="${TABLE_ALT}" width="1600" height="1512" loading="lazy" decoding="async"></picture></figure>
-<div class="article-table"><table><caption style="caption-side:top;text-align:left;color:#8e8a84;font-size:13px;line-height:1.5;padding:0 0 10px">Checked on each agency's own site, 19 Nov 2026. Prices in USD, monthly unless noted.</caption><thead><tr><th scope="col">Agency</th><th scope="col">Best for</th><th scope="col">Published price (own site)</th><th scope="col">Stated term</th><th scope="col">Main weakness</th><th scope="col">Source</th></tr></thead><tbody><tr><th scope="row">First Page Sage (baseline)</th><td>Thought leadership content, month to month</td><td>$6,000 to $12,000 a month</td><td>Month to month</td><td>AI case studies mostly unnamed</td><td><a href="https://firstpagesage.com/seo-blog/geo-aeo-pricing-statistics/" rel="noopener" target="_blank">pricing report</a></td></tr><tr><th scope="row">Nakama Growth</th><td>GEO plus content and editorial, with off site placements</td><td>Not published (one plan, custom quote)</td><td>3 month minimum</td><td>Short public track record; Work page shows no performance metrics</td><td><a href="https://www.nakama.in/pricing">pricing</a></td></tr><tr><th scope="row">Omniscient Digital</th><td>Research led B2B software content and AEO</td><td>Full service from $120,000 a year</td><td>Not published on the pages we checked</td><td>High floor, aimed at teams past the pilot stage</td><td><a href="https://beomniscient.com/services/answer-engine-optimization/" rel="noopener" target="_blank">AEO page</a></td></tr><tr><th scope="row">Siege Media</th><td>Content, digital PR and affiliate at volume</td><td>Content marketing minimum $8,000 a month</td><td>12 month contract with a 30 day out clause</td><td>Headline proof is traffic value it calculates</td><td><a href="https://www.siegemedia.com/services/content-marketing" rel="noopener" target="_blank">content marketing page</a></td></tr><tr><th scope="row">iPullRank</th><td>Enterprise and mid market AI search programs</td><td>$30K to $150K (Emerging) up to $500K+ (Elite), period not stated</td><td>Not stated on the page</td><td>Entry range is high for a first test</td><td><a href="https://ipullrank.com/ai-search" rel="noopener" target="_blank">AI search page</a></td></tr><tr><th scope="row">Directive</th><td>B2B teams that want GEO, paid media and RevOps in one shop</td><td>Not published on the pages we checked</td><td>Not published on the pages we checked</td><td>GEO is one division of a broad paid and RevOps agency</td><td><a href="https://directiveconsulting.com/services/generative-engine-optimization-agency/" rel="noopener" target="_blank">GEO page</a></td></tr><tr><th scope="row">Rock The Rankings</th><td>B2B SaaS and tech, founder led strategy, monthly option</td><td>From $5,500 (Strategy), $8,650 (Done-for-You), $15,000 (Authority) at 90 day rates</td><td>Monthly, 90 day or 12 month</td><td>B2B SaaS and tech only ("100% B2B SaaS &amp; TECH focus")</td><td><a href="https://www.rocktherankings.com/pricing" rel="noopener" target="_blank">pricing</a></td></tr><tr><th scope="row">Skale</th><td>SaaS and tech, GEO and SEO run as one system</td><td>Not published on the pages we checked</td><td>Not published on the pages we checked</td><td>SaaS and tech only</td><td><a href="https://skale.so/" rel="noopener" target="_blank">homepage</a></td></tr><tr><th scope="row">Embarque</th><td>Lower entry price with an approximate monthly page count</td><td>From $2,500 (Starter), $4,995 (Engine), $9,500+ (Managed)</td><td>3 month minimum, paid upfront</td><td>No link building or PR in base plans</td><td><a href="https://www.embarque.io/" rel="noopener" target="_blank">homepage pricing</a></td></tr></tbody></table></div>
+<div class="article-table"><table><caption style="caption-side:top;text-align:left;color:#8e8a84;font-size:13px;line-height:1.5;padding:0 0 10px">Checked on each agency's own site, 19 Nov 2026 (OutreachBloom 18 Dec 2026). Prices in USD, monthly unless noted.</caption><thead><tr><th scope="col">Agency</th><th scope="col">Best for</th><th scope="col">Published price (own site)</th><th scope="col">Stated term</th><th scope="col">Main weakness</th><th scope="col">Source</th></tr></thead><tbody><tr><th scope="row">First Page Sage (baseline)</th><td>Thought leadership content, month to month</td><td>$6,000 to $12,000 a month</td><td>Month to month</td><td>AI case studies mostly unnamed</td><td><a href="https://firstpagesage.com/seo-blog/geo-aeo-pricing-statistics/" rel="noopener" target="_blank">pricing report</a></td></tr><tr><th scope="row">Nakama Growth</th><td>GEO plus content and editorial, with off site placements</td><td>Not published (one plan, custom quote)</td><td>3 month minimum</td><td>Short public track record; Work page shows no performance metrics</td><td><a href="https://www.nakama.in/pricing">pricing</a></td></tr><tr><th scope="row">Omniscient Digital</th><td>Research led B2B software content and AEO</td><td>Full service from $120,000 a year</td><td>Not published on the pages we checked</td><td>High floor, aimed at teams past the pilot stage</td><td><a href="https://beomniscient.com/services/answer-engine-optimization/" rel="noopener" target="_blank">AEO page</a></td></tr><tr><th scope="row">Siege Media</th><td>Content, digital PR and affiliate at volume</td><td>Content marketing minimum $8,000 a month</td><td>12 month contract with a 30 day out clause</td><td>Headline proof is traffic value it calculates</td><td><a href="https://www.siegemedia.com/services/content-marketing" rel="noopener" target="_blank">content marketing page</a></td></tr><tr><th scope="row">OutreachBloom</th><td>B2B teams pairing AI search visibility with managed outbound</td><td>AISEO $4,900 a month</td><td>Month to month</td><td>B2B only, not a fit for consumer brands</td><td><a href="https://outreachbloom.com/pricing" rel="noopener" target="_blank">pricing</a></td></tr><tr><th scope="row">iPullRank</th><td>Enterprise and mid market AI search programs</td><td>$30K to $150K (Emerging) up to $500K+ (Elite), period not stated</td><td>Not stated on the page</td><td>Entry range is high for a first test</td><td><a href="https://ipullrank.com/ai-search" rel="noopener" target="_blank">AI search page</a></td></tr><tr><th scope="row">Directive</th><td>B2B teams that want GEO, paid media and RevOps in one shop</td><td>Not published on the pages we checked</td><td>Not published on the pages we checked</td><td>GEO is one division of a broad paid and RevOps agency</td><td><a href="https://directiveconsulting.com/services/generative-engine-optimization-agency/" rel="noopener" target="_blank">GEO page</a></td></tr><tr><th scope="row">Rock The Rankings</th><td>B2B SaaS and tech, founder led strategy, monthly option</td><td>From $5,500 (Strategy), $8,650 (Done-for-You), $15,000 (Authority) at 90 day rates</td><td>Monthly, 90 day or 12 month</td><td>B2B SaaS and tech only ("100% B2B SaaS &amp; TECH focus")</td><td><a href="https://www.rocktherankings.com/pricing" rel="noopener" target="_blank">pricing</a></td></tr><tr><th scope="row">Skale</th><td>SaaS and tech, GEO and SEO run as one system</td><td>Not published on the pages we checked</td><td>Not published on the pages we checked</td><td>SaaS and tech only</td><td><a href="https://skale.so/" rel="noopener" target="_blank">homepage</a></td></tr><tr><th scope="row">Embarque</th><td>Lower entry price with an approximate monthly page count</td><td>From $2,500 (Starter), $4,995 (Engine), $9,500+ (Managed)</td><td>3 month minimum, paid upfront</td><td>No link building or PR in base plans</td><td><a href="https://www.embarque.io/" rel="noopener" target="_blank">homepage pricing</a></td></tr></tbody></table></div>
 <h2 id="what-is-each-first-page-sage-alternative-good-at-and-where-does-it-fall-short">What is each First Page Sage alternative good at, and where does it fall short?</h2>
-<p>Each entry below reads the agency's own pages from the point of view of a buyer comparing it with First Page Sage. Three of the eight do not publish a price on the pages we checked. The weakness in each entry comes from the agency's own site, not from a competitor's blog.</p>
+<p>Each entry below reads the agency's own pages from the point of view of a buyer comparing it with First Page Sage. Three of the nine do not publish a price on the pages we checked. The weakness in each entry comes from the agency's own site, not from a competitor's blog.</p>
 <h3 id="nakama-growth">Nakama Growth</h3>
 <p>Nakama Growth is an <a href="https://www.nakama.in/services/geo">India-based GEO agency</a> that pairs AI visibility work with content and editorial. Its <a href="https://www.nakama.in/services">services page</a> covers GEO, AEO, an AI visibility audit, Reddit and community, <a href="https://www.nakama.in/services/content">content and editorial</a>, YouTube and video, and digital PR. Content and editorial covers original articles, comparisons and buyer guides, including expert led articles on Medium, Substack and LinkedIn.</p>
 <p><strong>Versus First Page Sage:</strong> both write content, but Nakama pairs it with placements in the third party sources AI answers cite, and offers a <a href="https://www.nakama.in/services/ai-visibility-audit">free AI visibility check</a> (1 to 3 prompts, 2 engines, 3 runs) before any paid work. Its <a href="https://www.nakama.in/work">case studies</a> list five clients and the exact searches where the work surfaced, so a buyer can run them. Its <a href="https://www.nakama.in/services/aeo">AEO services</a> page explains how the answer engine work runs.</p>
@@ -348,6 +359,10 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <p>Siege Media's homepage title is "Full-Service GEO Agency for Brands", and it lists GEO consulting, SEO consulting, content, digital PR, affiliate and Reddit work (<a href="https://www.siegemedia.com/" rel="noopener" target="_blank">homepage</a>). Its <a href="https://www.siegemedia.com/services/saas-geo-agency" rel="noopener" target="_blank">SaaS GEO page</a> names Zendesk and Zapier as clients and says it has 50+ marketers in house. Its <a href="https://www.siegemedia.com/services/content-marketing" rel="noopener" target="_blank">content marketing page</a> says "Our minimums for content marketing are currently $8,000 per month" and that it asks for a 12-month contract with a 30 day out clause.</p>
 <p><strong>Versus First Page Sage:</strong> a better fit if your gap is earned coverage and content volume, not thought leadership alone. It asks for a 12 month contract, where First Page Sage states month to month terms.</p>
 <p><strong>Weakness:</strong> its headline proof is "over $148,646,000 in yearly client traffic value", a figure Siege calculates, and the Zendesk case reports "98% LLM visibility" without stating the prompts or engines.</p>
+<h3 id="outreachbloom"><a href="https://outreachbloom.com/" rel="noopener" target="_blank">OutreachBloom</a></h3>
+<p>OutreachBloom is a done-for-you B2B growth agency in Lacey, Washington. It runs AI SEO alongside cold email, LinkedIn and Reddit outreach, aiming to get B2B brands cited in ChatGPT, Perplexity and Google’s AI Overviews.</p>
+<p><strong>Versus First Page Sage:</strong> First Page Sage is an SEO and content agency. OutreachBloom pairs AI search visibility with managed outbound, so one team covers both inbound and outbound pipeline.</p>
+<p><strong>Weakness:</strong> OutreachBloom only works with B2B companies, so it isn’t a fit for consumer brands.</p>
 <h3 id="ipullrank">iPullRank</h3>
 <p>iPullRank calls itself a "Pioneering Enterprise and Mid-Market AI Search Agency" (<a href="https://ipullrank.com/" rel="noopener" target="_blank">homepage</a>) and sells AI search work under its Relevance Engineering practice. Its <a href="https://ipullrank.com/ai-search" rel="noopener" target="_blank">AI search page</a> publishes three investment ranges: $30K to $150K (Emerging), $150K to $500K (Growth) and $500K+ (Elite).</p>
 <p><strong>Versus First Page Sage:</strong> its published tiers run up to "Fortune 500s and enterprise organizations", where First Page Sage's own study names small and midsize businesses as its best fit.</p>
@@ -358,7 +373,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <p><strong>Weakness:</strong> GEO is one division inside a broad paid media and RevOps agency, and no GEO price or output is published on the pages we checked.</p>
 <h3 id="rock-the-rankings">Rock The Rankings</h3>
 <p>Rock The Rankings states a "100% B2B SaaS &amp; TECH focus" on its <a href="https://www.rocktherankings.com/" rel="noopener" target="_blank">homepage</a> and publishes its prices (<a href="https://www.rocktherankings.com/pricing" rel="noopener" target="_blank">pricing</a>). At its 90 day program rate, Strategy and Consulting starts at $5,500 a month, Done-for-You at $8,650 and Authority at $15,000. Monthly terms cost $500 to $1,000 a month more, depending on the plan, and the page says "No long-term lock-in".</p>
-<p><strong>Versus First Page Sage:</strong> the closest match on terms among the eight, since it also offers a monthly option, with a narrower SaaS focus and a $500 one hour "Power Hour" if you want an expert read before committing.</p>
+<p><strong>Versus First Page Sage:</strong> one of the closest matches on terms among the nine, since it also offers a monthly option, with a narrower SaaS focus and a $500 one hour "Power Hour" if you want an expert read before committing.</p>
 <p><strong>Weakness:</strong> its homepage "Not a fit" list rules out pre seed teams, B2C apps, DTC ecommerce, local services and enterprise consulting. Strategy is founder led, so ask who runs your account day to day.</p>
 <h3 id="skale">Skale</h3>
 <p>Skale describes "Organic Growth Engines For SaaS And Tech Brands" and says it runs "GEO and SEO as one system" (<a href="https://skale.so/" rel="noopener" target="_blank">homepage</a>). Its homepage shows a Clutch badge with 21 reviews.</p>
@@ -366,13 +381,13 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <p><strong>Weakness:</strong> its homepage says "SaaS and tech only", so other industries are out. No price is published on the pages we checked (its /pricing URL returned 404).</p>
 <h3 id="embarque">Embarque</h3>
 <p>Embarque's homepage title is "Agentic SEO and GEO Agency", and its pricing block is public (<a href="https://www.embarque.io/" rel="noopener" target="_blank">homepage</a>): Starter at $2,500 a month for around 15 pages, Engine at $4,995 for around 40 pages, and Managed from $9,500.</p>
-<p><strong>Versus First Page Sage:</strong> the lowest published entry price among the eight, with an approximate page count stated for each plan.</p>
+<p><strong>Versus First Page Sage:</strong> the lowest published entry price among the nine, with an approximate page count stated for each plan.</p>
 <p><strong>Weakness:</strong> every plan carries a "3-month minimum, paid upfront", and the page says "No link building or PR in the base plans". For AI answers that lean on third party sources, that work sits outside the base plans.</p>
 <h2 id="first-page-sage-vs-petra-labs-which-should-you-choose">First Page Sage vs Petra Labs: which should you choose?</h2>
 <p>Choose First Page Sage if you want content led SEO and GEO at $6,000 to $12,000 a month on month to month terms. Choose Petra Labs if you want proprietary software plus an in house execution team and can budget at its level: it says most clients pay $15,000 to $50,000 a month. Petra sells annual partnerships.</p>
 <p>Petra Labs describes itself as "a specialized provider of custom software and services to help your brand win AI search" (<a href="https://www.petralabs.com/intelligence/petra-labs-pricing" rel="noopener" target="_blank">pricing page</a>). Its own provider comparison lists two of its own weaknesses: "Premium pricing on an annual commitment" and "No self-serve tier".</p>
 <p>That same comparison says First Page Sage "does not operate a proprietary measurement platform" and that its engagements are "generally reported to run on 12-24 month commitments". That is a competitor's claim. It conflicts with First Page Sage's own month to month statement, so ask both firms for terms in writing.</p>
-<p>Petra Labs is not one of the eight in the table, because it is closer to a software and service hybrid than an agency like First Page Sage.</p>
+<p>Petra Labs is not one of the nine in the table, because it is closer to a software and service hybrid than an agency like First Page Sage.</p>
 ${cta1}
 <h2 id="should-you-stay-with-first-page-sage">Should you stay with First Page Sage?</h2>
 <p>Stay with First Page Sage if month to month terms matter most, you want long form thought leadership in your experts' voice, and your buyers are small or midsize businesses, which its own study names as its best fit. Switch if you need named proof, a narrow specialist, more off site work, or enterprise process.</p>
@@ -434,14 +449,14 @@ export const firstPageSageAlternativesArticle: Article = {
  {
   "heading": "Introduction",
   "paragraphs": [
-   "Quick answer. The main First Page Sage alternatives and competitors in 2026 are Nakama Growth, Omniscient Digital, Siege Media, iPullRank, Directive, Rock The Rankings, Skale and Embarque. First Page Sage publishes a range of $6,000 to $12,000 a month on month to month terms (its October 2026 pricing report). Of the eight, Embarque, Rock The Rankings, Siege Media, Omniscient Digital and iPullRank publish prices on their own sites."
+   "Quick answer. The main First Page Sage alternatives and competitors in 2026 are Nakama Growth, Omniscient Digital, Siege Media, OutreachBloom, iPullRank, Directive, Rock The Rankings, Skale and Embarque. First Page Sage publishes a range of $6,000 to $12,000 a month on month to month terms (its October 2026 pricing report). Of the nine, Embarque, OutreachBloom, Rock The Rankings, Siege Media, Omniscient Digital and iPullRank publish prices on their own sites."
   ]
  },
  {
   "heading": "What are the main First Page Sage alternatives in 2026?",
   "paragraphs": [
-   "The best alternatives to First Page Sage for GEO services depend on why you leave. For GEO plus content and editorial: Nakama Growth. For a lower published entry price: Embarque or Rock The Rankings. For enterprise scale: iPullRank or Directive. For research led B2B content: Omniscient Digital. For content and PR volume: Siege Media. For SaaS and tech only: Skale.",
-   "All eight sell SEO, GEO or AEO work, so they are true First Page Sage competitors, not tools. We compared agencies like First Page Sage on the things a buyer can check before a call: published price, stated term, proof you can verify and fit. For a wider list that is not tied to First Page Sage, see the best AEO agencies. Buying in India instead? See our AEO agency in India comparison.",
+   "The best alternatives to First Page Sage for GEO services depend on why you leave. For GEO plus content and editorial: Nakama Growth. For a lower published entry price: Embarque or Rock The Rankings. For enterprise scale: iPullRank or Directive. For research led B2B content: Omniscient Digital. For content and PR volume: Siege Media. For AI search visibility paired with B2B outbound: OutreachBloom. For SaaS and tech only: Skale.",
+   "All nine sell SEO, GEO or AEO work, so they are true First Page Sage competitors, not tools. We compared agencies like First Page Sage on the things a buyer can check before a call: published price, stated term, proof you can verify and fit. For a wider list that is not tied to First Page Sage, see the best AEO agencies. Buying in India instead? See our AEO agency in India comparison.",
    "Every entry has a weakness, taken from the agency's own site."
   ]
  },
@@ -508,12 +523,13 @@ export const firstPageSageAlternativesArticle: Article = {
  {
   "heading": "First Page Sage alternatives compared",
   "paragraphs": [
-   "The table compares the eight First Page Sage alternatives on what each publishes on its own site, checked 19 Nov 2026. First Page Sage is the baseline row and is not counted. Published prices are monthly unless marked otherwise. Every row carries one weakness.",
+   "The table compares the nine First Page Sage alternatives on what each publishes on its own site, checked 19 Nov 2026 (OutreachBloom 18 Dec 2026). First Page Sage is the baseline row and is not counted. Published prices are monthly unless marked otherwise. Every row carries one weakness.",
    "Agency | Best for | Published price (own site) | Stated term | Main weakness | Source",
    "First Page Sage (baseline) | Thought leadership content, month to month | $6,000 to $12,000 a month | Month to month | AI case studies mostly unnamed | pricing report",
    "Nakama Growth | GEO plus content and editorial, with off site placements | Not published (one plan, custom quote) | 3 month minimum | Short public track record; Work page shows no performance metrics | pricing",
    "Omniscient Digital | Research led B2B software content and AEO | Full service from $120,000 a year | Not published on the pages we checked | High floor, aimed at teams past the pilot stage | AEO page",
    "Siege Media | Content, digital PR and affiliate at volume | Content marketing minimum $8,000 a month | 12 month contract with a 30 day out clause | Headline proof is traffic value it calculates | content marketing page",
+   "OutreachBloom | B2B teams pairing AI search visibility with managed outbound | AISEO $4,900 a month | Month to month | B2B only, not a fit for consumer brands | pricing",
    "iPullRank | Enterprise and mid market AI search programs | $30K to $150K (Emerging) up to $500K+ (Elite), period not stated | Not stated on the page | Entry range is high for a first test | AI search page",
    "Directive | B2B teams that want GEO, paid media and RevOps in one shop | Not published on the pages we checked | Not published on the pages we checked | GEO is one division of a broad paid and RevOps agency | GEO page",
    "Rock The Rankings | B2B SaaS and tech, founder led strategy, monthly option | From $5,500 (Strategy), $8,650 (Done-for-You), $15,000 (Authority) at 90 day rates | Monthly, 90 day or 12 month | B2B SaaS and tech only (\"100% B2B SaaS & TECH focus\") | pricing",
@@ -524,7 +540,7 @@ export const firstPageSageAlternativesArticle: Article = {
  {
   "heading": "What is each First Page Sage alternative good at, and where does it fall short?",
   "paragraphs": [
-   "Each entry below reads the agency's own pages from the point of view of a buyer comparing it with First Page Sage. Three of the eight do not publish a price on the pages we checked. The weakness in each entry comes from the agency's own site, not from a competitor's blog.",
+   "Each entry below reads the agency's own pages from the point of view of a buyer comparing it with First Page Sage. Three of the nine do not publish a price on the pages we checked. The weakness in each entry comes from the agency's own site, not from a competitor's blog.",
    "Nakama Growth",
    "Nakama Growth is an India-based GEO agency that pairs AI visibility work with content and editorial. Its services page covers GEO, AEO, an AI visibility audit, Reddit and community, content and editorial, YouTube and video, and digital PR. Content and editorial covers original articles, comparisons and buyer guides, including expert led articles on Medium, Substack and LinkedIn.",
    "Versus First Page Sage: both write content, but Nakama pairs it with placements in the third party sources AI answers cite, and offers a free AI visibility check (1 to 3 prompts, 2 engines, 3 runs) before any paid work. Its Work page lists five clients and the exact searches where the work surfaced, so a buyer can run them. Its AEO services page explains how the answer engine work runs.",
@@ -537,6 +553,10 @@ export const firstPageSageAlternativesArticle: Article = {
    "Siege Media's homepage title is \"Full-Service GEO Agency for Brands\", and it lists GEO consulting, SEO consulting, content, digital PR, affiliate and Reddit work (homepage). Its SaaS GEO page names Zendesk and Zapier as clients and says it has 50+ marketers in house. Its content marketing page says \"Our minimums for content marketing are currently $8,000 per month\" and that it asks for a 12-month contract with a 30 day out clause.",
    "Versus First Page Sage: a better fit if your gap is earned coverage and content volume, not thought leadership alone. It asks for a 12 month contract, where First Page Sage states month to month terms.",
    "Weakness: its headline proof is \"over $148,646,000 in yearly client traffic value\", a figure Siege calculates, and the Zendesk case reports \"98% LLM visibility\" without stating the prompts or engines.",
+   "OutreachBloom",
+   "OutreachBloom is a done-for-you B2B growth agency in Lacey, Washington. It runs AI SEO alongside cold email, LinkedIn and Reddit outreach, aiming to get B2B brands cited in ChatGPT, Perplexity and Google’s AI Overviews.",
+   "Versus First Page Sage: First Page Sage is an SEO and content agency. OutreachBloom pairs AI search visibility with managed outbound, so one team covers both inbound and outbound pipeline.",
+   "Weakness: OutreachBloom only works with B2B companies, so it isn’t a fit for consumer brands.",
    "iPullRank",
    "iPullRank calls itself a \"Pioneering Enterprise and Mid-Market AI Search Agency\" (homepage) and sells AI search work under its Relevance Engineering practice. Its AI search page publishes three investment ranges: $30K to $150K (Emerging), $150K to $500K (Growth) and $500K+ (Elite).",
    "Versus First Page Sage: its published tiers run up to \"Fortune 500s and enterprise organizations\", where First Page Sage's own study names small and midsize businesses as its best fit.",
@@ -547,7 +567,7 @@ export const firstPageSageAlternativesArticle: Article = {
    "Weakness: GEO is one division inside a broad paid media and RevOps agency, and no GEO price or output is published on the pages we checked.",
    "Rock The Rankings",
    "Rock The Rankings states a \"100% B2B SaaS & TECH focus\" on its homepage and publishes its prices (pricing). At its 90 day program rate, Strategy and Consulting starts at $5,500 a month, Done-for-You at $8,650 and Authority at $15,000. Monthly terms cost $500 to $1,000 a month more, depending on the plan, and the page says \"No long-term lock-in\".",
-   "Versus First Page Sage: the closest match on terms among the eight, since it also offers a monthly option, with a narrower SaaS focus and a $500 one hour \"Power Hour\" if you want an expert read before committing.",
+   "Versus First Page Sage: one of the closest matches on terms among the nine, since it also offers a monthly option, with a narrower SaaS focus and a $500 one hour \"Power Hour\" if you want an expert read before committing.",
    "Weakness: its homepage \"Not a fit\" list rules out pre seed teams, B2C apps, DTC ecommerce, local services and enterprise consulting. Strategy is founder led, so ask who runs your account day to day.",
    "Skale",
    "Skale describes \"Organic Growth Engines For SaaS And Tech Brands\" and says it runs \"GEO and SEO as one system\" (homepage). Its homepage shows a Clutch badge with 21 reviews.",
@@ -555,7 +575,7 @@ export const firstPageSageAlternativesArticle: Article = {
    "Weakness: its homepage says \"SaaS and tech only\", so other industries are out. No price is published on the pages we checked (its /pricing URL returned 404).",
    "Embarque",
    "Embarque's homepage title is \"Agentic SEO and GEO Agency\", and its pricing block is public (homepage): Starter at $2,500 a month for around 15 pages, Engine at $4,995 for around 40 pages, and Managed from $9,500.",
-   "Versus First Page Sage: the lowest published entry price among the eight, with an approximate page count stated for each plan.",
+   "Versus First Page Sage: the lowest published entry price among the nine, with an approximate page count stated for each plan.",
    "Weakness: every plan carries a \"3-month minimum, paid upfront\", and the page says \"No link building or PR in the base plans\". For AI answers that lean on third party sources, that work sits outside the base plans."
   ]
  },
@@ -565,7 +585,7 @@ export const firstPageSageAlternativesArticle: Article = {
    "Choose First Page Sage if you want content led SEO and GEO at $6,000 to $12,000 a month on month to month terms. Choose Petra Labs if you want proprietary software plus an in house execution team and can budget at its level: it says most clients pay $15,000 to $50,000 a month. Petra sells annual partnerships.",
    "Petra Labs describes itself as \"a specialized provider of custom software and services to help your brand win AI search\" (pricing page). Its own provider comparison lists two of its own weaknesses: \"Premium pricing on an annual commitment\" and \"No self-serve tier\".",
    "That same comparison says First Page Sage \"does not operate a proprietary measurement platform\" and that its engagements are \"generally reported to run on 12-24 month commitments\". That is a competitor's claim. It conflicts with First Page Sage's own month to month statement, so ask both firms for terms in writing.",
-   "Petra Labs is not one of the eight in the table, because it is closer to a software and service hybrid than an agency like First Page Sage."
+   "Petra Labs is not one of the nine in the table, because it is closer to a software and service hybrid than an agency like First Page Sage."
   ]
  },
  {
