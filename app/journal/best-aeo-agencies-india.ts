@@ -1,4 +1,5 @@
 import type {Article} from './articles';
+import {journalCta, QUOTE_URL} from './cta';
 
 /**
  * PUBLISH TIME for this article. ISO 8601 with +05:30.
@@ -308,6 +309,27 @@ const articleLd = {
 
 export const bestAeoAgenciesIndiaJsonLd = articleLd;
 
+/** In-article CTAs, same pattern as the recent journal posts. The end band's Book a call is a button.nkf-btn so the site-wide booking dialog opens. */
+const ctaInline = journalCta({
+ variant: 'inline',
+ id: 'best-aeo-agencies-india-1',
+ headline: 'Not sure which group you fall into?',
+ sub: 'We will map the prompts your buyers ask and show where your brand appears today.',
+ buttonHref: QUOTE_URL,
+});
+const ctaBand = journalCta({
+ variant: 'band',
+ id: 'best-aeo-agencies-india-2',
+ eyebrow: 'Next step',
+ headline: 'If you want to know which prompts your buyers ask and whether ChatGPT names you, we can map it in one call.',
+ buttonHref: QUOTE_URL,
+ secondaryLabel: 'AEO services from Nakama Growth',
+ secondaryHref: 'https://www.nakama.in/services/aeo',
+}).replace(
+ '</a></div></aside>',
+ '</a><button type="button" class="nkf-btn" aria-haspopup="dialog">Book a call</button></div></aside>',
+);
+
 const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol style="list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;padding:0;margin:0 0 1.25rem;font-size:.9rem"><li><a href="https://www.nakama.in/">Home</a></li><li aria-hidden="true">/</li><li><a href="https://www.nakama.in/resources">Resources</a></li><li aria-hidden="true">/</li><li aria-current="page">Best AEO Agencies in India (2026)</li></ol></nav>
 <h1 id="best-aeo-agencies-in-india-2026">Best AEO Agencies in India (2026)</h1>
 <p>Updated ${modifiedDate}</p>
@@ -316,7 +338,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <p>The best AEO agency in India depends on who you sell to. For B2B SaaS and tech, Nakama Growth and Qoulomb fit best. For enterprises wanting a published rupee price, ibs Fulcro starts at ₹75,000 a month. For Amazon.in and Flipkart D2C, pick Techmadeazy. For small local businesses, Adexorb starts at ₹18,000 a month and VGraple at ₹45,000 a month.</p>
 <h2 id="key-takeaways">Key takeaways</h2>
 <ul><li>We compared 9 AEO agencies in India on the same five criteria: AEO focus, checkable proof, published pricing, contract terms and fit.</li><li>Only 4 of the 9 publish a price on their own site: ibs Fulcro (from ₹75,000 a month), Techmadeazy (from ₹40,000 a month), VGraple (from ₹45,000 a month) and Adexorb (from ₹18,000 a month).</li><li>Contract terms range from month-to-month (Techmadeazy) to 12 months with one month's notice (ibs Fulcro).</li><li>Most proof on Indian AEO pages is anonymous or undated. Ask every agency for the exact prompts, engines and dates behind a claim.</li><li>No agency can guarantee a mention in ChatGPT, Gemini, Perplexity or Google AI Overviews. Treat any guarantee as a red flag.</li><li>The top AEO agencies in India on this list are based across Mumbai, Delhi NCR, Bengaluru, Indore, Kerala and Ahmedabad.</li></ul>
-<nav class="toc" aria-labelledby="toc-h"><p class="toc-head" id="toc-h">On this page <span>12 sections</span></p><ol><li><a href="#how-do-the-best-aeo-agencies-in-india-compare">How do the best AEO agencies in India compare?</a></li><li><a href="#how-did-we-rank-these-aeo-agencies">How did we rank these AEO agencies?</a></li><li><a href="#what-does-an-aeo-agency-in-india-actually-do">What does an AEO agency in India actually do?</a></li><li><a href="#which-are-the-9-best-aeo-agencies-in-india-in-2026">Which are the 9 best AEO agencies in India in 2026?</a></li><li><a href="#how-much-does-an-aeo-agency-cost-in-india">How much does an AEO agency cost in India?</a></li><li><a href="#which-aeo-agency-is-best-for-b2b-saas-in-india">Which AEO agency is best for B2B SaaS in India?</a></li><li><a href="#where-are-aeo-agencies-in-india-based">Where are AEO agencies in India based?</a></li><li><a href="#how-do-you-choose-an-aeo-agency-in-india">How do you choose an AEO agency in India?</a></li><li><a href="#what-are-the-red-flags-when-hiring-an-aeo-agency-in-india">What are the red flags when hiring an AEO agency in India?</a></li><li><a href="#what-are-the-faqs-about-aeo-agencies-in-india">What are the FAQs about AEO agencies in India?</a></li><li><a href="#where-does-your-brand-stand-in-ai-answers-today">Where does your brand stand in AI answers today?</a></li><li><a href="#update-log">Update log</a></li></ol></nav>
+<nav class="toc" aria-labelledby="toc-h"><p class="toc-head" id="toc-h">On this page <span>11 sections</span></p><ol><li><a href="#how-do-the-best-aeo-agencies-in-india-compare">How do the best AEO agencies in India compare?</a></li><li><a href="#how-did-we-rank-these-aeo-agencies">How did we rank these AEO agencies?</a></li><li><a href="#what-does-an-aeo-agency-in-india-actually-do">What does an AEO agency in India actually do?</a></li><li><a href="#which-are-the-9-best-aeo-agencies-in-india-in-2026">Which are the 9 best AEO agencies in India in 2026?</a></li><li><a href="#how-much-does-an-aeo-agency-cost-in-india">How much does an AEO agency cost in India?</a></li><li><a href="#which-aeo-agency-is-best-for-b2b-saas-in-india">Which AEO agency is best for B2B SaaS in India?</a></li><li><a href="#where-are-aeo-agencies-in-india-based">Where are AEO agencies in India based?</a></li><li><a href="#how-do-you-choose-an-aeo-agency-in-india">How do you choose an AEO agency in India?</a></li><li><a href="#what-are-the-red-flags-when-hiring-an-aeo-agency-in-india">What are the red flags when hiring an AEO agency in India?</a></li><li><a href="#what-are-the-faqs-about-aeo-agencies-in-india">What are the FAQs about AEO agencies in India?</a></li><li><a href="#where-does-your-brand-stand-in-ai-answers-today">Where does your brand stand in AI answers today?</a></li></ol></nav>
 <h2 id="how-do-the-best-aeo-agencies-in-india-compare">How do the best AEO agencies in India compare?</h2>
 <p>Nine Indian agencies sell answer engine optimization as a named service. They split into four groups: B2B specialists, enterprise search firms, D2C and ecommerce specialists, and SMB or local providers. The table shows each one's base, best fit, starting price and main weakness, as published on its own site, with the date we last checked each one.</p>
 <div class="article-table"><table><thead><tr><th scope="col">Agency</th><th scope="col">Base</th><th scope="col">Best for</th><th scope="col">Starting price (published)</th><th scope="col">Contract</th><th scope="col">Main weakness</th><th scope="col">Last checked</th></tr></thead><tbody><tr><td>Nakama Growth</td><td>Delhi</td><td>B2B SaaS, AI and software brands</td><td>Custom quote; no published price</td><td>3-month minimum</td><td>No published price</td><td>17 Dec 2026</td></tr><tr><td>Qoulomb</td><td>Indore and Bengaluru</td><td>B2B, SaaS, fintech, manufacturing</td><td>Not published</td><td>Not published</td><td>B2B only</td><td>17 Dec 2026</td></tr><tr><td>ibs Fulcro</td><td>Mumbai</td><td>Enterprise brands wanting one team</td><td>₹75,000 a month</td><td>12 months, 1-month notice</td><td>High floor, long term</td><td>17 Dec 2026</td></tr><tr><td>Techmadeazy</td><td>India and US</td><td>D2C, Amazon.in and Flipkart sellers</td><td>₹40,000 a month; audit ₹10,000</td><td>Month-to-month</td><td>Narrow D2C focus</td><td>17 Dec 2026</td></tr><tr><td>Techmagnate</td><td>New Delhi</td><td>Enterprise BFSI, healthcare, education</td><td>Not published</td><td>Not published</td><td>Anonymous case studies</td><td>17 Dec 2026</td></tr><tr><td>Infidigit</td><td>Mumbai</td><td>Mid-market and enterprise ecommerce</td><td>Not published</td><td>Not published</td><td>AEO sits inside AI SEO and GEO plans</td><td>17 Dec 2026</td></tr><tr><td>Adexorb</td><td>Kerala</td><td>Local SMBs in South India</td><td>₹18,000 a month</td><td>Not published</td><td>Small client base (12+)</td><td>17 Dec 2026</td></tr><tr><td>VGraple</td><td>Ahmedabad</td><td>Small and mid-sized businesses</td><td>₹45,000 a month</td><td>6-month minimum, then 30 days’ notice</td><td>Says both 6-month minimum and no lock-in</td><td>17 Dec 2026</td></tr><tr><td>PROHED</td><td>Delhi NCR</td><td>Brands already spending on paid media</td><td>Not published</td><td>Not published</td><td>No AEO-specific proof</td><td>17 Dec 2026</td></tr></tbody></table></div>
@@ -387,7 +409,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <p><strong>Pricing:</strong> Not published. Its inquiry form asks for a monthly performance budget starting at ₹5,00,000.</p>
 <p><strong>Weakness:</strong> We found no AEO-specific case study, prompt list or citation result on its site. It is a performance marketing agency first.</p>
 <p><strong>Choose if:</strong> You already spend heavily on ads and want one agency to add AEO to that plan.</p>
-<p><strong>Not sure which group you fall into?</strong> We will map the prompts your buyers ask and show where your brand appears today. <a href="https://www.nakama.in/contact">Book a call</a>.</p>
+${ctaInline}
 <h2 id="how-much-does-an-aeo-agency-cost-in-india">How much does an AEO agency cost in India?</h2>
 <p>AEO agencies in India charge from about ₹18,000 a month for small-business packages to ₹2,75,000 a month for enterprise retainers, based on the prices published on their own sites and last checked on 17 Dec 2026. One-time AI visibility audits range from ₹10,000 to ₹6 lakh.</p>
 <div class="article-table"><table><thead><tr><th scope="col">Tier</th><th scope="col">Typical published range</th><th scope="col">Examples</th></tr></thead><tbody><tr><td>Small business package</td><td>From ₹18,000 a month</td><td>Adexorb</td></tr><tr><td>Mid-market</td><td>₹40,000 to ₹90,000 a month</td><td>VGraple Growth and Authority, Techmadeazy levels 1 and 2</td></tr><tr><td>Enterprise</td><td>₹75,000 to ₹2,75,000 a month</td><td>ibs Fulcro, Techmadeazy level 3, VGraple Dominance</td></tr><tr><td>US-facing B2B</td><td>Custom quote (no published price)</td><td>Nakama Growth (quote only)</td></tr><tr><td>One-time audit</td><td>₹10,000 to ₹6,00,000</td><td>Techmadeazy, ibs Fulcro</td></tr></tbody></table></div>
@@ -428,9 +450,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <h3 id="do-aeo-agencies-in-india-work-in-hindi-and-hinglish">Do AEO agencies in India work in Hindi and Hinglish?</h3>
 <p>Some do. Techmadeazy tests prompts in English, Hindi and Hinglish for consumer brands. Most B2B-focused agencies work in English only, which matches how most B2B software buyers search.</p>
 <h2 id="where-does-your-brand-stand-in-ai-answers-today">Where does your brand stand in AI answers today?</h2>
-<p>If you want to know which prompts your buyers ask and whether ChatGPT names you, we can map it in one call. See <a href="https://www.nakama.in/services/aeo">AEO services from Nakama Growth</a> or <a href="https://www.nakama.in/contact">book a call</a>.</p>
-<h2 id="update-log">Update log</h2>
-<ul><li>${modifiedDate}: Rechecked every agency’s own pages and updated prices and terms for Techmadeazy, VGraple, Infidigit and ibs Fulcro. Added a last checked column, capture months for two Nakama Growth placements and one FAQ. Removed the points table; the list order did not change.</li><li>4 Nov 2026: Updated.</li><li>28 Oct 2026: Published.</li></ul>
+${ctaBand}
 <h2 id="about-the-author">About the author</h2>
 <div class="author-box" id="yash-kumar"><img src="/authors/yash-kumar-nakama-ceo.webp" srcset="/authors/yash-kumar-nakama-ceo.webp 400w, /authors/yash-kumar-nakama-ceo-800.webp 800w" sizes="96px" alt="Yash Kumar, Co-founder and CEO of Nakama Growth" width="96" height="96" loading="lazy" decoding="async"><div class="author-box-text"><p><a href="https://www.nakama.in/authors/yash-kumar" rel="author">Yash Kumar</a> is Co-founder and CEO of Nakama Growth, an AEO and AI visibility agency for SaaS, software and AI companies. He tracks how ChatGPT, Gemini, Perplexity and Google AI Overviews answer buyer prompts and publishes the results.</p></div></div>`;
 
@@ -618,8 +638,7 @@ export const bestAeoAgenciesIndiaArticle: Article = {
   "Evidence: PROHED has an AEO agency India page and lists AEO beside SEO and paid media. Its published case studies cover paid campaigns, such as 2.5x registrations for an LBS program. ChatGPT named PROHED for \"best AEO agency in India\" in our 7-run ChatGPT test on 26 Oct 2026.",
   "Pricing: Not published. Its inquiry form asks for a monthly performance budget starting at ₹5,00,000.",
   "Weakness: We found no AEO-specific case study, prompt list or citation result on its site. It is a performance marketing agency first.",
-  "Choose if: You already spend heavily on ads and want one agency to add AEO to that plan.",
-  "Not sure which group you fall into? We will map the prompts your buyers ask and show where your brand appears today. Book a call."
+  "Choose if: You already spend heavily on ads and want one agency to add AEO to that plan."
  ]
 },
  {
@@ -748,15 +767,7 @@ export const bestAeoAgenciesIndiaArticle: Article = {
  {
  "heading": "Where does your brand stand in AI answers today?",
  "paragraphs": [
-  "If you want to know which prompts your buyers ask and whether ChatGPT names you, we can map it in one call. See AEO services from Nakama Growth or book a call."
- ]
-},
- {
- "heading": "Update log",
- "paragraphs": [
-  `${modifiedDate}: Rechecked every agency’s own pages and updated prices and terms for Techmadeazy, VGraple, Infidigit and ibs Fulcro. Added a last checked column, capture months for two Nakama Growth placements and one FAQ. Removed the points table; the list order did not change.`,
-  "4 Nov 2026: Updated.",
-  "28 Oct 2026: Published."
+  "If you want to know which prompts your buyers ask and whether ChatGPT names you, we can map it in one call."
  ]
 },
  {
