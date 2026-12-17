@@ -14,7 +14,7 @@ import {journalCta} from './cta';
  */
 export const FIRST_PAGE_SAGE_ALTERNATIVES_PUBLISHED_AT = '2026-11-19T06:08:00+05:30';
 const PUBLISHED_AT = FIRST_PAGE_SAGE_ALTERNATIVES_PUBLISHED_AT;
-const MODIFIED_AT = '2026-12-18T01:30:00+05:30';
+const MODIFIED_AT = '2026-12-18T01:42:00+05:30';
 const PREVIEW = false;
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
