@@ -9,9 +9,9 @@ import {journalCta, QUOTE_URL, stripJournalCta} from './cta';
  * PREVIEW is true: noindex,follow, and this note stays out of the sitemap, llms.txt,
  * llms-full.txt, RSS, resources and the author index. Set PREVIEW to false only on a merge GO.
  */
-const PUBLISHED_AT = '2026-12-19T03:30:00+05:30';
-const MODIFIED_AT = '2026-12-19T03:30:00+05:30';
-const PREVIEW = true;
+const PUBLISHED_AT = '2026-12-19T05:09:08+05:30';
+const MODIFIED_AT = '2026-12-19T05:09:08+05:30';
+const PREVIEW = false;
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const dayOf = (iso: string) => iso.slice(0, 10);
