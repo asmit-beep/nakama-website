@@ -340,7 +340,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <li><strong>OAI-SearchBot</strong> surfaces sites in ChatGPT search. Sites that opt out of it will not be shown in ChatGPT search answers, though they can still appear as navigational links.</li>
 <li><strong>GPTBot</strong> collects content that may be used for model training, so blocking GPTBot does not remove you from ChatGPT search.</li>
 <li><strong>ChatGPT-User</strong> fetches pages when a user asks, and robots.txt rules may not apply to it.</li>
-<li>The fourth agent, <strong>OAI-AdsBot</strong>, only visits pages submitted as ads on ChatGPT.</li>
+<li>The fourth agent, <strong>OAI-AdsBot</strong>, only visits pages submitted as ads on ChatGPT. For how those ads work and cost in India, see <a href="/journal/chatgpt-ads-india">ChatGPT Ads in India</a>.</li>
 </ul>
 </li>
 <li><strong>Google.</strong> <a href="https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers">Google-Extended</a>, which manages whether crawled content is used to train Gemini models and for grounding in Gemini Apps and Vertex AI, "does not impact a site's inclusion in Google Search." For AI features in Search, Google points to robots.txt rules for Googlebot and snippet controls such as nosnippet.</li>
@@ -517,7 +517,7 @@ export const aeoVsSeoVsGeoArticle: Article = {
    "Fix indexing and crawler access. Check that your key pages are indexed and can show a snippet. Then check robots.txt and your CDN rules for each engine. ChatGPT. OpenAI's crawler docs list four agents, and three matter here. Each setting is independent. OAI-SearchBot surfaces sites in ChatGPT search. Sites that opt out of it will not be shown in ChatGPT search answers, though they can still appear as navigational links.",
    "GPTBot collects content that may be used for model training, so blocking GPTBot does not remove you from ChatGPT search.",
    "ChatGPT-User fetches pages when a user asks, and robots.txt rules may not apply to it.",
-   "The fourth agent, OAI-AdsBot , only visits pages submitted as ads on ChatGPT.",
+   "The fourth agent, OAI-AdsBot , only visits pages submitted as ads on ChatGPT. For how those ads work and cost in India, see ChatGPT Ads in India.",
    "Google. Google-Extended , which manages whether crawled content is used to train Gemini models and for grounding in Gemini Apps and Vertex AI, \"does not impact a site's inclusion in Google Search.\" For AI features in Search, Google points to robots.txt rules for Googlebot and snippet controls such as nosnippet.",
    "Search Console. Google's guide says a site must be included in Search generative AI features to be eligible. In Search Console this is the Search generative AI control , under Settings.",
    "Default setting. Sites are included by default (a property with a parent property inherits the parent's setting), and Google rolled the control out to all sites on 31 Aug 2026, so check that nobody has switched it off.",

@@ -270,6 +270,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <p>In the Toronto API answers, Reddit took 2.2% of ChatGPT's citations and 13.1% of Gemini's. We found no GPT-6 Reddit figure yet and no trend data for Perplexity or Gemini.</p>
 <h2 id="what-does-not-work">What does not work?</h2>
 <p>What does not work for ChatGPT citations, on current evidence, is special AI schema and FAQ blocks added as a citation trick, while llms.txt and mass pages for every query variation have no evidence behind them. Keep schema accurate for the rich results Google still shows.</p>
+<p>Paying for <a href="/journal/chatgpt-ads-india">ChatGPT Ads in India</a> does not buy citations either: OpenAI says ads run separately from its chat model and cannot shape its answers.</p>
 <ul>
 <li><strong>llms.txt.</strong> No study we found shows llms.txt affects ChatGPT citations (<a href="https://ahrefs.com/blog/llmstxt-study/">Ahrefs, 15 Jun 2026</a>), and OpenAI's crawler docs list no llms.txt setting. See <a href="https://www.nakama.in/journal/llms-txt">the evidence on whether anyone fetches the file</a>.</li>
 <li><strong>Special AI schema.</strong> Google says its AI features need no special schema.org markup.</li>
@@ -429,6 +430,7 @@ export const howToRankInChatgptArticle: Article = {
   "heading": "What does not work?",
   "paragraphs": [
    "What does not work for ChatGPT citations, on current evidence, is special AI schema and FAQ blocks added as a citation trick, while llms.txt and mass pages for every query variation have no evidence behind them. Keep schema accurate for the rich results Google still shows.",
+   "Paying for ChatGPT Ads in India does not buy citations either: OpenAI says ads run separately from its chat model and cannot shape its answers.",
    "llms.txt. No study we found shows llms.txt affects ChatGPT citations ( Ahrefs, 15 Jun 2026 ), and OpenAI's crawler docs list no llms.txt setting. See the evidence on whether anyone fetches the file.",
    "Special AI schema. Google says its AI features need no special schema.org markup.",
    "FAQ blocks as a trick. Across websites FAQ blocks looked like 18.1% more citations; within one website the figure was 3.4% fewer and not significant, because more-cited sites use them more often. Google stopped showing FAQ rich results on 7 May 2026.",

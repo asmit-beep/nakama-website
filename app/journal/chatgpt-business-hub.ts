@@ -340,7 +340,7 @@ ${h2("How do you fix wrong hours or wrong details about your business in ChatGPT
 <p>Updates take time to appear. OpenAI says a saved change does not mean every answer will reflect it immediately.</p>
 ${h2("Is claiming your business in ChatGPT free?")}
 <p>OpenAI has not published a price for claiming a business in ChatGPT. <a href="https://venturebeat.com/technology/openai-lets-you-claim-your-business-in-chatgpt-and-set-up-a-custom-agentic-ai-customer-sales-rep" target="_blank" rel="noopener">VentureBeat, citing Digiday, reported on 10 November 2026</a> that claiming a profile and publishing a business agent are free at launch, and that OpenAI left future charges open.</p>
-<p>Advertising is separate. OpenAI's help center says claiming, publishing an agent and advertising are separate, and you can manage your business information and insights without running ads.</p>
+<p>Advertising is separate. OpenAI's help center says claiming, publishing an agent and advertising are separate, and you can manage your business information and insights without running ads. For costs, setup and who sees them, see our guide to <a href="/journal/chatgpt-ads-india">ChatGPT Ads in India</a>.</p>
 ${h2("Does claiming your business improve your visibility in ChatGPT?")}
 <p>Not by itself. OpenAI says claiming a profile does not change its visibility in ChatGPT and does not guarantee increased visibility, placement or traffic, and that advertising does not influence ChatGPT's independent answers. Claiming keeps your details accurate and unlocks insights. Visibility still depends on what ChatGPT finds about you across the web.</p>
 <p>The Terms add that OpenAI does not guarantee "any particular placement, ranking, visibility or level of distribution" (section 8).</p>
