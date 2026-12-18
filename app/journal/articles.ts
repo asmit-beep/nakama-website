@@ -37,6 +37,7 @@ import {doesYoutubeHelpAiVisibilityArticle} from './does-youtube-help-ai-visibil
 import {howToGetCitedByClaudeArticle} from './how-to-get-cited-by-claude';
 import {perplexitySeoArticle} from './perplexity-seo';
 import {pepperVsTripledartArticle} from './pepper-vs-tripledart';
+import {chatgptAdsIndiaArticle} from './chatgpt-ads-india';
 export type Article={
  slug:string,category:string,title:string,description:string,readTime:string,motif:string,
  sections:{heading:string,paragraphs:string[]}[],
@@ -69,6 +70,7 @@ export type Article={
  coverImage?:{src:string,width:number,height:number,alt?:string},
 };
 export const articles:Article[]=[
+ chatgptAdsIndiaArticle,
  aiSearchOptimizationArticle,
  reviewSitesCitedByChatgptArticle,
  llmsTxtArticle,
