@@ -27,7 +27,7 @@ const FAQ: {q: string; text: string}[] = [
  },
  {
   q: 'Which industries does Nakama Growth work with today?',
-  text: 'Healthcare, ecommerce, real estate, fintech, law firms and automotive each have their own page. Healthcare covers clinics, hospitals, healthtech and wellness brands. Ecommerce covers DTC, Shopify and online store brands. Real estate covers residential brokerages and agent teams. Fintech covers payments, lending, neobank, wealth, insurtech, crypto and embedded finance brands. The law firms page covers firms with several attorneys, including personal injury, family, immigration, criminal defense, estate planning and employment firms. The automotive page covers car dealer groups and single-rooftop car dealerships, including franchise and independent dealers. SaaS, tech and AI companies work through our GEO and AEO services, which cover how those buyers ask and which sources engines cite. Other categories can still start with a prompt and source check before any commitment.',
+  text: 'Healthcare, ecommerce, real estate, fintech, law firms, automotive and EdTech each have their own page. Healthcare covers clinics, hospitals, healthtech and wellness brands. Ecommerce covers DTC, Shopify and online store brands. Real estate covers residential brokerages and agent teams. Fintech covers payments, lending, neobank, wealth, insurtech, crypto and embedded finance brands. The law firms page covers firms with several attorneys, including personal injury, family, immigration, criminal defense, estate planning and employment firms. The automotive page covers car dealer groups and single-rooftop car dealerships, including franchise and independent dealers. The EdTech page covers certification, upskilling, online course, test prep and higher education brands. SaaS, tech and AI companies work through our GEO and AEO services, which cover how those buyers ask and which sources engines cite. Other categories can still start with a prompt and source check before any commitment.',
  },
  {
   q: 'Should I start with an industry page or a service page?',
@@ -74,7 +74,7 @@ const collectionLd = {
  mainEntity: {
   '@type': 'ItemList',
   itemListOrder: 'https://schema.org/ItemListOrderAscending',
-  numberOfItems: 6,
+  numberOfItems: 7,
   itemListElement: [
    {'@type': 'ListItem', position: 1, name: 'Healthcare', url: abs('/industries/healthcare')},
    {'@type': 'ListItem', position: 2, name: 'Ecommerce', url: abs('/industries/ecommerce')},
@@ -82,9 +82,22 @@ const collectionLd = {
    {'@type': 'ListItem', position: 4, name: 'Fintech', url: abs('/industries/fintech')},
    {'@type': 'ListItem', position: 5, name: 'Law firms', url: abs('/industries/law-firms')},
    {'@type': 'ListItem', position: 6, name: 'Automotive', url: abs('/industries/automotive')},
+   {'@type': 'ListItem', position: 7, name: 'EdTech', url: abs('/industries/edtech')},
   ],
  },
 };
+
+function Cap() {
+ return (
+  <span className="ih-heart" aria-hidden="true">
+   <svg viewBox="0 0 48 48" fill="none" stroke="#f3f1ed" strokeWidth="1.5" vectorEffect="non-scaling-stroke">
+    <path d="M4 18L24 9l20 9-20 9z" />
+    <path d="M13 22v10c0 3 5 5 11 5s11-2 11-5V22" />
+    <path d="M44 18v11" />
+   </svg>
+  </span>
+ );
+}
 
 function Heart() {
  return (
@@ -247,6 +260,16 @@ export default function IndustriesHub() {
       </div>
       <Link className="ih-go" href="/industries/automotive">View automotive →</Link>
      </article>
+     <article className="ih-door ih-door-f">
+      <span className="ih-num ih-n2" aria-hidden="true">07</span>
+      <div>
+       <Cap />
+       <p className="ih-lab">Industry</p>
+       <h2 id="ih-edtech">EdTech</h2>
+       <p>Learners ask AI tools which course or institute to choose, so course facts, proof and third-party sources have to agree.</p>
+      </div>
+      <Link className="ih-go" href="/industries/edtech">View EdTech →</Link>
+     </article>
      <article className="ih-door ih-door-c">
       <p className="ih-lab">Via services</p>
       <h2 id="ih-saas">SaaS, tech and AI</h2>
@@ -333,9 +356,11 @@ function faqAnswer(q: string) {
     <Link href="/industries/fintech">fintech</Link>
     {', '}
     <Link href="/industries/law-firms">law firms</Link>
-    {' and '}
+    {', '}
     <Link href="/industries/automotive">automotive</Link>
-    {' each have their own page. Healthcare covers clinics, hospitals, healthtech and wellness brands. Ecommerce covers DTC, Shopify and online store brands. Real estate covers residential brokerages and agent teams. Fintech covers payments, lending, neobank, wealth, insurtech, crypto and embedded finance brands. The law firms page covers firms with several attorneys, including personal injury, family, immigration, criminal defense, estate planning and employment firms. The automotive page covers car dealer groups and single-rooftop car dealerships, including franchise and independent dealers. SaaS, tech and AI companies work through our '}
+    {' and '}
+    <Link href="/industries/edtech">EdTech</Link>
+    {' each have their own page. Healthcare covers clinics, hospitals, healthtech and wellness brands. Ecommerce covers DTC, Shopify and online store brands. Real estate covers residential brokerages and agent teams. Fintech covers payments, lending, neobank, wealth, insurtech, crypto and embedded finance brands. The law firms page covers firms with several attorneys, including personal injury, family, immigration, criminal defense, estate planning and employment firms. The automotive page covers car dealer groups and single-rooftop car dealerships, including franchise and independent dealers. The EdTech page covers certification, upskilling, online course, test prep and higher education brands. SaaS, tech and AI companies work through our '}
     <Link href="/services/geo">GEO</Link>
     {' and '}
     <Link href="/services/aeo">AEO</Link>

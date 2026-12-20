@@ -8,6 +8,7 @@ import {META as RE_META, TITLE as RE_TITLE} from '@/app/industries/real-estate/c
 import {META as FT_META, TITLE as FT_TITLE} from '@/app/industries/fintech/copy';
 import {META as LF_META, TITLE as LF_TITLE} from '@/app/industries/law-firms/copy';
 import {META as AU_META, TITLE as AU_TITLE} from '@/app/industries/automotive/copy';
+import {META as ET_META, TITLE as ET_TITLE} from '@/app/industries/edtech/copy';
 import {META as AIA_META, PREVIEW as AIA_PREVIEW, SLUG as AIA_SLUG} from '@/app/services/ai-visibility-audit/copy';
 import {META as DPR_META, PREVIEW as DPR_PREVIEW, SLUG as DPR_SLUG} from '@/app/services/digital-pr/copy';
 import {META as WORK_META, PREVIEW as WORK_PREVIEW, SLUG as WORK_SLUG, TITLE as WORK_TITLE} from '@/app/work/copy';
@@ -42,6 +43,7 @@ export const corePages:{path:string;title:string;summary:string;priority:number;
  {path:'/industries/fintech',title:FT_TITLE,summary:FT_META,priority:.8,freq:'monthly',modified:registeredDate('/industries/fintech')},
  {path:'/industries/law-firms',title:LF_TITLE,summary:LF_META,priority:.8,freq:'monthly',modified:registeredDate('/industries/law-firms')},
  {path:'/industries/automotive',title:AU_TITLE,summary:AU_META,priority:.8,freq:'monthly',modified:registeredDate('/industries/automotive')},
+ {path:'/industries/edtech',title:ET_TITLE,summary:ET_META,priority:.8,freq:'monthly',modified:registeredDate('/industries/edtech')},
  {path:'/white-label',title:'White label',summary:'White label YouTube production plus AEO, GEO, Reddit and Quora, content, digital PR and link building for agencies, delivered under the agency brand.',priority:.8,freq:'monthly',modified:registeredDate('/white-label')},
  ...(WORK_PREVIEW?[]:[{path:WORK_SLUG,title:WORK_TITLE,summary:WORK_META,priority:.9,freq:'weekly' as const,modified:newest(registeredDate(WORK_SLUG),...caseStudies.map(c=>dayOf(c.date)))}]),
  {path:'/process',title:'Process',summary:'Understand, create, place, prove: the monthly cycle and working cadence.',priority:.8,freq:'monthly',modified:registeredDate('/process')},
