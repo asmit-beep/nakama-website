@@ -122,7 +122,7 @@ function Ctas({band = false}: {band?: boolean}) {
 function HeroDeck() {
  return (
   <div className="et-deck" role="group" aria-labelledby="et-mock-h">
-   <p className="et-deck-h"><span id="et-mock-h">{C.MOCK_H}</span><span className="et-badge">{C.MOCK_BADGE}</span></p>
+   <p className="et-deck-h" id="et-mock-h">{C.MOCK_H}</p>
    <ol className="et-deck-stack" role="list">
     {C.MOCK_ITEMS.map((item, i) => (
      <li className={`et-dc et-dc--${i + 1}`} key={item.tag}>
@@ -147,7 +147,6 @@ function HeroDeck() {
      </li>
     ))}
    </ol>
-   <p className="et-deck-cap">{C.MOCK_CAPTION}</p>
   </div>
  );
 }
@@ -300,11 +299,10 @@ export default function EdtechIndustry() {
        <li className="et-seg" key={seg.title}>
         <h3>{seg.title}</h3>
         <p>{seg.line}</p>
-        <p className="et-seg-q"><span className="et-seg-lab">{C.SEG_PROMPT_LABEL}</span>{seg.prompt}</p>
+        <p className="et-seg-q">{seg.prompt}</p>
        </li>
       ))}
      </ul>
-     <p className="et-note">{C.SEG_FOOT}</p>
     </section>
 
     <section className="et-sec" id="et-framework" aria-labelledby="et-fw-h">
@@ -438,12 +436,6 @@ export default function EdtechIndustry() {
         </ol>
        </div>
       ))}
-     </div>
-     <div className="et-legend">
-      <p className="et-legend-lab" id="et-legend-h">{C.LEGEND_LABEL}</p>
-      <ul role="list" aria-labelledby="et-legend-h">
-       {C.LEGEND_STATES.map(([label, cls]) => <li key={label}><span className={`et-state ${cls}`}>{label}</span></li>)}
-      </ul>
      </div>
     </section>
 

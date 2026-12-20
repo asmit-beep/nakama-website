@@ -75,7 +75,6 @@ main.et-page .et .et-hero .et-lead{max-width:46ch}
 /* hero deck: ED-01 in front, ED-02 and ED-03 peeking behind */
 main.et-page .et .et-deck{max-width:560px;width:100%}
 main.et-page .et .et-deck-h{display:flex;justify-content:space-between;align-items:center;gap:12px;letter-spacing:.14em;text-transform:uppercase;color:#f3f1ed73;font-size:11px;font-weight:700;margin-bottom:18px}
-main.et-page .et .et-badge{color:var(--mute);border:1px solid #f3f1ed4d;border-radius:999px;padding:4px 10px;letter-spacing:.14em;font-size:11px}
 main.et-page .et .et-deck-stack{position:relative;margin:84px 28px 0 0}
 main.et-page .et .et-dc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 28px 20px}
 main.et-page .et .et-dc--1{position:relative;z-index:3}
@@ -99,7 +98,6 @@ main.et-page .et .et-dc-why{color:var(--mute);font-size:13.5px;line-height:1.55;
 main.et-page .et .et-dc-why span{color:var(--cream);font-weight:600}
 main.et-page .et .et-dc-src{letter-spacing:.14em;text-transform:uppercase;color:#f3f1ed73;font-size:11px;font-weight:700;padding-top:10px}
 main.et-page .et .et-dc-src span{margin-right:10px;color:var(--mute)}
-main.et-page .et .et-deck-cap{color:#f3f1ed73;font-size:13px;line-height:1.5;margin-top:18px}
 
 /* proof band under the hero */
 main.et-page .et .et-proofband{padding-top:72px;padding-bottom:72px;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:28px 56px}
@@ -169,7 +167,6 @@ main.et-page .et .et-seg h3{font-size:22px;line-height:1.3;letter-spacing:-.01em
 main.et-page .et .et-seg>p{color:var(--mute);font-size:16px;line-height:1.6}
 main.et-page .et .et-seg .et-seg-q{color:var(--cream);margin-top:16px;padding-left:26px;position:relative;font-size:17px;font-weight:600}
 main.et-page .et .et-seg-q:before{content:"";background:var(--ember);width:10px;height:2px;position:absolute;top:13px;left:0}
-main.et-page .et .et-seg-lab{display:block;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);font-size:11px;font-weight:700;margin-bottom:4px}
 
 /* framework steps */
 main.et-page .et #et-framework .et-split{grid-template-columns:1fr 1.1fr}
@@ -224,12 +221,6 @@ main.et-page .et .et-pgroup h3{font-size:22px;letter-spacing:-.01em;margin-botto
 main.et-page .et .et-plist li{display:flex;gap:22px;border-top:1px solid var(--line);padding:20px 0;font-size:19px;line-height:1.4}
 main.et-page .et .et-plist li:last-child{border-bottom:1px solid var(--line)}
 main.et-page .et .et-ix{color:var(--ember);font-size:14px;font-weight:700;padding-top:4px;flex:none}
-main.et-page .et .et-legend{display:flex;align-items:center;gap:14px 18px;flex-wrap:wrap;margin-top:36px}
-main.et-page .et .et-legend-lab{letter-spacing:.18em;text-transform:uppercase;color:var(--mute);font-size:12px;font-weight:700}
-main.et-page .et .et-legend ul{display:flex;gap:10px;flex-wrap:wrap}
-main.et-page .et .et-state{display:inline-flex;align-items:center;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:6px 12px;border-radius:999px;border:1px solid #f3f1ed4d;color:var(--mute)}
-main.et-page .et .et-state.is-first{border-color:#f07c328c;color:var(--ember)}
-main.et-page .et .et-state.is-named{color:var(--cream)}
 
 /* 90 days */
 main.et-page .et .et-cad{border-left:2px solid var(--line);display:grid}

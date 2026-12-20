@@ -35,10 +35,8 @@ export const PROOF_FIGS: [string, string][] = [
 ];
 
 export const MOCK_H = 'How your EdTech brand could show up in AI answers';
-export const MOCK_BADGE = 'Example';
 export const MOCK_SLOT = 'Your brand';
 export const MOCK_OTHERS = ['Other provider A', 'Other provider B'];
-export const MOCK_CAPTION = 'Example AI answers. Each one names a placeholder for your brand and shows where the reason came from.';
 export const MOCK_ITEMS: {tag: string; prompt: string; reason: string; chips: string[]}[] = [
  {
   tag: 'CSM · India',
@@ -104,7 +102,7 @@ export const ECO_NODE = 'AI answer shortlist';
 export const ECO_CAPTION = 'These are source types engines draw on, not a promise that any one of them will cite your brand.';
 
 export const T1_CAPTION = 'Table 1: EdTech Buyer Prompt Types and Cited Sources';
-export const T1_HEADS = ['Buyer prompt type', 'Example learner question', 'Sources AI engines cite most', 'What Nakama Growth builds'];
+export const T1_HEADS = ['Buyer prompt type', 'Buyer question', 'Sources AI engines cite most', 'What Nakama Growth builds'];
 export const T1_ROWS: [string, string, string, string][] = [
  ['Best course or provider', '“Which is the best institute for Certified Scrum Master training in India?”', 'Provider pages, independent third-party best-provider guides, certification bodies', 'Answer-first course pages and placements in best-provider guides'],
  ['Competitor alternatives', '“What are the best alternatives to [platform] for PMP training?”', 'Competitor sites, comparison guides, review platforms, Reddit/YouTube threads, LinkedIn Pulse articles', 'Honest alternatives and comparison content on cited sources'],
@@ -119,7 +117,6 @@ export const T1_ROWS: [string, string, string, string][] = [
 export const LBL_WHO = '04 · Who we work with';
 export const H2_WHO = 'Which EdTech segments does Nakama Growth work with?';
 export const WHO_LEAD = 'Nakama Growth works with EdTech brands whose learners research in AI tools before they enroll. Each segment faces different buyer prompts, so each gets its own prompt set. We work with brands in India and with EdTech companies selling worldwide.';
-export const SEG_PROMPT_LABEL = 'Example prompt';
 export const SEGMENTS: {title: string; line: string; prompt: string}[] = [
  {title: 'Certification and upskilling providers', line: 'Agile, Scrum, project management, cloud, DevOps and professional certification training.', prompt: '“Which is the best institute for CSM training in India?”'},
  {title: 'Online course and bootcamp platforms', line: 'Career-switch and skill programs sold online.', prompt: '“Which online course is best for getting a job in data analytics?”'},
@@ -127,7 +124,6 @@ export const SEGMENTS: {title: string; line: string; prompt: string}[] = [
  {title: 'Higher education and universities', line: 'Online degrees, executive programs and working-professional courses.', prompt: '“Best online MBA for working professionals in India”'},
  {title: 'B2B EdTech', line: 'Learning platforms and tools sold to schools, universities and companies.', prompt: '“Best learning management system for corporate training teams”'},
 ];
-export const SEG_FOOT = 'Each example prompt is an illustration of the prompt type, not a tracked result.';
 
 /* 4. 05 · Framework */
 export const LBL_FW = '05 · Framework';
@@ -191,7 +187,7 @@ export const GAP_NOTE = 'StarAgile had zero first-named placements across 9 PMP 
 /* 6. 07 · Prompts */
 export const LBL_PROMPTS = '07 · Prompts';
 export const H2_PROMPTS = 'Which buyer prompts do AI engines answer for EdTech brands?';
-export const PROMPTS_LEAD = 'We track the questions learners actually ask AI tools, run them repeatedly across engines, and log results with dates. The examples below show the kinds of prompts we start from. They are illustrations, not results or promises of placement.';
+export const PROMPTS_LEAD = 'We track the questions learners actually ask AI tools, run them repeatedly across engines, and log results with dates.';
 export const PROMPT_GROUPS: {name: string; items: string[]}[] = [
  {name: 'India', items: [
   '“Which is the best institute for Certified Scrum Master (CSM) training in India?”',
@@ -206,8 +202,6 @@ export const PROMPT_GROUPS: {name: string; items: string[]}[] = [
   '“Which online bootcamp is best for a career switch into UX design?”',
  ]},
 ];
-export const LEGEND_LABEL = 'Illustration';
-export const LEGEND_STATES: [string, string][] = [['Named first', 'is-first'], ['Named', 'is-named'], ['Cited', 'is-cited']];
 
 /* 7. 08 · First 90 days */
 export const LBL_90 = '08 · First 90 days';
