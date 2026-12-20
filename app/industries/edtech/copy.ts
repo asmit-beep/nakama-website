@@ -5,7 +5,7 @@
  */
 
 /** Preview. Flip to false only at ship, on the ship GO at merge (see SHIP-FLIP.md). */
-export const PREVIEW = true;
+export const PREVIEW = false;
 
 export const SLUG = '/industries/edtech';
 export const BREADCRUMB = 'EdTech';

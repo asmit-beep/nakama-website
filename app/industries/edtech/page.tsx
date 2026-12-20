@@ -41,7 +41,7 @@ const serviceLd = {
  ],
 };
 
-/** Dates are added only at ship, when PREVIEW is false (see SHIP-FLIP.md). */
+/** Dates are added only when PREVIEW is false (see SHIP-FLIP.md). */
 const webPageLd = {
  '@context': 'https://schema.org',
  '@type': 'WebPage',
@@ -53,6 +53,7 @@ const webPageLd = {
  isPartOf: {'@id': `${SITE_URL}/#website`},
  publisher: {'@id': `${SITE_URL}/#organization`},
  about: {'@id': abs(`${C.SLUG}#service`)},
+ ...(C.PREVIEW ? {} : {datePublished: '2026-12-21T00:25:00+05:30', dateModified: '2026-12-21T00:25:00+05:30'}),
 };
 
 const faqLd = {
