@@ -40,7 +40,7 @@ main.et-page .et .et-crumb .et-sep{margin:0 6px}
 main.et-page .et .et-crumb a[aria-current]{color:var(--cream)}
 main.et-page .et .et-eyebrow{letter-spacing:.18em;text-transform:uppercase;color:var(--ember);align-items:center;gap:10px;font-size:13px;font-weight:700;display:flex}
 main.et-page .et .et-eyebrow:before{content:"";background:var(--ember);border-radius:50%;width:8px;height:8px;flex:none}
-main.et-page .et h1{letter-spacing:-.045em;max-width:14.5ch;margin:22px 0 26px;font-size:clamp(56px,6vw,92px);font-weight:700;line-height:.98}
+main.et-page .et h1{letter-spacing:-.03em;max-width:14.5ch;margin:14px 0 26px;font-size:clamp(56px,6vw,92px);font-weight:700;line-height:1.03}
 main.et-page .et h2{letter-spacing:-.035em;max-width:18ch;font-size:clamp(40px,4.2vw,64px);font-weight:700;line-height:1.03}
 main.et-page .et .et-lead{color:var(--mute);max-width:60ch;margin-top:22px;font-size:19px;line-height:1.55}
 main.et-page .et .et-lead2{margin-top:16px;font-size:17px}
@@ -67,7 +67,7 @@ main.et-page .et .et-hero .et-ctas{grid-area:ctas}
 main.et-page .et .et-hero-card{grid-area:card;align-self:center}
 @media (min-width:1101px) and (max-height:980px){
  main.et-page .et .et-hero-in{padding-top:112px;padding-bottom:64px}
- main.et-page .et .et-hero h1{margin:18px 0 20px}
+ main.et-page .et .et-hero h1{margin:14px 0 20px}
  main.et-page .et .et-hero .et-ctas{margin-top:30px}
 }
 main.et-page .et .et-hero .et-lead{max-width:46ch}
@@ -338,7 +338,7 @@ main.et-page .et .et-rail a.on span,main.et-page .et .et-rail a:hover span,main.
  main.et-page .et .et-hero-in{padding:112px 20px 64px}
  main.et-page .et .et-hero-card{margin-top:48px}
  main.et-page .et .et-hero .et-crumb{margin-bottom:22px}
- main.et-page .et .et-hero h1{margin:16px 0 20px}
+ main.et-page .et .et-hero h1{margin:14px 0 20px}
  main.et-page .et .et-hero .et-lead{font-size:17px;line-height:1.55}
  main.et-page .et .et-hero .et-ctas{margin-top:28px;gap:12px}
  main.et-page .et .et-hero .et-ctas .et-btn{height:50px;padding:0 22px}

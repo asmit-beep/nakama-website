@@ -41,19 +41,19 @@ export const MOCK_ITEMS: {tag: string; prompt: string; reason: string; chips: st
  {
   tag: 'CSM · India',
   prompt: '“Which is the best institute for Certified Scrum Master training in India?”',
-  reason: 'Lists its live batch schedule, exam fee inclusions, and Scrum Alliance trainer credentials in plain text.',
+  reason: 'lists its live batch schedule, exam fee inclusions, and Scrum Alliance trainer credentials in plain text.',
   chips: ['Course page', 'Comparison guide'],
  },
  {
   tag: 'PMP · Bangalore',
   prompt: '“Best PMP certification training in Bangalore”',
-  reason: 'Shows weekend and weekday PMP batches in Bangalore, with fees and PMI aligned course hours on its city page.',
+  reason: 'shows weekend and weekday PMP batches in Bangalore, with fees and PMI aligned course hours on its city page.',
   chips: ['Course page', 'Portal', 'Cert body'],
  },
  {
   tag: 'Data Science · Global',
   prompt: '“What are the best alternatives to [platform] for data science courses?”',
-  reason: 'Is named in a third-party comparison guide for mentor led projects and a career support track.',
+  reason: 'is named in a third-party comparison guide for mentor led projects and a career support track.',
   chips: ['Comparison guide', 'Course page'],
  },
 ];
@@ -164,7 +164,7 @@ export const PROOF_INTRO = 'StarAgile is a Bengaluru-based training company for 
 export const PROOF_KEYS: [string, string][] = [
  ['45 of 89', 'AI answers named StarAgile first'],
  ['23 of 48', 'tracked buyer queries where StarAgile was the first pick'],
- ['260 of 323', 'live placements of published (as of 19 Nov 2026)'],
+ ['260 of 323', 'live placements (as of 19 Nov 2026)'],
 ];
 export const PROOF_QUERIES = 'StarAgile was named first on at least one engine for 23 of 48 tracked buyer queries, including 12 of 13 Certified ScrumMaster queries and all 5 CSPO queries. It appeared at all (named, or a StarAgile page cited) for 30 of 48 queries. When an engine named StarAgile, it named it first in 45 of 56 cases.';
 export const PROOF_PLACEMENTS = 'Placements: of 323 unique placements published from June to November 2026, 260 remained live as of 19 November 2026.';
