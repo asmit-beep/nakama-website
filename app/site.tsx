@@ -48,7 +48,7 @@ export function Header(){
     return()=>removeEventListener('scroll',update);
   },[]);
   return <header className={`site-nav${scrolled?' is-scrolled':''}`}>
-    <Link className="brand" href="/" aria-label="Nakama Growth home"><img className="nakama-gate-lockup" src="/brand/nakama-lockup-dark.svg" alt="Nakama" width="220" height="50"/></Link>
+    <Link className="brand" href="/" aria-label="Nakama Growth home"><img className="nakama-gate-lockup" src="/brand/nakama-lockup-dark.svg" alt="Nakama Growth" width="220" height="50"/></Link>
     <nav className="desktop-nav" aria-label="Main navigation"><div className={`nav-drop${companyLinks.some(([,h])=>path.startsWith(h))?' is-current':''}`}><button type="button" className="nav-drop-btn" aria-haspopup="true">Company<ChevronDown size={14}/></button><div className="nav-drop-panel"><div className="nav-drop-inner">{companyLinks.map(([label,href,sub])=><Link key={href} href={href} aria-current={path.startsWith(href)?'page':undefined}><b>{label}</b><small>{sub}</small></Link>)}</div></div></div><div className={`nav-drop${path.startsWith('/services')?' is-current':''}`}><button type="button" className="nav-drop-btn" aria-haspopup="true">Services<ChevronDown size={14}/></button><div className="nav-drop-panel"><div className="nav-drop-inner">{serviceLinks.map(([label,href])=><Link key={href} href={href} aria-current={path===href||path.startsWith(href+'/')?'page':undefined}><b>{label}</b></Link>)}</div></div></div><div className={`nav-drop${path.startsWith('/industries')?' is-current':''}`}><button type="button" className="nav-drop-btn" aria-haspopup="true">Industries<ChevronDown size={14}/></button><div className="nav-drop-panel"><div className="nav-drop-inner">{industryLinks.map(([label,href,sub])=><Link key={href} href={href} aria-current={(href==='/industries'?path===href:path===href||path.startsWith(href+'/'))?'page':undefined}><b>{label}</b><small>{sub}</small></Link>)}</div></div></div>{navigationLinks.map(([label,href])=><Link key={href} href={href} aria-current={path===href||path.startsWith(href+'/')?'page':undefined}>{label}</Link>)}</nav>
     <div className="nav-actions">
       <Link className="nav-contact" href={ctaHref} aria-current={ctaCurrent?'page':undefined} onClick={event=>onCtaClick(event,'header')}>{ctaLabel}<ArrowUpRight size={16}/></Link>
@@ -101,7 +101,7 @@ const X_PATH="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.
 export function Footer(){return <footer className="site-footer nk-foot">
  <div className="nkf-top page-width">
   <div className="nkf-brand">
-   <Link href="/" className="nkf-logo" aria-label="Nakama home"><img src="/brand/nakama-lockup-dark.svg" alt="Nakama" width="220" height="50"/></Link>
+   <Link href="/" className="nkf-logo" aria-label="Nakama Growth home"><img src="/brand/nakama-lockup-dark.svg" alt="Nakama Growth" width="220" height="50"/></Link>
    <p>Earned visibility across AI answers, search and the communities buyers already trust.</p>
    <div className="nkf-cta">
     <BookCallButton className="nkf-btn">Book a call<ArrowUpRight size={16}/></BookCallButton>
