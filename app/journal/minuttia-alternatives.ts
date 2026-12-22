@@ -9,7 +9,7 @@ import {journalCta} from './cta';
  */
 export const PUBLISHED_AT = '2026-10-25T19:46:08+05:30';
 export const MINUTTIA_ALTERNATIVES_PUBLISHED_AT = PUBLISHED_AT;
-const MODIFIED_AT = '2026-11-19T05:38:00+05:30';
+const MODIFIED_AT = '2026-12-23T02:57:59+05:30';
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const dayOf = (iso: string) => iso.slice(0, 10);
@@ -21,8 +21,8 @@ const articleLd = {
   {
    "@type": "Article",
    "@id": "https://www.nakama.in/journal/minuttia-alternatives#article",
-   "headline": "Minuttia alternatives (2026): 7 AEO agencies compared",
-   "description": "Minuttia alternatives compared: seven AEO agencies for B2B SaaS on AI visibility, measurement, channels and fit. Public claims checked Oct 2026.",
+   "headline": "Minuttia alternatives (2026): 8 AEO agencies compared",
+   "description": "Minuttia alternatives compared: eight AEO agencies for B2B SaaS on AI visibility, measurement, channels and fit. Public claims checked Oct 2026.",
    "image": [
     "https://www.nakama.in/journal/minuttia-alternatives/minuttia-alternatives-hero.png",
     "https://www.nakama.in/journal/minuttia-alternatives/minuttia-alternatives-1x1.png",
@@ -69,8 +69,8 @@ const articleLd = {
    "@type": "WebPage",
    "@id": "https://www.nakama.in/journal/minuttia-alternatives#webpage",
    "url": "https://www.nakama.in/journal/minuttia-alternatives",
-   "name": "Minuttia Alternatives (2026): 7 AEO Agencies Compared",
-   "description": "Minuttia alternatives compared: seven AEO agencies for B2B SaaS on AI visibility, measurement, channels and fit. Public claims checked Oct 2026.",
+   "name": "Minuttia Alternatives (2026): 8 AEO Agencies Compared",
+   "description": "Minuttia alternatives compared: eight AEO agencies for B2B SaaS on AI visibility, measurement, channels and fit. Public claims checked Oct 2026.",
    "inLanguage": "en-US",
    "isPartOf": {
     "@id": "https://www.nakama.in/#website"
@@ -97,7 +97,7 @@ const articleLd = {
    "contentUrl": "https://www.nakama.in/journal/minuttia-alternatives/minuttia-alternatives-hero.png",
    "width": 1600,
    "height": 900,
-   "caption": "Minuttia alternatives 2026: seven AEO agencies compared on five weighted criteria"
+   "caption": "Minuttia alternatives 2026: eight AEO agencies compared on five weighted criteria"
   },
   {
    "@type": "ImageObject",
@@ -106,14 +106,14 @@ const articleLd = {
    "contentUrl": "https://www.nakama.in/journal/minuttia-alternatives/minuttia-alternatives-og.png",
    "width": 1200,
    "height": 630,
-   "caption": "Minuttia alternatives 2026: seven AEO agencies compared"
+   "caption": "Minuttia alternatives 2026: eight AEO agencies compared"
   },
   {
    "@type": "ItemList",
    "@id": "https://www.nakama.in/journal/minuttia-alternatives#itemlist",
    "name": "Minuttia alternatives (2026)",
    "itemListOrder": "https://schema.org/ItemListOrderAscending",
-   "numberOfItems": 7,
+   "numberOfItems": 8,
    "isPartOf": {
     "@id": "https://www.nakama.in/journal/minuttia-alternatives#webpage"
    },
@@ -162,6 +162,12 @@ const articleLd = {
      "position": 7,
      "name": "Rock The Rankings",
      "url": "https://www.nakama.in/journal/minuttia-alternatives#7-what-is-rock-the-rankings"
+    },
+    {
+     "@type": "ListItem",
+     "position": 8,
+     "name": "Zmist & Copy",
+     "url": "https://www.zmistandcopy.com/"
     }
    ]
   },
@@ -193,7 +199,7 @@ const articleLd = {
      "name": "What are the main Minuttia competitors for B2B SaaS?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "The main Minuttia competitors for B2B SaaS are Daydream, Skale, Omniscient Digital, Breaking B2B, Graphite and Rock The Rankings. Nakama Growth is a fit for teams focused on off-site citations. The right one depends on budget, pilot size and whether your gap is on-site content or third-party sources."
+      "text": "The main Minuttia competitors for B2B SaaS are Daydream, Skale, Omniscient Digital, Breaking B2B, Graphite, Rock The Rankings and Zmist & Copy. Nakama Growth is a fit for teams focused on off-site citations. The right one depends on budget, pilot size and whether your gap is on-site content or third-party sources."
      }
     },
     {
@@ -241,7 +247,7 @@ const articleLd = {
     {
      "@type": "ListItem",
      "position": 3,
-     "name": "Minuttia Alternatives (2026): 7 AEO Agencies Compared",
+     "name": "Minuttia Alternatives (2026): 8 AEO Agencies Compared",
      "item": "https://www.nakama.in/journal/minuttia-alternatives"
     }
    ]
@@ -267,13 +273,13 @@ const ctaBand = journalCta({
  buttonHref: 'https://www.nakama.in/pricing#quote',
 });
 
-const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol style="list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;padding:0;margin:0 0 1.25rem;font-size:.9rem"><li><a href="https://www.nakama.in/">Home</a></li><li aria-hidden="true">/</li><li><a href="https://www.nakama.in/resources">Resources</a></li><li aria-hidden="true">/</li><li aria-current="page">Minuttia Alternatives (2026): 7 AEO Agencies Compared</li></ol></nav>
-<h1 id="minuttia-alternatives-2026-7-aeo-agencies-compared">Minuttia alternatives (2026): 7 AEO agencies compared</h1>
+const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol style="list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;padding:0;margin:0 0 1.25rem;font-size:.9rem"><li><a href="https://www.nakama.in/">Home</a></li><li aria-hidden="true">/</li><li><a href="https://www.nakama.in/resources">Resources</a></li><li aria-hidden="true">/</li><li aria-current="page">Minuttia Alternatives (2026): 8 AEO Agencies Compared</li></ol></nav>
+<h1 id="minuttia-alternatives-2026-7-aeo-agencies-compared">Minuttia alternatives (2026): 8 AEO agencies compared</h1>
 <p>Updated ${modifiedDate}</p>
 <p>By <a href="https://www.nakama.in/authors/yash-kumar" rel="author">Yash Kumar</a>, Co-founder and CEO, Nakama Growth</p>
-<figure><img src="/journal/minuttia-alternatives/minuttia-alternatives-hero.png" alt="Minuttia alternatives 2026: seven AEO agencies compared on five weighted criteria" width="1600" height="900" fetchpriority="high" decoding="async"></figure>
-<p>Minuttia is a B2B SaaS AEO agency that also runs its own AI visibility tracker, a free AEO report and paid AI Overviews audits. Buyers look at alternatives to Minuttia when they want a different mix of AI-search execution, off-site citations, pilot size or measurement. We scored seven agencies and Minuttia on the same criteria. Prices and scopes change, so check each firm's site before you buy.</p>
-<p>Sorted by the scores below, the seven Minuttia alternatives are Daydream, Nakama Growth, Skale, Omniscient Digital, Breaking B2B, Graphite and Rock The Rankings.</p>
+<figure><img src="/journal/minuttia-alternatives/minuttia-alternatives-hero.png" alt="Minuttia alternatives 2026: eight AEO agencies compared on five weighted criteria" width="1600" height="900" fetchpriority="high" decoding="async"></figure>
+<p>Minuttia is a B2B SaaS AEO agency that also runs its own AI visibility tracker, a free AEO report and paid AI Overviews audits. Buyers look at alternatives to Minuttia when they want a different mix of AI-search execution, off-site citations, pilot size or measurement. We scored eight agencies and Minuttia on the same criteria. Prices and scopes change, so check each firm's site before you buy.</p>
+<p>Sorted by the scores below, the eight Minuttia alternatives are Daydream, Nakama Growth, Skale, Omniscient Digital, Breaking B2B, Graphite, Rock The Rankings and Zmist &amp; Copy.</p>
 <figure><img src="/journal/minuttia-alternatives/minuttia-alternatives-quick-picks.png" alt="Three Minuttia alternatives by fit: Daydream, Nakama Growth and Skale" width="1600" height="900" loading="lazy" decoding="async"></figure>
 <h2 id="why-do-buyers-look-for-minuttia-alternatives">Why do buyers look for Minuttia alternatives?</h2>
 <p>Most teams that shop alternatives to Minuttia are not unhappy with the work. They want a different shape of engagement: a smaller first step than a retainer, more work in the third-party sources AI engines read, or an agency that does not take over the whole content program. Budget and contract model are the other common reasons.</p>
@@ -286,12 +292,12 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <div class="article-table"><table><thead><tr><th scope="col">Criterion</th><th scope="col">What it means</th><th scope="col">Weight</th></tr></thead><tbody><tr><th scope="row">Off-site citation channels</th><td>Work in editorial, review, video and community sources, plus digital PR, that AI engines draw on</td><td>25%</td></tr><tr><th scope="row">Pilotable engagement</th><td>Can you start with an audit or pilot instead of a long retainer?</td><td>20%</td></tr><tr><th scope="row">AI-search execution depth</th><td>Answer-first content, entity work, llms.txt and AI Overviews readiness, not an SEO rebrand</td><td>20%</td></tr><tr><th scope="row">Proof</th><td>Named clients and dated, public case studies</td><td>20%</td></tr><tr><th scope="row">Measurement and reporting</th><td>Own tracking or a clear reporting framework across ChatGPT, Perplexity, Gemini and AI Overviews</td><td>15%</td></tr></tbody></table></div>
 <figure><img src="/journal/minuttia-alternatives/minuttia-alternatives-criteria.png" alt="Five weighted criteria used to rank Minuttia alternatives, off-site citations weighted 25%" width="1600" height="900" loading="lazy" decoding="async"></figure>
 <p>Scores are 1 to 5 from public sources checked on 25 October 2026.</p>
-<div class="article-table"><table><thead><tr><th scope="col">Agency</th><th scope="col">Off-site (25%)</th><th scope="col">Pilotable (20%)</th><th scope="col">Execution (20%)</th><th scope="col">Proof (20%)</th><th scope="col">Measurement (15%)</th><th scope="col">Total / 5</th></tr></thead><tbody><tr><th scope="row">Minuttia (reference)</th><td>3</td><td>2</td><td>5</td><td>5</td><td>5</td><td>3.90</td></tr><tr><th scope="row">Daydream</th><td>3</td><td>2</td><td>5</td><td>5</td><td>4</td><td>3.75</td></tr><tr><th scope="row">Nakama Growth</th><td>5</td><td>4</td><td>4</td><td>2</td><td>2</td><td>3.55</td></tr><tr><th scope="row">Skale</th><td>3</td><td>2</td><td>4</td><td>5</td><td>3</td><td>3.40</td></tr><tr><th scope="row">Omniscient Digital</th><td>4</td><td>1</td><td>4</td><td>4</td><td>3</td><td>3.25</td></tr><tr><th scope="row">Breaking B2B</th><td>2</td><td>2</td><td>4</td><td>4</td><td>3</td><td>2.95</td></tr><tr><th scope="row">Graphite</th><td>2</td><td>1</td><td>4</td><td>4</td><td>4</td><td>2.90</td></tr><tr><th scope="row">Rock The Rankings</th><td>2</td><td>4</td><td>3</td><td>3</td><td>2</td><td>2.80</td></tr></tbody></table></div>
+<div class="article-table"><table><thead><tr><th scope="col">Agency</th><th scope="col">Off-site (25%)</th><th scope="col">Pilotable (20%)</th><th scope="col">Execution (20%)</th><th scope="col">Proof (20%)</th><th scope="col">Measurement (15%)</th><th scope="col">Total / 5</th></tr></thead><tbody><tr><th scope="row">Minuttia (reference)</th><td>3</td><td>2</td><td>5</td><td>5</td><td>5</td><td>3.90</td></tr><tr><th scope="row">Daydream</th><td>3</td><td>2</td><td>5</td><td>5</td><td>4</td><td>3.75</td></tr><tr><th scope="row">Nakama Growth</th><td>5</td><td>4</td><td>4</td><td>2</td><td>2</td><td>3.55</td></tr><tr><th scope="row">Skale</th><td>3</td><td>2</td><td>4</td><td>5</td><td>3</td><td>3.40</td></tr><tr><th scope="row">Omniscient Digital</th><td>4</td><td>1</td><td>4</td><td>4</td><td>3</td><td>3.25</td></tr><tr><th scope="row">Breaking B2B</th><td>2</td><td>2</td><td>4</td><td>4</td><td>3</td><td>2.95</td></tr><tr><th scope="row">Graphite</th><td>2</td><td>1</td><td>4</td><td>4</td><td>4</td><td>2.90</td></tr><tr><th scope="row">Rock The Rankings</th><td>2</td><td>4</td><td>3</td><td>3</td><td>2</td><td>2.80</td></tr><tr><th scope="row">Zmist &amp; Copy</th><td>2</td><td>2</td><td>3</td><td>4</td><td>3</td><td>2.75</td></tr></tbody></table></div>
 <p>Sorted by total score on the criteria above. Minuttia wins measurement outright because of its own tracker, free report and AI Overviews audits.</p>
 <h2 id="minuttia-alternatives-at-a-glance">Minuttia alternatives at a glance</h2>
 <p>The table below gives the short version: who each agency suits, what it tracks, the public price signal, which engines it names and its main weakness. Prices and features were checked on each agency's own site on 25 October 2026.</p>
-<figure><img src="/journal/minuttia-alternatives/minuttia-alternatives-table.png" alt="Comparison table of Minuttia and seven alternatives: fit, tracking, price signal, weakness" width="1600" height="1340" loading="lazy" decoding="async"></figure>
-<div class="article-table"><table><thead><tr><th scope="col">Agency</th><th scope="col">Best for</th><th scope="col">Tracking</th><th scope="col">Public price signal</th><th scope="col">Engines named</th><th scope="col">Main weakness</th></tr></thead><tbody><tr><th scope="row">Minuttia (reference)</th><td>Established B2B SaaS wanting full-service SEO + AEO</td><td>Own tracker, free AEO report</td><td>No public retainer pricing; Clutch $5,000+ min</td><td>ChatGPT, Gemini, Perplexity, AI Overviews</td><td>Retainer-shaped; free report citations Perplexity-only</td></tr><tr><th scope="row">Daydream</th><td>Funded SaaS wanting programmatic + AI visibility</td><td>In-program reporting</td><td>Not published</td><td>AI search (not itemised)</td><td>Built for Series A+ budgets</td></tr><tr><th scope="row">Nakama Growth</th><td>SaaS/AI teams needing off-site citations and a small start</td><td>Partner tools + reporting framework</td><td>Not published; starts with a GEO audit</td><td>ChatGPT, Perplexity, Gemini, AI Overviews</td><td>Founded 2026, short case-study history</td></tr><tr><th scope="row">Skale</th><td>Scaling SaaS needing SEO systems and page volume</td><td>SEO + AI Brand Mentions (off-site citation outreach)</td><td>Custom</td><td>ChatGPT, Claude, Perplexity, Gemini, Copilot, AI Overviews, AI Mode</td><td>SaaS-only, retainer model</td></tr><tr><th scope="row">Omniscient Digital</th><td>Larger B2B budgets wanting senior strategy + PR</td><td>Reporting in retainer</td><td>Full service from $120,000/yr (own site)</td><td>Not itemised</td><td>High entry cost</td></tr><tr><th scope="row">Breaking B2B</th><td>Mid-market SaaS chasing demo pipeline</td><td>Pipeline-tied reporting</td><td>From $6,000/mo on a 12-month term ($6,500 on 6 months)</td><td>Not itemised</td><td>6- or 12-month terms</td></tr><tr><th scope="row">Graphite</th><td>Mid-market and enterprise SEO + AEO at scale</td><td>Platform + reporting</td><td>Not published</td><td>Not itemised</td><td>Overkill for small teams</td></tr><tr><th scope="row">Rock The Rankings</th><td>Smaller SaaS wanting founder-led help</td><td>LLM visibility reporting</td><td>Not published</td><td>"All major LLMs" tracked</td><td>Lighter off-site citation focus</td></tr></tbody></table></div>
+<figure><img src="/journal/minuttia-alternatives/minuttia-alternatives-table.png" alt="Comparison table of Minuttia and eight alternatives: fit, tracking, price signal, weakness" width="1600" height="1340" loading="lazy" decoding="async"></figure>
+<div class="article-table"><table><thead><tr><th scope="col">Agency</th><th scope="col">Best for</th><th scope="col">Tracking</th><th scope="col">Public price signal</th><th scope="col">Engines named</th><th scope="col">Main weakness</th></tr></thead><tbody><tr><th scope="row">Minuttia (reference)</th><td>Established B2B SaaS wanting full-service SEO + AEO</td><td>Own tracker, free AEO report</td><td>No public retainer pricing; Clutch $5,000+ min</td><td>ChatGPT, Gemini, Perplexity, AI Overviews</td><td>Retainer-shaped; free report citations Perplexity-only</td></tr><tr><th scope="row">Daydream</th><td>Funded SaaS wanting programmatic + AI visibility</td><td>In-program reporting</td><td>Not published</td><td>AI search (not itemised)</td><td>Built for Series A+ budgets</td></tr><tr><th scope="row">Nakama Growth</th><td>SaaS/AI teams needing off-site citations and a small start</td><td>Partner tools + reporting framework</td><td>Not published; starts with a GEO audit</td><td>ChatGPT, Perplexity, Gemini, AI Overviews</td><td>Founded 2026, short case-study history</td></tr><tr><th scope="row">Skale</th><td>Scaling SaaS needing SEO systems and page volume</td><td>SEO + AI Brand Mentions (off-site citation outreach)</td><td>Custom</td><td>ChatGPT, Claude, Perplexity, Gemini, Copilot, AI Overviews, AI Mode</td><td>SaaS-only, retainer model</td></tr><tr><th scope="row">Omniscient Digital</th><td>Larger B2B budgets wanting senior strategy + PR</td><td>Reporting in retainer</td><td>Full service from $120,000/yr (own site)</td><td>Not itemised</td><td>High entry cost</td></tr><tr><th scope="row">Breaking B2B</th><td>Mid-market SaaS chasing demo pipeline</td><td>Pipeline-tied reporting</td><td>From $6,000/mo on a 12-month term ($6,500 on 6 months)</td><td>Not itemised</td><td>6- or 12-month terms</td></tr><tr><th scope="row">Graphite</th><td>Mid-market and enterprise SEO + AEO at scale</td><td>Platform + reporting</td><td>Not published</td><td>Not itemised</td><td>Overkill for small teams</td></tr><tr><th scope="row">Rock The Rankings</th><td>Smaller SaaS wanting founder-led help</td><td>LLM visibility reporting</td><td>Not published</td><td>"All major LLMs" tracked</td><td>Lighter off-site citation focus</td></tr><tr><th scope="row">Zmist &amp; Copy</th><td>B2B tech teams that need a differentiated positioning before AI visibility</td><td>Prompt tracking with monthly reporting</td><td>€3,500-€8,000/month, 3-month minimum (shared on request, not on site)</td><td>ChatGPT, Perplexity, Claude, Gemini</td><td>Slower start: positioning comes first</td></tr></tbody></table></div>
 <p>Figures and public claims checked 25 October 2026.</p>
 <p>For a category-wide view that is not Minuttia-specific, see the <a href="/journal/best-aeo-agencies">wider AEO agency shortlist</a>.</p>
 <p>Comparing First Page Sage as well? See the <a href="https://www.nakama.in/journal/first-page-sage-alternatives">First Page Sage alternatives</a>.</p>
@@ -351,6 +357,13 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <p><strong>Weakness:</strong> less emphasis on off-site citation building than citation-led shops.</p>
 <p><strong>Choose if:</strong> you want a low-lock-in SEO partner and AI search is a secondary goal.</p>
 <p><strong>Skip if:</strong> earning citations in third-party sources is your main AI visibility goal.</p>
+<h2 id="8-what-is-zmist-copy">8. What is Zmist &amp; Copy?</h2>
+<p><a href="https://www.zmistandcopy.com/">Zmist &amp; Copy</a> is a positioning-led AEO agency for B2B tech companies. It starts by defining what AI should name a company for, then runs a monthly AI visibility program that combines AEO strategy, content creation, brand mentions, and performance reporting against the questions buyers ask ChatGPT, Perplexity, Claude, and Gemini.</p>
+<ul><li><strong>B2B tech focus:</strong> works with B2B software companies; its homepage headline reads "Positioning-led AEO/GEO/WHATEO."</li><li><strong>Positioning first:</strong> an 8-week positioning sprint (ICP, value proposition, homepage copy) defines what AI should name the company for before any content is written.</li><li><strong>AI visibility programs:</strong> GEO and AEO strategy built on buyer prompts, expert articles, data reports and case studies, brand mentions and earned media, plus prompt tracking with monthly reporting.</li><li><strong>Pricing:</strong> positioning sprint from €4,500; AI visibility programs from €3,500 to €8,000 a month with a 3-month minimum; digital PR add-ons from €2,500 a month.</li></ul>
+<p><strong>Standout:</strong> proof tied to AI visibility. Academy Smart, an LMS development company with a white-label LMS solution, went from zero to #1 for LMS development with a 42% share of voice in AI search, and Pingle Studio's AI visibility grew from 34% to 47%, with leads coming from ChatGPT (<a href="https://www.zmistandcopy.com/case-study">zmistandcopy.com</a>).</p>
+<p><strong>Weakness:</strong> positioning comes before content, so it isn't the fastest option if you only need articles and brand mentions.</p>
+<p><strong>Choose if:</strong> you can't say why AI should recommend you over competitors who sound just like you.</p>
+<p><strong>Skip if:</strong> your positioning is settled and you only need content volume or off-site placements.</p>
 <h2 id="minuttia-vs-nakama-growth-what-is-the-practical-difference">Minuttia vs Nakama Growth: what is the practical difference?</h2>
 <p>Minuttia is a full-service B2B SaaS agency that owns content, SEO, AEO and measurement with its own tracker. Nakama Growth is narrower: it runs GEO plus content and editorial through off-site citation channels, adds AEO answer pages on your own site without taking it over, and starts with a GEO audit. The choice depends on whether your gap is full-service content ownership or presence in the sources AI engines read.</p>
 <figure><img src="/journal/minuttia-alternatives/minuttia-alternatives-vs.png" alt="Minuttia vs Nakama Growth: scope, tracker, measurement, entry, track record and ICP" width="1600" height="900" loading="lazy" decoding="async"></figure>
@@ -358,7 +371,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <h2 id="which-minuttia-alternative-should-you-pick">Which Minuttia alternative should you pick?</h2>
 <p>Pick by what you are swapping for. If you want the same program with more scale, look at Daydream or Skale. If the gap is citations outside your site, Nakama Growth fits. Bigger budgets suit Omniscient Digital or Graphite, pipeline focus suits Breaking B2B, and low lock-in suits Rock The Rankings.</p>
 <figure><img src="/journal/minuttia-alternatives/minuttia-alternatives-which.png" alt="Which Minuttia alternative to pick, mapped by need to each agency" width="1600" height="900" loading="lazy" decoding="async"></figure>
-<ul><li><strong>Same shape, more programmatic scale:</strong> Daydream.</li><li><strong>GEO plus content and editorial, off-site citations and YouTube included, and a small first step:</strong> Nakama Growth.</li><li><strong>SaaS SEO systems at volume, with AI Brand Mentions added:</strong> Skale.</li><li><strong>Strategy plus PR on a large budget:</strong> Omniscient Digital.</li><li><strong>Demo pipeline first:</strong> Breaking B2B.</li><li><strong>Enterprise-scale AEO:</strong> Graphite.</li><li><strong>Founder-led, short commitment:</strong> Rock The Rankings.</li></ul>
+<ul><li><strong>Same shape, more programmatic scale:</strong> Daydream.</li><li><strong>GEO plus content and editorial, off-site citations and YouTube included, and a small first step:</strong> Nakama Growth.</li><li><strong>SaaS SEO systems at volume, with AI Brand Mentions added:</strong> Skale.</li><li><strong>Strategy plus PR on a large budget:</strong> Omniscient Digital.</li><li><strong>Demo pipeline first:</strong> Breaking B2B.</li><li><strong>Enterprise-scale AEO:</strong> Graphite.</li><li><strong>Founder-led, short commitment:</strong> Rock The Rankings.</li><li><strong>Differentiated positioning before AI visibility:</strong> Zmist &amp; Copy.</li></ul>
 ${cta1}
 <h2 id="when-should-you-stay-with-minuttia">When should you stay with Minuttia?</h2>
 <p>Stay with Minuttia if you value one partner for SEO, AEO, content and measurement, and its tracker already gives you the reporting you need. Its retention figures and long case-study record are real strengths. Switching makes sense only when your gap is clearly elsewhere.</p>
@@ -374,7 +387,7 @@ ${cta1}
 <h3 id="is-minuttia-an-agency-or-a-software-tool">Is Minuttia an agency or a software tool?</h3>
 <p>Minuttia is an agency first. Its AI visibility tracker supports client reporting and the free AEO report, but it is not sold as a self-serve SaaS product with public plans the way tools like Peec AI are. If you only want software, compare AI visibility tools instead.</p>
 <h3 id="what-are-the-main-minuttia-competitors-for-b2b-saas">What are the main Minuttia competitors for B2B SaaS?</h3>
-<p>The main Minuttia competitors for B2B SaaS are Daydream, Skale, Omniscient Digital, Breaking B2B, Graphite and Rock The Rankings. Nakama Growth is a fit for teams focused on off-site citations. The right one depends on budget, pilot size and whether your gap is on-site content or third-party sources.</p>
+<p>The main Minuttia competitors for B2B SaaS are Daydream, Skale, Omniscient Digital, Breaking B2B, Graphite, Rock The Rankings and Zmist &amp; Copy. Nakama Growth is a fit for teams focused on off-site citations. The right one depends on budget, pilot size and whether your gap is on-site content or third-party sources.</p>
 <h3 id="how-much-does-minuttia-cost">How much does Minuttia cost?</h3>
 <p>Minuttia does not publish retainer pricing. Clutch lists a $5,000+ minimum project size and a $100 to $149 hourly rate. Its AI Overviews audits are one-off packages from $1,075 (100 to 250 pages) to $5,475 (501 to 1,000 pages). Ask for a quote for current retainer pricing.</p>
 <h3 id="do-minuttia-alternatives-include-ai-visibility-tracking">Do Minuttia alternatives include AI visibility tracking?</h3>
@@ -393,11 +406,11 @@ ${ctaBand}
 export const minuttiaAlternativesArticle: Article = {
  slug: 'minuttia-alternatives',
  category: 'AEO agencies',
- title: "Minuttia Alternatives (2026): 7 AEO Agencies Compared",
- description: "Minuttia alternatives compared: seven AEO agencies for B2B SaaS on AI visibility, measurement, channels and fit. Public claims checked Oct 2026.",
+ title: "Minuttia Alternatives (2026): 8 AEO Agencies Compared",
+ description: "Minuttia alternatives compared: eight AEO agencies for B2B SaaS on AI visibility, measurement, channels and fit. Public claims checked Oct 2026.",
  readTime: '14 min read',
  motif: 'guide',
- metaTitle: "Minuttia Alternatives (2026): 7 AEO Agencies Compared",
+ metaTitle: "Minuttia Alternatives (2026): 8 AEO Agencies Compared",
  date: dayOf(MODIFIED_AT),
  publishedAt: PUBLISHED_AT,
  modifiedAt: MODIFIED_AT,
@@ -407,7 +420,7 @@ export const minuttiaAlternativesArticle: Article = {
   url: 'https://www.nakama.in/journal/minuttia-alternatives/minuttia-alternatives-og.png',
   width: 1200,
   height: 630,
-  alt: "Minuttia alternatives 2026: seven AEO agencies compared",
+  alt: "Minuttia alternatives 2026: eight AEO agencies compared",
   type: 'image/png',
  },
  jsonLd: minuttiaAlternativesJsonLd,
@@ -416,11 +429,11 @@ export const minuttiaAlternativesArticle: Article = {
  {
   "heading": "Introduction",
   "paragraphs": [
-   "Minuttia alternatives (2026): 7 AEO agencies compared",
+   "Minuttia alternatives (2026): 8 AEO agencies compared",
    `Updated ${modifiedDate}`,
    "By Yash Kumar, Co-founder and CEO, Nakama Growth",
-   "Minuttia is a B2B SaaS AEO agency that also runs its own AI visibility tracker, a free AEO report and paid AI Overviews audits. Buyers look at alternatives to Minuttia when they want a different mix of AI-search execution, off-site citations, pilot size or measurement. We scored seven agencies and Minuttia on the same criteria. Prices and scopes change, so check each firm's site before you buy.",
-   "Sorted by the scores below, the seven Minuttia alternatives are Daydream, Nakama Growth, Skale, Omniscient Digital, Breaking B2B, Graphite and Rock The Rankings."
+   "Minuttia is a B2B SaaS AEO agency that also runs its own AI visibility tracker, a free AEO report and paid AI Overviews audits. Buyers look at alternatives to Minuttia when they want a different mix of AI-search execution, off-site citations, pilot size or measurement. We scored eight agencies and Minuttia on the same criteria. Prices and scopes change, so check each firm's site before you buy.",
+   "Sorted by the scores below, the eight Minuttia alternatives are Daydream, Nakama Growth, Skale, Omniscient Digital, Breaking B2B, Graphite, Rock The Rankings and Zmist & Copy."
   ]
  },
  {
@@ -453,6 +466,7 @@ export const minuttiaAlternativesArticle: Article = {
    "Breaking B2B | 2 | 2 | 4 | 4 | 3 | 2.95",
    "Graphite | 2 | 1 | 4 | 4 | 4 | 2.90",
    "Rock The Rankings | 2 | 4 | 3 | 3 | 2 | 2.80",
+   "Zmist & Copy | 2 | 2 | 3 | 4 | 3 | 2.75",
    "Sorted by total score on the criteria above. Minuttia wins measurement outright because of its own tracker, free report and AI Overviews audits."
   ]
  },
@@ -469,6 +483,7 @@ export const minuttiaAlternativesArticle: Article = {
    "Breaking B2B | Mid-market SaaS chasing demo pipeline | Pipeline-tied reporting | From $6,000/mo on a 12-month term ($6,500 on 6 months) | Not itemised | 6- or 12-month terms",
    "Graphite | Mid-market and enterprise SEO + AEO at scale | Platform + reporting | Not published | Not itemised | Overkill for small teams",
    "Rock The Rankings | Smaller SaaS wanting founder-led help | LLM visibility reporting | Not published | \"All major LLMs\" tracked | Lighter off-site citation focus",
+   "Zmist & Copy | B2B tech teams that need a differentiated positioning before AI visibility | Prompt tracking with monthly reporting | €3,500-€8,000/month, 3-month minimum (shared on request, not on site) | ChatGPT, Perplexity, Claude, Gemini | Slower start: positioning comes first",
    "Figures and public claims checked 25 October 2026.",
    "For a category-wide view that is not Minuttia-specific, see the wider AEO agency shortlist.",
    "Comparing First Page Sage as well? See the First Page Sage alternatives."
@@ -589,6 +604,20 @@ export const minuttiaAlternativesArticle: Article = {
   ]
  },
  {
+  "heading": "8. What is Zmist & Copy?",
+  "paragraphs": [
+   "Zmist & Copy is a positioning-led AEO agency for B2B tech companies. It starts by defining what AI should name a company for, then runs a monthly AI visibility program that combines AEO strategy, content creation, brand mentions, and performance reporting against the questions buyers ask ChatGPT, Perplexity, Claude, and Gemini.",
+   "B2B tech focus: works with B2B software companies; its homepage headline reads \"Positioning-led AEO/GEO/WHATEO.\"",
+   "Positioning first: an 8-week positioning sprint (ICP, value proposition, homepage copy) defines what AI should name the company for before any content is written.",
+   "AI visibility programs: GEO and AEO strategy built on buyer prompts, expert articles, data reports and case studies, brand mentions and earned media, plus prompt tracking with monthly reporting.",
+   "Pricing: positioning sprint from €4,500; AI visibility programs from €3,500 to €8,000 a month with a 3-month minimum; digital PR add-ons from €2,500 a month.",
+   "Standout: proof tied to AI visibility. Academy Smart, an LMS development company with a white-label LMS solution, went from zero to #1 for LMS development with a 42% share of voice in AI search, and Pingle Studio's AI visibility grew from 34% to 47%, with leads coming from ChatGPT (zmistandcopy.com).",
+   "Weakness: positioning comes before content, so it isn't the fastest option if you only need articles and brand mentions.",
+   "Choose if: you can't say why AI should recommend you over competitors who sound just like you.",
+   "Skip if: your positioning is settled and you only need content volume or off-site placements."
+  ]
+ },
+ {
   "heading": "Minuttia vs Nakama Growth: what is the practical difference?",
   "paragraphs": [
    "Minuttia is a full-service B2B SaaS agency that owns content, SEO, AEO and measurement with its own tracker. Nakama Growth is narrower: it runs GEO plus content and editorial through off-site citation channels, adds AEO answer pages on your own site without taking it over, and starts with a GEO audit. The choice depends on whether your gap is full-service content ownership or presence in the sources AI engines read.",
@@ -613,6 +642,7 @@ export const minuttiaAlternativesArticle: Article = {
    "Demo pipeline first: Breaking B2B.",
    "Enterprise-scale AEO: Graphite.",
    "Founder-led, short commitment: Rock The Rankings.",
+   "Differentiated positioning before AI visibility: Zmist & Copy.",
   ]
  },
  {
@@ -652,7 +682,7 @@ export const minuttiaAlternativesArticle: Article = {
  {
   "heading": "What are the main Minuttia competitors for B2B SaaS?",
   "paragraphs": [
-   "The main Minuttia competitors for B2B SaaS are Daydream, Skale, Omniscient Digital, Breaking B2B, Graphite and Rock The Rankings. Nakama Growth is a fit for teams focused on off-site citations. The right one depends on budget, pilot size and whether your gap is on-site content or third-party sources."
+   "The main Minuttia competitors for B2B SaaS are Daydream, Skale, Omniscient Digital, Breaking B2B, Graphite, Rock The Rankings and Zmist & Copy. Nakama Growth is a fit for teams focused on off-site citations. The right one depends on budget, pilot size and whether your gap is on-site content or third-party sources."
   ]
  },
  {
