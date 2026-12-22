@@ -167,7 +167,7 @@ const articleLd = {
      "@type": "ListItem",
      "position": 8,
      "name": "Zmist & Copy",
-     "url": "https://www.zmistandcopy.com/"
+     "url": "https://www.nakama.in/journal/minuttia-alternatives#8-what-is-zmist-copy"
     }
    ]
   },
