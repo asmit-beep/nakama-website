@@ -7,8 +7,8 @@ import {journalCta, QUOTE_URL, stripJournalCta} from './cta';
  * og/article times and, because PREVIEW is false, the sitemap lastmod via `date`.
  * Publish dates are set to the real ship time in the final commit before merge.
  */
-const PUBLISHED_AT = '2026-12-22T20:16:50+05:30';
-const MODIFIED_AT = '2026-12-22T20:16:50+05:30';
+const PUBLISHED_AT = '2026-12-23T00:19:40+05:30';
+const MODIFIED_AT = '2026-12-23T00:19:40+05:30';
 const PREVIEW = false;
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
@@ -222,7 +222,7 @@ ${h2("Does LinkedIn help AI visibility?")}
 <p>LinkedIn helps AI visibility when you publish original, public B2B content that answers buyer questions directly, though its citation share shifted meaningfully across 2026.</p>
 <p>Early-2026 studies placed LinkedIn near the top of AI search citations. <a href="https://www.semrush.com/blog/linkedin-ai-visibility-study/" target="_blank" rel="noopener">Semrush (Mar 2026)</a> analyzed 325,000 prompts across 12 industries (Jan-Feb 2026, with LinkedIn) and ranked LinkedIn #2 across ChatGPT Search, Google AI Mode, and Perplexity (~11% of responses), with semantic similarity of 0.57-0.60 versus Reddit (0.53-0.54) and Quora (0.435).</p>
 <p>Professional-query data told a similar story. <a href="https://www.tryprofound.com/blog/linkedin-is-the-most-cited-domain-for-professional-queries-in-ai-search" target="_blank" rel="nofollow noopener">Profound (Mar 2026)</a> (1.4M citations, six models) ranked LinkedIn #1 for professional queries and tracked its ChatGPT rank rising from ~#11 (Nov 2025) to ~#5 (Feb 2026). A later <a href="https://enterprise.semrush.com/resources/article/linkedin-youtube-ai-search/" target="_blank" rel="noopener">Semrush Enterprise report (Aug 2026)</a> (~126M US prompts) showed single LinkedIn pieces cited across 517 to 557 separate prompts.</p>
-<p>Later-2026 data is more selective. On 116 fixed prompts tracked monthly across four engines, <a href="https://cloro.dev/blog/linkedin-articles-vs-posts/" target="_blank" rel="nofollow noopener">cloro (Oct 2026)</a> found LinkedIn's answer share dropped from 13.8% (Feb) to 4.8% (Jul), ranking #14 overall (1.61% of 390,151 August answers) behind YouTube (14.07%) and Reddit (11.30%).</p>
+<p>Later-2026 data is more selective. On 116 fixed prompts tracked monthly across four engines, <a href="https://cloro.com/blog/linkedin-articles-vs-posts/" target="_blank" rel="nofollow noopener">cloro (Oct 2026)</a> found LinkedIn's answer share dropped from 13.8% (Feb) to 4.8% (Jul), ranking #14 overall (1.61% of 390,151 August answers) behind YouTube (14.07%) and Reddit (11.30%).</p>
 <p>B2B SaaS buyer prompts still show meaningful LinkedIn presence, especially in Google's AI surfaces. <a href="https://www.rocktherankings.com/research/linkedin-g2-ai-search-citations" target="_blank" rel="nofollow noopener">Rock The Rankings (Dec 2026)</a> (177,688 B2B SaaS buyer answers) found LinkedIn in 10.2% of AI Mode answers, 4.9% of AI Overviews, 4.8% of Perplexity answers, and 1.0% of ChatGPT answers, compared with G2 at 7.5%-9.3% across every engine.</p>
 <p>LinkedIn is no longer an automatic #2 shortcut across every query. It remains a strong B2B layer alongside <a href="https://www.nakama.in/journal/does-youtube-help-ai-visibility">YouTube for AI visibility</a> and <a href="https://www.nakama.in/services/reddit">Reddit, Quora, and the niche communities AI engines cite</a>.</p>
 ${h2("Which AI engines cite LinkedIn?")}
@@ -231,7 +231,7 @@ ${h2("Which AI engines cite LinkedIn?")}
 <tr><td>Semrush (Mar 2026)</td><td>325K prompts (% responses)</td><td>13.5%</td><td>Not tracked</td><td>5.3%</td><td>14.3%</td><td>Not tracked</td></tr>
 <tr><td><a href="https://otterly.ai/blog/linkedin-ai-search-citations-study/" target="_blank" rel="nofollow noopener">OtterlyAI</a> (Jun 2026)</td><td>1.31M LinkedIn cites (% share)</td><td>9.0%</td><td>22.2%</td><td>43.3%</td><td>18.7%</td><td>0.01%</td></tr>
 <tr><td><a href="https://knowatoa.com/reports/linkedin-citations" target="_blank" rel="nofollow noopener">Knowatoa</a> (Jun 2026)</td><td>90-day multi-engine (% all cites)</td><td>1.3%</td><td>1.1%</td><td>0.7%</td><td>0.2%</td><td>Not listed</td></tr>
-<tr><td><a href="https://www.meltwater.com/en/blog/ai-search-visibility-report-august-2026" target="_blank" rel="noopener">Meltwater</a> (Sep 2026)</td><td>~7.3M cites, consumer mix (count)</td><td>13,855</td><td>8,232</td><td>69,302 (~69%)</td><td>0</td><td>0</td></tr>
+<tr><td><a href="https://www.meltwater.com/en/intelligence-hub/ai-search-visibility-report-august-2026" target="_blank" rel="noopener">Meltwater</a> (Sep 2026)</td><td>~7.3M cites, consumer mix (count)</td><td>13,855</td><td>8,232</td><td>69,302 (~69%)</td><td>0</td><td>0</td></tr>
 <tr><td><a href="https://www.suffdigital.com/resources/data-studies/linkedin-citations-ai-business-answers" target="_blank" rel="nofollow noopener">Suff Digital</a> (Sep 2026)</td><td>4,966 business answers (% answers)</td><td>2.6%</td><td>2.5%</td><td>4.0%</td><td>0.3%</td><td>0.0%</td></tr>
 <tr><td>Rock The Rankings (Dec 2026)</td><td>177,688 SaaS answers (% answers)</td><td>10.2%</td><td>4.9%</td><td>4.8%</td><td>1.0%</td><td>0.0%</td></tr>
 <tr><td>Nakama Growth OpenSEO (16 Dec 2026)</td><td>110 US agency answers (small sample)</td><td>3 (4 cites)</td><td>9</td><td>Not tracked</td><td>1 (branded)</td><td>0</td></tr>
