@@ -346,7 +346,7 @@ ${ul([
 ${figure(`${SLUG}-exploration`, EXPLORE_ALT, 1200, 675)}
 ${h2('Where do AI Overviews and AI Mode clicks show up in GA4?')}
 <p>AI Overview traffic in GA4 does not get its own channel, and neither do AI Mode clicks. Google's channel definitions put both inside <strong>Organic Search</strong>, with source google and medium organic, and no GA4 dimension splits them out (${link('https://support.google.com/analytics/answer/9756891?hl=en', 'Google Analytics Help')}).</p>
-<p>Read them in Search Console instead. As of 1 December 2026, Google says the generative AI performance report has "added clicks and average CTR metrics," the Insights report is gaining generative AI impressions and impression share, and a cross-property performance report with a generative AI breakout is rolling out gradually (${link('https://developers.google.com/search/blog/2026/12/the-ai-search-conversation', 'Google Search Central')}).</p>
+<p>Read them in Search Console instead. As of 1 December 2026, Google says the generative AI performance report has "added clicks and average CTR metrics," the Insights report is gaining generative AI impressions and impression share, and a cross-property performance report with a generative AI breakout is rolling out gradually (${link('https://developers.google.com/search/blog/2026/12/the-ai-search-conversation', 'Google Search Central')}). For the AI Mode side of that tracking, see <a href="https://www.nakama.in/journal/how-to-rank-in-google-ai-mode">how to rank in Google AI Mode</a>.</p>
 <p>So a complete "AI traffic" number is two numbers from two tools:</p>
 ${table(
  ['Where the click starts', 'Read it in', 'Shows as'],
