@@ -330,7 +330,7 @@ export default function ContentServices() {
       {faq.map(([q, a], i) => (
        <details key={q} open={i === 0}>
         <summary>{q}</summary>
-        <p>{a}</p>
+        <p>{q === 'Where can we publish it?' ? <>Anywhere you choose: your site, a partner blog, Medium, <Link href="/journal/does-linkedin-help-ai-visibility">LinkedIn</Link> or a guest post you arrange.</> : a}</p>
        </details>
       ))}
      </div>

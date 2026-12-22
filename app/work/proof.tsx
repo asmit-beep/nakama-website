@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import {proofClients} from '../proof-data';
 import {CLIENT_DIM, CLIENT_LOGO, SECTOR, clientSlug} from './copy';
 
@@ -76,7 +77,7 @@ export function ProofBoard() {
                   <div className="wb-body">
                     <span className="wb-platform">{e.platform}</span>
                     <div className="wb-query"><span className="wb-q-ico" aria-hidden="true">⌕</span>{e.query}</div>
-                    <p>{e.description}</p>
+                    <p>{e.description}{e.query === 'Top RFP Software in 2026' && e.description.includes('LinkedIn comparison') && <> See <Link href="/journal/does-linkedin-help-ai-visibility">how LinkedIn helps AI visibility</Link>.</>}</p>
                     <div className="wb-actions">
                       <button type="button" data-copy={e.query}>Copy query</button>
                       <a href={run.href} target="_blank" rel="nofollow noopener noreferrer">{run.label}<span className="ext" aria-hidden="true"> ↗</span><span className="wb-sr"> (opens in a new tab)</span></a>

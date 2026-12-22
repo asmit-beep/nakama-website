@@ -277,7 +277,7 @@ export default function GeoServices() {
        <tbody>
         {included.map(([name, what, get]) => (
          <tr key={name}>
-          <th scope="row">{includedLinks[name] ? <Link href={includedLinks[name]}>{name}</Link> : name}</th>
+          <th scope="row">{includedLinks[name] ? <Link href={includedLinks[name]}>{name}</Link> : name === "Medium, Substack and LinkedIn" ? <>Medium, Substack and <Link href="/journal/does-linkedin-help-ai-visibility">LinkedIn</Link></> : name}</th>
           <td data-label="What it is">{what}</td>
           <td data-label="What you get">{get}</td>
          </tr>
