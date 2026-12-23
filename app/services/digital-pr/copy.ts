@@ -111,7 +111,7 @@ export const FAQ = [
  ['Is this safe for Google?', 'We follow an editorial standard: relevant sites, real articles, in-body links that help the reader, and no PBNs or link farms. That keeps the work close to how editorial links are earned, though no one controls how Google weighs them.'],
  ['Do you offer white-label Digital PR for agencies?', 'Yes. Agencies can resell the same placement-led service under their own brand, with the same site approval and monthly live URL report.'],
  ['Which pages should links point at?', 'The pages your brief names: often product, feature and revenue pages, plus key pillars, not only the blog. We agree targets in discovery and show them on every prospect.'],
- ['Can Digital PR help us show up in AI answers?', 'It can support it. Placements on relevant sites are one input to how AI answers find a brand, but not the whole system. For that, see our GEO services.'],
+ ['Can Digital PR help us show up in AI answers?', 'It can support it. Placements on relevant sites are one input to how AI answers find a brand, but not the whole system. For that, see our GEO services. See the [2026 data on whether digital PR helps AI visibility](/journal/does-digital-pr-help-ai-visibility).'],
  ['Do you work outside SaaS, tech and AI?', 'Sometimes. SaaS, tech and AI are our focus, and we also take vertical B2B companies with revenue pages. We do not take local, casino, CBD, adult or crypto-pump work.'],
  ['Do you guarantee DR, placements or rankings?', 'No. We do not promise DR, link counts or rankings. We promise the process: vetted sites, your approval before outreach, in-body links and a live URL report each month.'],
 ] as const;

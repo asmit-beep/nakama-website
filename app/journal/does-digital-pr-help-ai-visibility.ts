@@ -9,8 +9,8 @@ import {stripJournalCta} from './cta';
  * PREVIEW false (as on the LinkedIn post): indexable once merged, and listed in the sitemap, llms files, RSS, resources and the author index.
  * Hero/OG (Gate-mark) and the 2 data charts are wired in.
  */
-const PUBLISHED_AT = '2026-12-23T22:12:04+05:30';
-const MODIFIED_AT = '2026-12-23T22:12:04+05:30';
+const PUBLISHED_AT = '2026-12-23T22:49:34+05:30';
+const MODIFIED_AT = '2026-12-23T22:49:34+05:30';
 const PREVIEW = false;
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
