@@ -40,6 +40,7 @@ import {pepperVsTripledartArticle} from './pepper-vs-tripledart';
 import {chatgptAdsIndiaArticle} from './chatgpt-ads-india';
 import {howToRankInGoogleAiModeArticle} from './how-to-rank-in-google-ai-mode';
 import {doesLinkedinHelpAiVisibilityArticle} from './does-linkedin-help-ai-visibility';
+import {doesDigitalPrHelpAiVisibilityArticle} from './does-digital-pr-help-ai-visibility';
 export type Article={
  slug:string,category:string,title:string,description:string,readTime:string,motif:string,
  sections:{heading:string,paragraphs:string[]}[],
@@ -72,6 +73,7 @@ export type Article={
  coverImage?:{src:string,width:number,height:number,alt?:string},
 };
 export const articles:Article[]=[
+ doesDigitalPrHelpAiVisibilityArticle,
  doesLinkedinHelpAiVisibilityArticle,
  howToRankInGoogleAiModeArticle,
  chatgptAdsIndiaArticle,
