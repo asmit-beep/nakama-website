@@ -1,5 +1,5 @@
 import type {Metadata} from 'next';
-import {Fragment} from 'react';
+import {Fragment, type ReactNode} from 'react';
 import Link from 'next/link';
 import {pageMeta, Crumbs, JsonLd, abs, SITE_URL} from '@/lib/seo';
 import {Shell} from '../../site';
@@ -49,10 +49,28 @@ const webPageLd = {
  mainEntity: {'@id': abs(`${SLUG}#service`)},
 };
 
+/** Copy tokens: [text](/path) renders as a link on the page and as plain text in the FAQ schema. */
+const plain = (s: string) => s.replace(/\[([^\]]+)\]\(([^)]+)\)/g, '$1');
+
+function Rich({text}: {text: string}) {
+ const out: ReactNode[] = [];
+ const re = /\[([^\]]+)\]\(([^)]+)\)/g;
+ let last = 0;
+ let m: RegExpExecArray | null;
+ let k = 0;
+ while ((m = re.exec(text))) {
+  if (m.index > last) out.push(text.slice(last, m.index));
+  out.push(<Link key={k++} href={m[2]}>{m[1]}</Link>);
+  last = m.index + m[0].length;
+ }
+ if (last < text.length) out.push(text.slice(last));
+ return <>{out}</>;
+}
+
 const faqLd = {
  '@context': 'https://schema.org',
  '@type': 'FAQPage',
- mainEntity: FAQ.map(([name, text]) => ({'@type': 'Question', name, acceptedAnswer: {'@type': 'Answer', text}})),
+ mainEntity: FAQ.map(([name, text]) => ({'@type': 'Question', name, acceptedAnswer: {'@type': 'Answer', text: plain(text)}})),
 };
 
 function Ctas() {
@@ -269,7 +287,7 @@ export default function DigitalPrServices() {
          {FAQ.map(([q, a], i) => (
           <details key={q} open={i === 0}>
            <summary>{q}</summary>
-           <p>{a}</p>
+           <p><Rich text={a} /></p>
           </details>
          ))}
         </div>
