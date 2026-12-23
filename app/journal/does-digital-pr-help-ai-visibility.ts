@@ -7,7 +7,7 @@ import {stripJournalCta} from './cta';
  * og/article times and the sitemap lastmod via `date`.
  * Publish dates are set to the real ship time in the final commit before merge.
  * PREVIEW false (as on the LinkedIn post): indexable once merged, and listed in the sitemap, llms files, RSS, resources and the author index.
- * Hero/OG and chart images are pending; image markup and schema ImageObjects are added once they land.
+ * Hero/OG (Gate-mark) and the 2 data charts are wired in.
  */
 const PUBLISHED_AT = '2026-12-23T22:12:04+05:30';
 const MODIFIED_AT = '2026-12-23T22:12:04+05:30';
@@ -23,6 +23,10 @@ const H1 = 'Does Digital PR Help AI Visibility? What the 2026 Data Shows';
 const DESCRIPTION = 'Digital PR helps AI visibility when it earns third-party coverage on sites AI engines cite; paid advertorials are 0.3% of citations. See the 2026 data.';
 const FRESHNESS = `Updated ${shortDate(MODIFIED_AT)}`;
 const CANONICAL = `https://www.nakama.in/journal/${SLUG}`;
+const HERO_ALT = "Nakama Growth Journal cover for Does Digital PR Help AI Visibility? What the 2026 citation data shows, highlighting Muck Rack October 2026 AI citation shares: about 84% earned and third-party sources, 22.2% editorial journalism, 1.0% wire press releases, and 0.3% paid and advertorials.";
+const OG_ALT = HERO_ALT;
+const HERO_PNG = `${CANONICAL}/hero.png`;
+const OG_URL = `${CANONICAL}/og.png`;
 const AUTHOR_URL = 'https://www.nakama.in/authors/yash-kumar';
 const CRUMB = 'Does Digital PR Help AI Visibility';
 
@@ -68,6 +72,7 @@ const articleLd = {
    "@id": `${CANONICAL}#article`,
    "headline": H1,
    "description": DESCRIPTION,
+   "image": [HERO_PNG, OG_URL],
    "datePublished": PUBLISHED_AT,
    "dateModified": MODIFIED_AT,
    "inLanguage": "en",
@@ -88,6 +93,7 @@ const articleLd = {
    "isPartOf": {"@id": "https://www.nakama.in/#website"},
    "publisher": {"@id": "https://www.nakama.in/#organization"},
    "mainEntity": {"@id": `${CANONICAL}#article`},
+   "primaryImageOfPage": {"@id": `${CANONICAL}#primaryimage`},
    "breadcrumb": {"@id": `${CANONICAL}#breadcrumb`},
    "datePublished": PUBLISHED_AT,
    "dateModified": MODIFIED_AT
@@ -99,6 +105,24 @@ const articleLd = {
    "jobTitle": "Co-founder and CEO",
    "url": AUTHOR_URL,
    "worksFor": {"@id": "https://www.nakama.in/#organization"}
+  },
+  {
+   "@type": "ImageObject",
+   "@id": `${CANONICAL}#primaryimage`,
+   "url": HERO_PNG,
+   "contentUrl": HERO_PNG,
+   "width": 1600,
+   "height": 900,
+   "caption": HERO_ALT
+  },
+  {
+   "@type": "ImageObject",
+   "@id": `${CANONICAL}#ogimage`,
+   "url": OG_URL,
+   "contentUrl": OG_URL,
+   "width": 1200,
+   "height": 630,
+   "caption": OG_ALT
   },
   {
    "@type": "BreadcrumbList",
@@ -147,12 +171,32 @@ const authorBox = `<div class="author-box" id="yash-kumar">
 </div>
 </div>`;
 
+/** Hero sits once, right after the byline. Eager, fetchpriority high. Nothing else gets fetchpriority high. */
+const coverHtml = `<figure><picture><source srcset="/journal/${SLUG}/hero.webp" type="image/webp"><img src="/journal/${SLUG}/hero.png" alt="${HERO_ALT}" width="1600" height="900" loading="eager" fetchpriority="high" decoding="async"></picture></figure>`;
+
+const figure = (name: string, alt: string, width: number, height: number) =>
+ `<figure><picture><source srcset="/journal/${SLUG}/${name}.webp" type="image/webp"><img src="/journal/${SLUG}/${name}.png" alt="${alt}" width="${width}" height="${height}" loading="lazy" decoding="async"></picture></figure>`;
+
+const chartBreakdown = figure(
+ 'muck-rack-earned-media-breakdown',
+"Horizontal bar chart from Nakama Growth breaking down Muck Rack October 2026 AI citations across 207 million citations: third-party corporate blogs and content 25.1%, journalistic 22.2%, aggregators and encyclopedic 18.3%, owned media 15.2%, government and NGO 9.6%, academic and research 4.4%, social and user-generated content 3.1%, press releases 1.0%, tech platforms 0.8%, and paid and advertorial 0.3%.",
+ 1600,
+ 900,
+);
+const chartSourceMix = figure(
+ 'ai-engine-source-mix',
+"Two-panel chart from Nakama Growth comparing AI citation source mix across six engines in 2026. Left panel shows Muck Rack September 2026 journalism versus third-party corporate citation shares for Perplexity (27.8% vs 20.1%), Claude (23.22% vs 23.5%), ChatGPT (22.0% vs 9.1%), and Gemini (19.9% vs 17.3%). Right panel shows Meltwater November 16 to 30, 2026 earned and news citation share for Claude (34.9%), Perplexity (34.7%), Gemini (30.4%), ChatGPT (29.0%), Google AI Mode (26.9%), and Google AI Overviews (24.4%).",
+ 1600,
+ 900,
+);
+
 const toc = `<nav class="toc" aria-labelledby="toc-h"><p class="toc-head" id="toc-h">On this page, <span>${TOC.length} sections</span></p><ol>${TOC.map(item => `<li><a href="#${faqId(item.heading)}">${item.label}</a></li>`).join('')}</ol></nav>`;
 
 const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol style="list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;padding:0;margin:0 0 1.25rem;font-size:.9rem"><li><a href="https://www.nakama.in/">Home</a></li><li aria-hidden="true">/</li><li><a href="https://www.nakama.in/resources">Resources</a></li><li aria-hidden="true">/</li><li aria-current="page">${CRUMB}</li></ol></nav>
 <h1 id="${faqId(H1)}" style="max-width:none;text-wrap:balance">${H1}</h1>
 <p>${FRESHNESS}</p>
 <p>By <a href="${AUTHOR_URL}" rel="author">Yash Kumar</a>, Co-founder and CEO, Nakama Growth</p>
+${coverHtml}
 <p>Yes, when digital PR earns genuine third-party coverage and brand mentions on sites AI engines already cite, and no, when it relies on wire press releases or paid advertorials. In Muck Rack's October 2026 data, earned and third-party sources make up about 84% of AI citations, journalism 22.2%, and paid advertorials 0.3%. It is one input, not the whole system.</p>
 <blockquote><p><strong>Key takeaways</strong></p><ul><li><strong>Earned and third-party sources dominate, but "earned" is broader than news.</strong> Muck Rack's October 2026 report puts earned media at about 84% of AI citations. Inside that total, journalism is 22.2% and third-party corporate content is 25.1%.</li><li><strong>Paid placements and wire releases rarely get cited.</strong> Paid and advertorial content is 0.3% of AI citations. Press releases are 1% in the same October 2026 chart, and BuzzStream found syndicated press releases at 0.04% of 4 million citations.</li><li><strong>Target the outlets AI already cites for your category.</strong> In Resonance's B2B technology study, 3 in 4 media citations on buying questions came from trade and specialist titles, and Muck Rack found most AI citations for a given brand come from only about 20 outlets.</li></ul></blockquote>
 <blockquote><p><strong>How we checked</strong></p><p>On 23 Dec 2026 we reviewed Muck Rack's <em>What Is AI Reading?</em> reports from December 2025, May 2026 and October 2026, Meltwater's November 2026 AI search visibility report, Ahrefs' brand visibility correlation studies, Resonance's September 2026 study of earned media in AI answers, BuzzStream's March 2026 study of news publications in AI citations, and Omniscient Digital's October 2026 press release study. We also read Google's Search spam policies, its 15 May 2026 documentation update and its guide to optimizing for generative AI features. Several of these publishers sell PR, outreach or media intelligence products, and each used its own prompt set, time window and source categories, so every figure is reported with its source, date and sample. Correlation studies are labeled as correlational. Nakama Growth client placements are labeled separately as a small set of engagements.</p></blockquote>
@@ -161,6 +205,7 @@ ${h2("What does the 2026 data actually say about digital PR and AI visibility?")
 <p>The 2026 data says AI engines cite earned and third-party sources far more often than anything a brand pays to publish, which is why digital PR can support AI visibility. The headline "84% earned media" needs care: it covers every third-party source a brand does not own, not just news coverage won by a PR team.</p>
 <p>Muck Rack's fourth <em>What Is AI Reading?</em> report, published in October 2026, draws on more than 40 million AI responses and 207 million citations across 2026. It reports that <a href="https://media.muckrack.com/documents/What_Is_AI_Reading__Oct_2026.pdf" target="_blank" rel="noopener">about 84% of citations come from earned media</a>, a share that ranged from 82% to 89% across its four editions.</p>
 <p>Muck Rack defines earned media as "journalism, academic research, government and NGO sources, encyclopedic sites like Wikipedia, social platforms, and third-party corporate content." A Wikipedia or government page counts toward the 84%, even though no PR team placed it.</p>
+${chartBreakdown}
 <div class="article-table"><table><thead><tr><th scope="col">Source type (Muck Rack, October 2026)</th><th scope="col">Share of AI citations</th><th scope="col">Counts toward "84% earned media"?</th></tr></thead><tbody>
 <tr><td>Third-party corporate blogs and content</td><td>25.1%</td><td>Yes</td></tr>
 <tr><td>Journalistic</td><td>22.2%</td><td>Yes</td></tr>
@@ -183,6 +228,7 @@ ${h2("How does earned media drive AI search visibility?")}
 <p>Owned pages still matter. Muck Rack found owned media rose from 13.7% to 15.2% of citations by October 2026, and lists owned product pages and practical guides as one of four routes to broader AI visibility. Earned coverage works best next to clear owned pages, not instead of them.</p>
 ${h2("How does source mix vary across ChatGPT, Perplexity, Gemini, Claude, Google AI Overviews and AI Mode?")}
 <p>Source mix varies sharply by engine. In Muck Rack's September 2026 collection, ChatGPT drew 34.6% of its citations from government and NGO sources, Gemini drew 34.4% from owned media, Perplexity cited journalism most at 27.8%, and Claude relied most on third-party corporate content at 23.5%. Only 212 domains were cited by all four providers.</p>
+${chartSourceMix}
 <div class="article-table"><table><thead><tr><th scope="col">Engine</th><th scope="col">Largest source type (Muck Rack, Sep 2026)</th><th scope="col">Journalism (Muck Rack, Sep 2026)</th><th scope="col">Third-party corporate content (Muck Rack, Sep 2026)</th><th scope="col">Earned/News, 16 to 30 Nov 2026 (Meltwater)</th></tr></thead><tbody>
 <tr><td>ChatGPT</td><td>Government and NGO, 34.6%</td><td>22%</td><td>9.1%</td><td>29.0%</td></tr>
 <tr><td>Claude</td><td>Third-party corporate content, 23.5%</td><td>23.22%</td><td>23.5%</td><td>34.9%</td></tr>
@@ -309,6 +355,14 @@ export const doesDigitalPrHelpAiVisibilityArticle: Article = {
  noindex: PREVIEW,
  nofollow: PREVIEW,
  nextSlug: 'does-linkedin-help-ai-visibility',
+ coverImage: {src: `/journal/${SLUG}/hero.webp`, width: 1600, height: 900, alt: HERO_ALT},
+ ogImage: {
+  url: OG_URL,
+  width: 1200,
+  height: 630,
+  alt: OG_ALT,
+  type: 'image/png',
+ },
  jsonLd: articleLd,
  bodyHtml,
  sections: sectionsFromBody(bodyHtml),
