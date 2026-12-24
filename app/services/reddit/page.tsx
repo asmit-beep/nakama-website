@@ -50,7 +50,7 @@ const clients = [
 const faq = [
  ['What does a Reddit marketing agency do for a SaaS, tech or AI company?', 'Our Reddit marketing services find where your buyers talk, read what they say about you, and join those threads with helpful answers. Get a Reddit quote to see the scope.'],
  ['Do you buy upvotes or use fake accounts?', 'Never. We never buy votes or use fake accounts. If a community doesn\'t allow brand replies, we listen and report instead.'],
- ['Does Reddit help us show up in ChatGPT and other AI answers?', 'Sometimes. Some AI tools cite Reddit threads, and how much changes by engine and month. We can\'t guarantee any AI mention; we report threads answered, mention trends and what we see, engine by engine.'],
+ ['Does Reddit help us show up in ChatGPT and other AI answers?', 'Sometimes. Some AI tools cite Reddit threads, and how much changes by engine and month. We can\'t guarantee any AI mention; we report threads answered, mention trends and what we see, engine by engine. See the [2026 data on whether Reddit helps AI visibility](/journal/does-reddit-help-ai-visibility).'],
  ['Do you run Reddit Ads?', 'No. Our work is organic, rules-first participation. If you want paid Reddit Ads, a media-buying agency is the better fit.'],
  ['Do you cover Quora, Medium and other communities?', 'Reddit first. Quora and Medium where your category already has questions or posts, plus other niche communities relevant to your brand and industry. Not general social media.'],
  ['How does pricing work, and how do we start?', 'One custom quote based on your communities and scope. Get a Reddit quote or book a call, and we start by listening to the threads about you.'],
@@ -68,10 +68,28 @@ const serviceLd = {
  audience: {'@type': 'Audience', audienceType: 'SaaS, tech and AI'},
 };
 
+/** Copy tokens: [text](/path) renders as a link on the page and as plain text in the FAQ schema. */
+const plain = (s: string) => s.replace(/\[([^\]]+)\]\(([^)]+)\)/g, '$1');
+
+function Rich({text}: {text: string}) {
+ const out: ReactNode[] = [];
+ const re = /\[([^\]]+)\]\(([^)]+)\)/g;
+ let last = 0;
+ let m: RegExpExecArray | null;
+ let k = 0;
+ while ((m = re.exec(text))) {
+  if (m.index > last) out.push(text.slice(last, m.index));
+  out.push(<Link key={k++} href={m[2]}>{m[1]}</Link>);
+  last = m.index + m[0].length;
+ }
+ if (last < text.length) out.push(text.slice(last));
+ return <>{out}</>;
+}
+
 const faqLd = {
  '@context': 'https://schema.org',
  '@type': 'FAQPage',
- mainEntity: faq.map(([name, text]) => ({'@type': 'Question', name, acceptedAnswer: {'@type': 'Answer', text}})),
+ mainEntity: faq.map(([name, text]) => ({'@type': 'Question', name, acceptedAnswer: {'@type': 'Answer', text: plain(text)}})),
 };
 
 type Bar = {label: string; value: string; width: string; tone?: 'hot' | 'light'};
@@ -360,7 +378,7 @@ export default function RedditServices() {
       {faq.map(([q, a], i) => (
        <details key={q} open={i === 0}>
         <summary>{q}</summary>
-        <p>{a}</p>
+        <p><Rich text={a} /></p>
        </details>
       ))}
      </div>
