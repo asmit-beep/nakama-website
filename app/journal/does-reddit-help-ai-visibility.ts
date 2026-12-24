@@ -9,7 +9,7 @@ import {stripJournalCta} from './cta';
  * PREVIEW false (as on the LinkedIn post): indexable once merged, and listed in the sitemap, llms files, RSS, resources and the author index.
  * Hero/OG and the 2 data charts are wired in.
  */
-const HERO_ALT = "Nakama Growth Journal cover for Does Reddit Help AI Visibility? What the 2026 citation data shows, with a Reddit citations by engine panel: Google AI Mode (top sources) 18.1%, Google AI Overviews 10.82%, ChatGPT (#1 domain, full year) 4.1%, and Claude (15,937 citations) 0%, from Ahrefs (November to December 2026) and LLM Pulse (December 2026).";
+const HERO_ALT = "Nakama Growth Journal cover for Does Reddit Help AI Visibility? What the 2026 citation data shows, highlighting Reddit citation shares across AI engines: Google AI Mode 18.1% of top sources, Google AI Overviews 10.82%, ChatGPT 4.1% as the number one full-year domain, and Claude 0% across 15,937 citations.";
 const OG_ALT = HERO_ALT;
 const PUBLISHED_AT = '2026-12-24T20:32:02+05:30';
 const MODIFIED_AT = '2026-12-24T20:32:02+05:30';
@@ -180,13 +180,13 @@ const figure = (name: string, alt: string, width: number, height: number) =>
 
 const chartByEngine = figure(
  'reddit-ai-citations-by-engine',
- "Two-panel chart from Nakama Growth titled Reddit Citation Share Across AI Engines (2026). Left panel, LLM Pulse (January 1 to December 22, 2026), share of AI answers across 11.4M answers: Google AI Mode 7.7% (#2 domain), Perplexity 4.4% (#1 domain), ChatGPT 4.1% (#1 domain), Gemini 2.2% (#1 domain), and Claude 0% (0 of 15,937 citations, December 21). Right panel, Ahrefs and First Page Sage (November to December 2026) surface-specific benchmarks: Google AI Mode (Ahrefs, top sources) 18.1%, Google AI Mode (First Page Sage) 16.3%, Google AI Overviews (Ahrefs, 6.50M responses) 10.82%, Gemini (First Page Sage) 5.1%, and ChatGPT (First Page Sage) 3.7%, with a note that Microsoft Copilot has no verified December 2026 Reddit share (about 80% next-day churn, Ahrefs). Studies use separate prompt sets and metrics, so compare engines within one study only.",
+ "Two-panel bar chart from Nakama Growth showing Reddit citation share across AI engines in 2026 with studies kept separate. Left panel shows LLM Pulse January 1 to December 22, 2026 share of AI answers across 11.4 million answers: Google AI Mode 7.7%, Perplexity 4.4%, ChatGPT 4.1%, Gemini 2.2%, and Claude 0% of 15,937 citations on December 21. Right panel shows Ahrefs and First Page Sage November to December 2026 benchmarks: Google AI Mode 18.1% (Ahrefs) and 16.3% (First Page Sage), Google AI Overviews 10.82% (Ahrefs), Gemini 5.1% and ChatGPT 3.7% (First Page Sage), plus a note that Microsoft Copilot has no verified December 2026 Reddit share.",
  1600,
  900,
 );
 const chartChatgptShift = figure(
  'chatgpt-reddit-citation-shift-2026',
- "Three-panel chart from Nakama Growth titled ChatGPT's 2026 Reddit Citation Shift vs Google AI. January to August 2026 (Semrush), platform divergence: ChatGPT social and UGC citations down 44%, Google AI social and UGC citations up 52%, and Reddit still held 52% of ChatGPT UGC citations (64.6M). March to September 2026 (multi-tracker), the August ChatGPT cliff: down 88% per Ahrefs (March to September, about 1 in 5 to about 1 in 43), down 86.4% per Promptwatch (3.83% to 0.52%, provisional), and down 95% per Qwairy and at least 73% per Otterly (August 2026). September to December 2026, partial rebound and new mix: owned product pages are 39% of ChatGPT brand links, and Reddit is the full-year #1 ChatGPT domain (4.1%, LLM Pulse); HubSpot data showed a partial September rebound, and Reddit validates owned pages rather than replacing them. Sources: Semrush (November 2026), Ahrefs, Promptwatch, Search Engine Land (December 2026), LLM Pulse (December 2026).",
+ "Three-column data summary from Nakama Growth tracking ChatGPT's 2026 Reddit citation shift versus Google AI: January to August platform divergence from Semrush (-44% ChatGPT social and UGC citations versus +52% on Google AI, with Reddit still 52% of ChatGPT UGC citations), the March to September ChatGPT drop (-88% in Ahrefs, -86.4% provisional in Promptwatch, -95% in Qwairy, and at least -73% in Otterly), and the September to December partial rebound where owned product pages reached 39% of ChatGPT brand links while Reddit finished #1 overall on ChatGPT at 4.1% of answers in LLM Pulse.",
  1600,
  900,
 );
