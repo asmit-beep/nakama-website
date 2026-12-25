@@ -267,7 +267,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <p>One caution from the same preprint: at equal rank in its API replay, lists (0.54 times the odds), comparisons (0.34) and Reddit threads (0.30) were consulted often but cited rarely. Konitzny's listicle row measures something else, share of cited URLs after the GPT-6 switch.</p>
 <h2 id="does-reddit-still-get-you-cited-by-chatgpt">Does Reddit still get you cited by ChatGPT?</h2>
 <p>Reddit still gets cited by ChatGPT, though far less than early in 2026. In Ahrefs' data, about 1 in 5 ChatGPT answers cited Reddit in March and about 1 in 43 by late September. Google's AI Overviews for our two test queries still cited Reddit on 17 Oct.</p>
-<p>In the Toronto API answers, Reddit took 2.2% of ChatGPT's citations and 13.1% of Gemini's. We found no GPT-6 Reddit figure yet and no trend data for Perplexity or Gemini.</p>
+<p>In the Toronto API answers, Reddit took 2.2% of ChatGPT's citations and 13.1% of Gemini's. We found no GPT-6 Reddit figure yet and no trend data for Perplexity or Gemini. For Reddit across ChatGPT, Perplexity, Gemini, Google AI Overviews and AI Mode, see our guide on <a href="https://www.nakama.in/journal/does-reddit-help-ai-visibility">whether Reddit helps AI visibility</a>.</p>
 <h2 id="what-does-not-work">What does not work?</h2>
 <p>What does not work for ChatGPT citations, on current evidence, is special AI schema and FAQ blocks added as a citation trick, while llms.txt and mass pages for every query variation have no evidence behind them. Keep schema accurate for the rich results Google still shows.</p>
 <p>Paying for <a href="/journal/chatgpt-ads-india">ChatGPT Ads in India</a> does not buy citations either: OpenAI says ads run separately from its chat model and cannot shape its answers.</p>
@@ -423,7 +423,7 @@ export const howToRankInChatgptArticle: Article = {
   "heading": "Does Reddit still get you cited by ChatGPT?",
   "paragraphs": [
    "Reddit still gets cited by ChatGPT, though far less than early in 2026. In Ahrefs' data, about 1 in 5 ChatGPT answers cited Reddit in March and about 1 in 43 by late September. Google's AI Overviews for our two test queries still cited Reddit on 17 Oct.",
-   "In the Toronto API answers, Reddit took 2.2% of ChatGPT's citations and 13.1% of Gemini's. We found no GPT-6 Reddit figure yet and no trend data for Perplexity or Gemini."
+   "In the Toronto API answers, Reddit took 2.2% of ChatGPT's citations and 13.1% of Gemini's. We found no GPT-6 Reddit figure yet and no trend data for Perplexity or Gemini. For Reddit across ChatGPT, Perplexity, Gemini, Google AI Overviews and AI Mode, see our guide on whether Reddit helps AI visibility."
   ]
  },
  {
