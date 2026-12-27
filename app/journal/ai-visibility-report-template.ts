@@ -229,6 +229,7 @@ ${fig('aiviz-template-tabs', 'Six tabs in the AI visibility report template: Rea
 <p>If you want a wider view of the software that automates parts of this, our roundup of <a href="https://www.nakama.in/journal/best-ai-visibility-tools">AI visibility tools</a> covers that. The template stays deliberately manual so you can see exactly what each engine said.</p>
 <h2 id="what-a-useful-ai-visibility-report-includes">What a useful AI visibility report includes</h2>
 <p>Most AI visibility reports fail for the same reason: they show a number without the context needed to act on it. A useful report does four things.</p>
+<p>Agencies that report to their own clients can use the same structure. Our guide covers <a href="https://www.nakama.in/journal/white-label-geo-partner-guide">unbranded AI visibility reporting for agency clients</a>.</p>
 ${fig('aiviz-template-four-beats', 'Four parts of a useful AI visibility report mapped to Decision, Run log and Citations tabs', 1600, 900)}
 <h3 id="decision-tab-for-work-run-log-for-observations">Decision tab for work, Run log for observations</h3>
 <p>Keep what your team did apart from what the engines showed. "We published a comparison page on 4 November" is work. "Perplexity named us for P12 on 18 November" is an observation.</p>

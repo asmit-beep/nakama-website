@@ -23,6 +23,7 @@ export function WhiteLabelBand({page}: {page: keyof typeof BANDS}) {
       <p className="svc-wl-kicker">For agencies</p>
       <h2 className="svc-wl-h" id="svc-wl-h"><span>{line1}</span> <span>We do the work behind it.</span></h2>
       <p className="svc-wl-sub">{sub}</p>
+      {page === 'geo' && <p className="svc-wl-sub">Before you pick a delivery partner, see <Link href="/journal/white-label-geo-partner-guide">how agencies vet a white-label GEO partner</Link>.</p>}
       <ul className="svc-wl-chips" aria-label="White-label terms">
        <li>Unbranded delivery</li>
        <li>Non-solicit on request</li>

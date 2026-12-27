@@ -122,6 +122,7 @@ export default function WhiteLabel(){
     <div className="wl-notes">
     <p className="wl-note">We work with you on Slack and email. You share the deliverables and target queries, we deliver to you, and you take it to your client.</p>
     <p className="wl-note">Terms are flexible. We shape them around how your agency already works.</p>
+    <p className="wl-note">Before you choose a delivery partner, read our <Link href="/journal/white-label-geo-partner-guide">white-label GEO partner guide for agencies</Link>.</p>
     </div>
    </IpSection>
 
