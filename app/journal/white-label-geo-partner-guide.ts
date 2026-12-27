@@ -22,7 +22,7 @@ const dayOf = (iso: string) => iso.slice(0, 10);
 const shortDate = (iso: string) => `${Number(iso.slice(8, 10))} ${MONTHS[Number(iso.slice(5, 7)) - 1]} ${iso.slice(0, 4)}`;
 
 const SLUG = 'white-label-geo-partner-guide';
-const TITLE = "White-Label GEO Partner Guide for Marketing Agencies (2026)";
+const TITLE = "White-Label GEO Partner Guide for Marketing Agencies (2027)";
 const H1 = "White-Label GEO Partner Guide: How Agencies Vet, Price, and Deliver GEO Under Their Brand";
 const DESCRIPTION = "How marketing agencies add GEO and AEO with a white-label GEO partner: deliverables, models, pricing and margins, reporting checks, and a vetting scorecard.";
 const FRESHNESS = `Updated ${shortDate(MODIFIED_AT)}`;
@@ -154,6 +154,8 @@ const articleLd = {
 
 const h2 = (text: string) => `<h2 id="${faqId(text)}">${text}</h2>`;
 const h3 = (text: string) => `<h3 id="${faqId(text)}">${text}</h3>`;
+/** FAQ question headings get a faq- prefix so their ids never collide with the matching H2 ids. */
+const faqH3 = (text: string) => `<h3 id="faq-${faqId(text)}">${text}</h3>`;
 
 const TOC: {label: string; heading: string}[] = [
  {label: "What is a white-label GEO partner?", heading: "What is a white-label GEO partner?"},
@@ -310,21 +312,21 @@ ${h2("How does Nakama Growth work with agency partners?")}
 <ul><li><strong>Scope:</strong> YouTube videos from script to publish, with Shorts, Reels, TikTok, and Facebook clips, plus AEO and GEO pages, Reddit and Quora, content, digital PR, link building, and articles on publishing platforms such as Medium, LinkedIn Pulse, Substack, and DEV Community.</li><li><strong>YouTube turnaround:</strong> about 3 days from script to publish, faster when needed.</li><li><strong>Reporting:</strong> a monthly AI visibility report showing where the client appears in AI answers.</li><li><strong>Terms:</strong> pricing is custom for each client, with no minimum spend and no lock-in contract. Revision rounds are included on videos and content, and a removed Reddit post or dropped link is replaced.</li></ul>
 <p>Agencies can see client work on our <a href="https://www.nakama.in/work">case studies page</a>, and the full offer is on <a href="https://www.nakama.in/white-label">Nakama Growth's white-label page</a>.</p>
 ${h2("Frequently asked questions about white-label GEO partners")}
-${h3("What is a white-label GEO partner?")}
+${faqH3("What is a white-label GEO partner?")}
 <p>A white-label GEO partner is a specialist that delivers generative engine optimization and answer engine optimization for a marketing agency's clients under the agency's brand. The partner handles audits, prompt research, page improvements, off-site mentions, and reporting, while the agency keeps the client, sets the price, and presents results as its own work.</p>
-${h3("How is white-label GEO different from white-label SEO?")}
+${faqH3("How is white-label GEO different from white-label SEO?")}
 <p>White-label SEO aims to rank client pages in search results and reports rankings, clicks, and links. White-label GEO aims to get the client's brand named and pages cited in AI answers from ChatGPT, Perplexity, Gemini, Google AI Overviews, and Google AI Mode, using buyer prompts instead of keywords and reporting mentions and citations per engine.</p>
-${h3("What tools and pricing models are agencies using to add GEO to their service menu?")}
+${faqH3("What tools and pricing models are agencies using to add GEO to their service menu?")}
 <p>Agencies commonly use prompt tracking tools to measure AI visibility and sell GEO as an add-on to an existing retainer, a standalone retainer, or a one-time audit. On the wholesale side, partners usually charge a retainer per client, per deliverable, or by tiered bundle, and the agency sets its own client price.</p>
-${h3("Can an agency resell GEO without hiring specialists?")}
+${faqH3("Can an agency resell GEO without hiring specialists?")}
 <p>Yes. An agency can resell GEO through a white-label partner that does the specialist work behind the agency's brand. The agency still needs someone to brief the partner, review drafts, manage the client, and present reports, and can test client demand before deciding whether to hire.</p>
-${h3("Is there a white-label GEO partner in India for marketing agencies?")}
+${faqH3("Is there a white-label GEO partner in India for marketing agencies?")}
 <p>Yes. India-based providers offer white-label GEO to Indian agencies and to global agencies looking for an offshore partner. Compare them on GEO-specific evidence: dated AI answer logs, repeat runs per engine, separate mention and citation counts, unbranded delivery, and written confidentiality and ownership terms.</p>
-${h3("Can a white-label GEO partner guarantee ChatGPT or Google AI Overview citations?")}
+${faqH3("Can a white-label GEO partner guarantee ChatGPT or Google AI Overview citations?")}
 <p>No. No partner controls which brands or pages an AI engine names or cites, and answers vary between runs. A trustworthy partner says so, explains how it will improve the chances of being mentioned and cited, and measures progress with repeated runs of a fixed prompt set. Treat a citation guarantee as a reason to rule a partner out.</p>
-${h3("Will my clients know a white-label GEO partner is doing the work?")}
+${faqH3("Will my clients know a white-label GEO partner is doing the work?")}
 <p>Not if the setup is truly white-label. Deliverables and reports carry the agency's brand or no brand, including file metadata, and the partner does not contact the client unless the agency agrees. Confirm this with an NDA, and check report files and dashboard links for partner branding before sending them.</p>
-${h3("Who owns the prompt list and reports if the partnership ends?")}
+${faqH3("Who owns the prompt list and reports if the partnership ends?")}
 <p>Ownership depends on the contract, so settle it before work starts. Ask for written terms stating that the agency or its client owns the prompt set, content, tracking data, and answer logs, and can export all of them. Without export rights, changing partners can mean losing the client's measurement history.</p>
 <p><strong>Next step:</strong> Want to add GEO and YouTube to your agency's retainers under your own brand? Share the deliverables and target queries you have in mind, and Nakama Growth will send a tailored offer. <a href="https://www.nakama.in/contact">Book a call</a>.</p>
 ${h2("About the author")}
