@@ -42,6 +42,7 @@ import {howToRankInGoogleAiModeArticle} from './how-to-rank-in-google-ai-mode';
 import {doesLinkedinHelpAiVisibilityArticle} from './does-linkedin-help-ai-visibility';
 import {doesDigitalPrHelpAiVisibilityArticle} from './does-digital-pr-help-ai-visibility';
 import {doesRedditHelpAiVisibilityArticle} from './does-reddit-help-ai-visibility';
+import {whiteLabelGeoPartnerGuideArticle} from './white-label-geo-partner-guide';
 export type Article={
  slug:string,category:string,title:string,description:string,readTime:string,motif:string,
  sections:{heading:string,paragraphs:string[]}[],
@@ -74,6 +75,7 @@ export type Article={
  coverImage?:{src:string,width:number,height:number,alt?:string},
 };
 export const articles:Article[]=[
+ whiteLabelGeoPartnerGuideArticle,
  doesRedditHelpAiVisibilityArticle,
  doesDigitalPrHelpAiVisibilityArticle,
  doesLinkedinHelpAiVisibilityArticle,
