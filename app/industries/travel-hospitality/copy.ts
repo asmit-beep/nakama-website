@@ -2,7 +2,7 @@
  * /industries/travel-hospitality · master copy SoT: final-copy-spec.md + sozo-creative.md cards.
  * Nakama Growth. US spelling. Zero em or en dashes. No qualifier labels.
  */
-export const PREVIEW = true;
+export const PREVIEW = false;
 
 export const SLUG = '/industries/travel-hospitality';
 export const TITLE = 'GEO & AEO Agency for Hotels & Travel Brands | Nakama Growth';
@@ -11,9 +11,9 @@ export const SERVICE_NAME = 'Travel and Hospitality GEO and AEO';
 export const SERVICE_TYPE = 'Generative engine optimization and answer engine optimization for travel and hospitality';
 export const BREADCRUMB = 'Travel and hospitality';
 export const AUDIENCE = 'Hotel chains and groups, independent and boutique hotels and resorts, online travel agencies, airlines, and tour and experience operators';
-/** Ship time (ISO, +05:30). Set at merge/flip when PREVIEW becomes false. */
-export const GO_LIVE_DATE = '';
-export const MODIFIED_DATE = '';
+/** Release date (IST). */
+export const GO_LIVE_DATE = '2026-12-29';
+export const MODIFIED_DATE = '2026-12-29';
 
 export const CTA_PRIMARY = 'Book a call';
 export const CTA_PRIMARY_HREF = '/pricing#quote';
