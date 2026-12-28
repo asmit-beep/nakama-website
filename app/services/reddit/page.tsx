@@ -52,7 +52,7 @@ const faq = [
  ['Do you buy upvotes or use fake accounts?', 'Never. We never buy votes or use fake accounts. If a community doesn\'t allow brand replies, we listen and report instead.'],
  ['Does Reddit help us show up in ChatGPT and other AI answers?', 'Sometimes. Some AI tools cite Reddit threads, and how much changes by engine and month. We can\'t guarantee any AI mention; we report threads answered, mention trends and what we see, engine by engine. See the [2026 data on whether Reddit helps AI visibility](/journal/does-reddit-help-ai-visibility).'],
  ['Do you run Reddit Ads?', 'No. Our work is organic, rules-first participation. If you want paid Reddit Ads, a media-buying agency is the better fit.'],
- ['Do you cover Quora, Medium and other communities?', 'Reddit first. Quora and Medium where your category already has questions or posts, plus other niche communities relevant to your brand and industry. Not general social media.'],
+ ['Do you cover Quora, Medium and other communities?', 'Reddit first. Quora and Medium where your category already has questions or posts, plus other niche communities relevant to your brand and industry, including [travel and hospitality](/industries/travel-hospitality). Not general social media.'],
  ['How does pricing work, and how do we start?', 'One custom quote based on your communities and scope. Get a Reddit quote or book a call, and we start by listening to the threads about you.'],
 ] as const;
 
