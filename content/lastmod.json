@@ -17,7 +17,7 @@
   "/industries/law-firms": {"modified": "2026-11-16", "reviewedThrough": "2026-12-16", "src": ["app/industries/law-firms"]},
   "/industries/automotive": {"modified": "2026-11-30T18:14:00+05:30", "src": ["app/industries/automotive"]},
   "/industries/edtech": {"modified": "2026-12-21T00:25:00+05:30", "src": ["app/industries/edtech"]},
-  "/industries/travel-hospitality": {"modified": "2026-12-28T18:30:00+05:30", "src": ["app/industries/travel-hospitality"]},
+  "/industries/travel-hospitality": {"modified": "2026-12-29", "src": ["app/industries/travel-hospitality"]},
   "/white-label": {"modified": "2026-11-11", "reviewedThrough": "2026-12-14", "src": ["app/white-label"]},
   "/work": {"modified": "2026-12-09", "src": ["app/work/page.tsx", "app/work/cards.tsx", "app/work/copy.ts", "app/work/proof.tsx", "app/proof-data.ts"]},
   "/process": {"modified": "2026-11-11", "reviewedThrough": "2026-11-26", "src": ["app/process"]},
