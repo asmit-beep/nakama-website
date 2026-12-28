@@ -1,0 +1,42 @@
+/* Industries dropdown (desktop 2-column panel) and mobile drawer section. Scoped to .ind-* / .mob-ind*. */
+.ind-drop .ind-panel{left:var(--ind-left,0px);transform:translateY(6px);padding-top:14px}
+.ind-drop:hover .ind-panel,.ind-drop:focus-within .ind-panel{opacity:0;visibility:hidden;transform:translateY(6px)}
+.ind-drop.is-open .ind-panel,.ind-drop.is-open:hover .ind-panel,.ind-drop.is-open:focus-within .ind-panel{opacity:1;visibility:visible;transform:translateY(0)}
+.ind-drop.is-open .nav-drop-btn svg{transform:rotate(180deg)}
+/* Invisible hover bridge across the gap between trigger and panel. */
+@media (hover:hover) and (pointer:fine){
+  .ind-drop.is-open::after{content:"";position:absolute;left:-40px;right:-40px;top:100%;height:16px}
+}
+.ind-panel-inner{box-sizing:border-box;width:540px;max-width:calc(100vw - 32px);padding:12px;border-radius:16px;box-shadow:0 30px 60px -20px #000c,inset 0 1px 0 #ffffff0d}
+.ind-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 8px}
+.ind-panel-inner .ind-item{box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;gap:3px;height:53px;min-height:53px;padding:10px 12px;border-radius:10px;text-decoration:none;transition:background .18s}
+.ind-panel-inner .ind-item:hover,.ind-panel-inner .ind-item:focus-visible{background:var(--nav-drop-hover)}
+.ind-panel-inner .ind-item[aria-current="page"]{background:var(--nav-drop-active);color:var(--nav-drop-active-text)}
+.ind-title{display:flex;align-items:center;gap:7px;font:500 13.5px/1.2 'Manrope',Arial,sans-serif;color:#f3f1ed;white-space:nowrap}
+.ind-dot{display:inline-block;width:5px;height:5px;border-radius:50%;background:#f07c32;flex:none}
+.ind-panel-inner .ind-sub{display:block;margin:0;min-width:0;font:400 12px/1.25 'Manrope',Arial,sans-serif;color:#f3f1edad;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ind-panel-inner .ind-all{box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:12px;height:44px;min-height:44px;margin-top:8px;padding:0 12px;border-top:1px solid rgba(243,241,237,.08);border-radius:0 0 10px 10px;text-decoration:none;transition:background .18s}
+.ind-panel-inner .ind-all:hover,.ind-panel-inner .ind-all:focus-visible{background:var(--nav-drop-hover)}
+.ind-panel-inner .ind-all[aria-current="page"]{background:var(--nav-drop-active);color:var(--nav-drop-active-text)}
+.ind-panel-inner a[aria-current="page"] .ind-title,.ind-panel-inner a[aria-current="page"] .ind-all-text b{color:var(--nav-drop-active-text)}
+.ind-all-text{display:flex;align-items:baseline;gap:10px;min-width:0}
+.ind-all-text b{font:500 13.5px/1.2 'Manrope',Arial,sans-serif;color:#f3f1ed}
+.ind-all-text small{font:400 12px/1.2 'Manrope',Arial,sans-serif;color:#f3f1edad}
+.ind-all-arrow{flex:none;color:#f3f1edad;transition:color .18s,transform .18s}
+.ind-all:hover .ind-all-arrow,.ind-all:focus-visible .ind-all-arrow{color:#f07c32;transform:translateX(2px)}
+
+/* Mobile drawer */
+.mobile-menu nav .mob-ind{border-bottom:1px solid var(--border)}
+.mobile-menu nav .mob-ind-btn{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:48px;padding:19px 0;border:0;background:transparent;color:inherit;font:inherit;font-size:18px;text-align:left;cursor:pointer}
+.mobile-menu nav .mob-ind.is-current>.mob-ind-btn{color:var(--accent,#f07c32)}
+.mobile-menu nav .mob-ind-btn svg{transition:transform .2s;opacity:.7}
+.mobile-menu nav .mob-ind.is-open>.mob-ind-btn svg{transform:rotate(180deg)}
+.mobile-menu nav .mob-ind-list{display:flex;flex-direction:column;padding:0 0 8px 14px}
+.mobile-menu nav .mob-ind-list[hidden]{display:none}
+.mobile-menu nav .mob-ind-list>a{display:flex;align-items:center;justify-content:space-between;min-height:44px;padding:10px 0;border-bottom:0;font-size:16px;color:#d4d5d8}
+.mobile-menu nav .mob-ind-list>a[aria-current="page"]{color:var(--accent,#f07c32)}
+.mobile-menu nav .mob-ind-list>a.mob-ind-all{margin-top:4px;border-top:1px solid var(--border);color:#f3f1ed}
+@media (max-width:1023px),(pointer:coarse),(hover:none){
+  .mobile-menu nav .mob-ind-btn{min-height:48px;padding-block:12px;font-size:20px}
+  .mobile-menu nav .mob-ind-list>a{min-height:44px;padding-block:10px;font-size:17px}
+}
