@@ -1,46 +1,46 @@
 export function CitationFootprintSvg() {
  return (
   <div className="tr-svg-wrap">
-   <svg viewBox="0 0 680 356" width="680" height="356" role="img" aria-labelledby="tr-svg1-t tr-svg1-d" xmlns="http://www.w3.org/2000/svg">
+   <svg viewBox="0 0 680 374" width="680" height="374" role="img" aria-labelledby="tr-svg1-t tr-svg1-d" xmlns="http://www.w3.org/2000/svg">
 <title id="tr-svg1-t">Hospitality AI Citation Footprint (2026)</title>
 <desc id="tr-svg1-d">Nakama Growth chart of 2026 hospitality AI visibility data: 69% of Indian travelers use generative AI for holiday research (Google-Kantar, December 2026), 49% of unbranded hotel answers name or cite an OTA, and among cited sources in Milestone&apos;s November 2026 benchmark of 1.38 million answers, booking sites account for 21%, travel media 14%, other businesses 14%, review sites 11%, and official hotel sites 8%.</desc>
-<rect x=".5" y=".5" width="679" height="355" rx="14" fill="#121113" stroke="#f3f1ed1f"/>
+<rect x=".5" y=".5" width="679" height="373" rx="14" fill="#121113" stroke="#f3f1ed1f"/>
 <text x="28" y="54" fill="#f07c32" fontSize="32" fontWeight="700">69%</text>
 <text x="364" y="54" fill="#f3f1ed" fontSize="32" fontWeight="700">49%</text>
 <g fill="#f3f1ed" fontSize="13" fontWeight="500">
- <text x="28" y="76">Indian travelers using generative AI for holiday research</text>
- <text x="364" y="76">Unbranded answers naming or citing an OTA (median hotel)</text>
- <text x="28" y="180">Booking sites (OTAs)</text>
- <text x="28" y="212">Travel media</text>
- <text x="28" y="244">Other businesses</text>
- <text x="28" y="276">Review sites</text>
+ <text x="28" y="76"><tspan x="28" dy="0">Indian travelers using generative AI</tspan><tspan x="28" dy="18">for holiday research</tspan></text>
+ <text x="364" y="76"><tspan x="364" dy="0">Unbranded answers naming or citing</tspan><tspan x="364" dy="18">an OTA (median hotel)</tspan></text>
+ <text x="28" y="198">Booking sites (OTAs)</text>
+ <text x="28" y="230">Travel media</text>
+ <text x="28" y="262">Other businesses</text>
+ <text x="28" y="294">Review sites</text>
 </g>
 <g fill="#f3f1ed8c" fontSize="11" fontWeight="600">
- <text x="28" y="96">Google-Kantar, Dec 2026</text>
- <text x="364" y="96">Milestone, Nov 2026</text>
- <text x="28" y="148" fontWeight="700" letterSpacing="1.4">SHARE OF CITED SOURCES · MILESTONE NOV 2026 (1.38M ANSWERS)</text>
- <text x="28" y="338" fontWeight="500">Separate measures: share of cited sources (bars) vs unbranded OTA answer presence (49%).</text>
+ <text x="28" y="114">Google-Kantar, Dec 2026</text>
+ <text x="364" y="114">Milestone, Nov 2026</text>
+ <text x="28" y="166" fontWeight="700" letterSpacing="1.4">SHARE OF CITED SOURCES · MILESTONE NOV 2026 (1.38M ANSWERS)</text>
+ <text x="28" y="356" fontWeight="500">Separate measures: share of cited sources (bars) vs unbranded OTA answer presence (49%).</text>
 </g>
-<path d="M340 20v88M28 120h624" stroke="#f3f1ed1f"/>
+<path d="M340 20v106M28 138h624" stroke="#f3f1ed1f"/>
 <g fill="#f3f1ed14">
- <rect x="210" y="170" width="380" height="10" rx="5"/>
- <rect x="210" y="202" width="380" height="10" rx="5"/>
- <rect x="210" y="234" width="380" height="10" rx="5"/>
- <rect x="210" y="266" width="380" height="10" rx="5"/>
- <rect x="210" y="298" width="380" height="10" rx="5"/>
+ <rect x="210" y="188" width="380" height="10" rx="5"/>
+ <rect x="210" y="220" width="380" height="10" rx="5"/>
+ <rect x="210" y="252" width="380" height="10" rx="5"/>
+ <rect x="210" y="284" width="380" height="10" rx="5"/>
+ <rect x="210" y="316" width="380" height="10" rx="5"/>
 </g>
-<rect x="210" y="170" width="319" height="10" rx="5" fill="#f3f1ed"/>
-<rect x="210" y="202" width="213" height="10" rx="5" fill="#f3f1ed80"/>
-<rect x="210" y="234" width="213" height="10" rx="5" fill="#f3f1ed80"/>
-<rect x="210" y="266" width="167" height="10" rx="5" fill="#f3f1ed66"/>
-<rect x="210" y="298" width="122" height="10" rx="5" fill="#f07c32"/>
-<text x="28" y="308" fill="#f07c32" fontSize="13" fontWeight="700">Official hotel sites</text>
+<rect x="210" y="188" width="319" height="10" rx="5" fill="#f3f1ed"/>
+<rect x="210" y="220" width="213" height="10" rx="5" fill="#f3f1ed80"/>
+<rect x="210" y="252" width="213" height="10" rx="5" fill="#f3f1ed80"/>
+<rect x="210" y="284" width="167" height="10" rx="5" fill="#f3f1ed66"/>
+<rect x="210" y="316" width="122" height="10" rx="5" fill="#f07c32"/>
+<text x="28" y="326" fill="#f07c32" fontSize="13" fontWeight="700">Official hotel sites</text>
 <g textAnchor="end" fontSize="13" fontWeight="700" fill="#f3f1edad">
- <text x="652" y="180" fill="#f3f1ed">21%</text>
- <text x="652" y="212">14%</text>
- <text x="652" y="244">14%</text>
- <text x="652" y="276">11%</text>
- <text x="652" y="308" fill="#f07c32">8%</text>
+ <text x="652" y="198" fill="#f3f1ed">21%</text>
+ <text x="652" y="230">14%</text>
+ <text x="652" y="262">14%</text>
+ <text x="652" y="294">11%</text>
+ <text x="652" y="326" fill="#f07c32">8%</text>
 </g>
    </svg>
   </div>

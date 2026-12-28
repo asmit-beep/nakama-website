@@ -485,7 +485,7 @@ export default function TravelHospitalityIndustry() {
 
     <section className="tr-sec tr-split tr-rv" id="faq" aria-labelledby="faq-h">
      <Chip>{CHIP_FAQ}</Chip>
-     <div>
+     <div className="tr-faq-side">
       <h2 className="tr-faqh" id="faq-h">{H2_FAQ}</h2>
       <p className="tr-lead">{FAQ_LEAD}</p>
       <p className="tr-fresh">{FRESHNESS}</p>
