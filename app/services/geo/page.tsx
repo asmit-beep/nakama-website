@@ -460,6 +460,7 @@ export default function GeoServices() {
       <Link className="geo-scent" href="/journal/best-geo-agencies-india">GEO agencies in India →</Link>
       <Link className="geo-scent" href="/journal/geo-audit">GEO audit guide →</Link>
       <Link className="geo-scent" href="/journal/is-geo-worth-it">Is GEO worth it? →</Link>
+      <Link className="geo-scent" href="/industries/travel-hospitality">GEO and AEO for travel and hospitality →</Link>
      </p>
     </div>
    </section>

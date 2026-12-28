@@ -27,7 +27,7 @@ const FAQ: {q: string; text: string}[] = [
  },
  {
   q: 'Which industries does Nakama Growth work with today?',
-  text: 'Healthcare, ecommerce, real estate, fintech, law firms, automotive and EdTech each have their own page. Healthcare covers clinics, hospitals, healthtech and wellness brands. Ecommerce covers DTC, Shopify and online store brands. Real estate covers residential brokerages and agent teams. Fintech covers payments, lending, neobank, wealth, insurtech, crypto and embedded finance brands. The law firms page covers firms with several attorneys, including personal injury, family, immigration, criminal defense, estate planning and employment firms. The automotive page covers car dealer groups and single-rooftop car dealerships, including franchise and independent dealers. The EdTech page covers certification, upskilling, online course, test prep and higher education brands. SaaS, tech and AI companies work through our GEO and AEO services, which cover how those buyers ask and which sources engines cite. Other categories can still start with a prompt and source check before any commitment.',
+  text: 'Healthcare, ecommerce, real estate, fintech, law firms, automotive, EdTech and travel and hospitality each have their own page. Healthcare covers clinics, hospitals, healthtech and wellness brands. Ecommerce covers DTC, Shopify and online store brands. Real estate covers residential brokerages and agent teams. Fintech covers payments, lending, neobank, wealth, insurtech, crypto and embedded finance brands. The law firms page covers firms with several attorneys, including personal injury, family, immigration, criminal defense, estate planning and employment firms. The automotive page covers car dealer groups and single-rooftop car dealerships, including franchise and independent dealers. The EdTech page covers certification, upskilling, online course, test prep and higher education brands. The travel and hospitality page covers hotel chains and groups, independent and boutique resorts, OTAs, airlines, and tour and experience operators. SaaS, tech and AI companies work through our GEO and AEO services, which cover how those buyers ask and which sources engines cite. Other categories can still start with a prompt and source check before any commitment.',
  },
  {
   q: 'Should I start with an industry page or a service page?',
@@ -74,7 +74,7 @@ const collectionLd = {
  mainEntity: {
   '@type': 'ItemList',
   itemListOrder: 'https://schema.org/ItemListOrderAscending',
-  numberOfItems: 7,
+  numberOfItems: 8,
   itemListElement: [
    {'@type': 'ListItem', position: 1, name: 'Healthcare', url: abs('/industries/healthcare')},
    {'@type': 'ListItem', position: 2, name: 'Ecommerce', url: abs('/industries/ecommerce')},
@@ -83,9 +83,21 @@ const collectionLd = {
    {'@type': 'ListItem', position: 5, name: 'Law firms', url: abs('/industries/law-firms')},
    {'@type': 'ListItem', position: 6, name: 'Automotive', url: abs('/industries/automotive')},
    {'@type': 'ListItem', position: 7, name: 'EdTech', url: abs('/industries/edtech')},
+   {'@type': 'ListItem', position: 8, name: 'Travel and hospitality', url: abs('/industries/travel-hospitality')},
   ],
  },
 };
+
+function Compass() {
+ return (
+  <span className="ih-heart" aria-hidden="true">
+   <svg viewBox="0 0 48 48" fill="none" stroke="#f3f1ed" strokeWidth="1.5" vectorEffect="non-scaling-stroke">
+    <circle cx="24" cy="24" r="17" />
+    <path d="M31 17l-4.5 10.5L17 31l4.5-10.5z" />
+   </svg>
+  </span>
+ );
+}
 
 function Cap() {
  return (
@@ -270,6 +282,16 @@ export default function IndustriesHub() {
       </div>
       <Link className="ih-go" href="/industries/edtech">View EdTech →</Link>
      </article>
+     <article className="ih-door ih-door-f">
+      <span className="ih-num ih-n2" aria-hidden="true">08</span>
+      <div>
+       <Compass />
+       <p className="ih-lab">Industry</p>
+       <h2 id="ih-travel-hospitality">Travel and hospitality</h2>
+       <p>Travelers ask AI engines where to stay and book, so room facts, policies and OTA listings have to agree.</p>
+      </div>
+      <Link className="ih-go" href="/industries/travel-hospitality">View travel and hospitality →</Link>
+     </article>
      <article className="ih-door ih-door-c">
       <p className="ih-lab">Via services</p>
       <h2 id="ih-saas">SaaS, tech and AI</h2>
@@ -358,9 +380,11 @@ function faqAnswer(q: string) {
     <Link href="/industries/law-firms">law firms</Link>
     {', '}
     <Link href="/industries/automotive">automotive</Link>
-    {' and '}
+    {', '}
     <Link href="/industries/edtech">EdTech</Link>
-    {' each have their own page. Healthcare covers clinics, hospitals, healthtech and wellness brands. Ecommerce covers DTC, Shopify and online store brands. Real estate covers residential brokerages and agent teams. Fintech covers payments, lending, neobank, wealth, insurtech, crypto and embedded finance brands. The law firms page covers firms with several attorneys, including personal injury, family, immigration, criminal defense, estate planning and employment firms. The automotive page covers car dealer groups and single-rooftop car dealerships, including franchise and independent dealers. The EdTech page covers certification, upskilling, online course, test prep and higher education brands. SaaS, tech and AI companies work through our '}
+    {' and '}
+    <Link href="/industries/travel-hospitality">travel and hospitality</Link>
+    {' each have their own page. Healthcare covers clinics, hospitals, healthtech and wellness brands. Ecommerce covers DTC, Shopify and online store brands. Real estate covers residential brokerages and agent teams. Fintech covers payments, lending, neobank, wealth, insurtech, crypto and embedded finance brands. The law firms page covers firms with several attorneys, including personal injury, family, immigration, criminal defense, estate planning and employment firms. The automotive page covers car dealer groups and single-rooftop car dealerships, including franchise and independent dealers. The EdTech page covers certification, upskilling, online course, test prep and higher education brands. The travel and hospitality page covers hotel chains and groups, independent and boutique resorts, OTAs, airlines, and tour and experience operators. SaaS, tech and AI companies work through our '}
     <Link href="/services/geo">GEO</Link>
     {' and '}
     <Link href="/services/aeo">AEO</Link>

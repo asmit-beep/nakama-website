@@ -311,7 +311,7 @@ export function YouTubeStage() {
     <Chip n="CH 07">Fit</Chip>
     <div className="sh">
      <h2 className="rv">{FIT_H2}</h2>
-     <p className="lead rv">{FIT_LEAD}</p>
+     <p className="lead rv">{FIT_LEAD} Hotels and travel brands: see <Link href="/industries/travel-hospitality">GEO and AEO for travel and hospitality</Link>.</p>
     </div>
     <div className="fits">
      {FIT.map(item => (
