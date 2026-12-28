@@ -40,7 +40,18 @@ export const HERO_ROWS: readonly {name: string; state: string; mute?: boolean}[]
 ];
 
 // Proof (shared client logo strip)
-export {PROOF_LABEL as LOGOS_LABEL, PROOF_LOGOS as LOGOS} from '../fintech/copy';
+import {PROOF_LABEL} from '../fintech/copy';
+export const LOGOS_LABEL = PROOF_LABEL;
+/** Same marks and treatment as the live industry pages, plus Cars24 and Monk CI from the homepage hero strip. Page-local so fintech and the other industry pages stay unchanged. */
+export const LOGOS: readonly {name: string; src: string; w: number; h: number; word: boolean; lockup?: boolean}[] = [
+ {name: 'Synup', src: '/clients/white/synup.svg', w: 557, h: 151, word: true},
+ {name: 'Inventive AI', src: '/clients/white/inventive.png', w: 158, h: 157, word: false},
+ {name: 'HubEngage', src: '/clients/white/hubengage.png', w: 160, h: 160, word: false},
+ {name: 'StarAgile', src: '/clients/white/staragile.png', w: 250, h: 150, word: false},
+ {name: 'BacklinkOS', src: '/clients/white/backlinkos.png', w: 84, h: 79, word: false},
+ {name: 'Cars24', src: '/clients/white/cars24.svg', w: 332, h: 68, word: true, lockup: true},
+ {name: 'Monk CI', src: '/geo/monkci.svg', w: 48, h: 48, word: false},
+];
 
 // Section 03: Definition
 export const CHIP_DEF = '03 · Definition';

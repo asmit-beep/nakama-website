@@ -166,7 +166,6 @@ export default function TravelHospitalityIndustry() {
       <div className="tr-hero-copy">
        <h1 id="h1">{H1}</h1>
        <p className="tr-sub">{SUBLINE}</p>
-       <p className="tr-lead">{LEAD}</p>
       </div>
       <Ctas />
       <div className="tr-hero-card">
@@ -198,7 +197,7 @@ export default function TravelHospitalityIndustry() {
      <p className="tr-lgh" id="proof-l">{LOGOS_LABEL}</p>
      <ul className="tr-lr" aria-labelledby="proof-l">
       {LOGOS.map(logo => (
-       <li key={logo.name} className={logo.word ? 'is-word' : undefined}>
+       <li key={logo.name} className={[logo.word ? 'is-word' : '', logo.lockup ? 'is-lockup' : ''].filter(Boolean).join(' ') || undefined}>
         {/* eslint-disable-next-line @next/next/no-img-element -- existing client marks, fixed size */}
         <img src={logo.src} alt={logo.word ? logo.name : ''} width={logo.w} height={logo.h} loading="lazy" decoding="async" />
         {logo.word ? null : <span>{logo.name}</span>}
@@ -211,6 +210,7 @@ export default function TravelHospitalityIndustry() {
      <Chip>{CHIP_DEF}</Chip>
      <div>
       <h2 id="def-h">{H2_DEF}</h2>
+      <p className="tr-lead tr-def-lead">{LEAD}</p>
       <p className="tr-lead"><Rich text={DEF_P1} /></p>
      </div>
      <div>
@@ -520,9 +520,10 @@ export default function TravelHospitalityIndustry() {
     </div>
 
     <nav className="tr-rail" aria-label="Chapters">
+     <i className="tr-rail-bar" aria-hidden="true" />
      {RAIL.map((item, i) => (
       <a className={i === 0 ? 'on' : undefined} href={`#${item.id}`} key={item.id}>
-       <i aria-hidden="true" /><span>{item.label}</span>
+       <b aria-hidden="true" /><span>{item.label}</span>
       </a>
      ))}
     </nav>
