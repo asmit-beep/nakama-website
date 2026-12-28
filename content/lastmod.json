@@ -9,7 +9,7 @@
   "/services/youtube": {"modified": "2026-11-11", "reviewedThrough": "2026-12-14", "src": ["app/services/youtube"]},
   "/services/digital-pr": {"modified": "2026-11-11", "reviewedThrough": "2026-11-26", "src": ["app/services/digital-pr"]},
   "/services/ai-visibility-audit": {"modified": "2026-11-18", "reviewedThrough": "2026-12-09", "src": ["app/services/ai-visibility-audit", "app/services/ai-visibility-audit/FreeCheckForm.tsx", "app/services/ai-visibility-audit/ai-visibility-audit.css", "app/services/ai-visibility-audit/page.tsx", "lib/free-check.ts"]},
-  "/industries": {"modified": "2026-12-21T00:25:00+05:30", "src": ["app/industries/page.tsx"]},
+  "/industries": {"modified": "2026-12-29T02:55:41+05:30", "src": ["app/industries/page.tsx"]},
   "/industries/healthcare": {"modified": "2026-11-16", "reviewedThrough": "2026-12-16", "src": ["app/industries/healthcare"]},
   "/industries/ecommerce": {"modified": "2026-12-09", "reviewedThrough": "2026-12-16", "src": ["app/industries/ecommerce"]},
   "/industries/real-estate": {"modified": "2026-11-16", "src": ["app/industries/real-estate"]},
