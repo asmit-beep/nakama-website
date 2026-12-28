@@ -290,9 +290,16 @@ button.btn,button.contact-flare-cta,button.button{font:inherit;border:0;cursor:p
 .nav-drop:hover .nav-drop-btn svg,.nav-drop:focus-within .nav-drop-btn svg{transform:rotate(180deg)}
 .nav-drop-panel{position:absolute;top:100%;left:50%;padding-top:14px;transform:translate(-50%,6px);opacity:0;visibility:hidden;transition:opacity .2s ease,transform .25s cubic-bezier(.2,.8,.2,1),visibility .2s;z-index:60}
 .nav-drop:hover .nav-drop-panel,.nav-drop:focus-within .nav-drop-panel{opacity:1;visibility:visible;transform:translate(-50%,0)}
-.nav-drop-inner{width:280px;padding:8px;border-radius:20px;border:1px solid #ffffff1c;background:rgba(18,17,24,.92);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);box-shadow:0 30px 60px -20px #000c,inset 0 1px 0 #ffffff12}
+/* Shared surface tokens for every navbar dropdown: Company, Services and Industries. */
+.nav-drop{--nav-drop-surface:rgba(18,17,19,.98);--nav-drop-border:rgba(243,241,237,.12);--nav-drop-hover:rgba(243,241,237,.05);--nav-drop-active:#1c1a1e;--nav-drop-active-text:#f3f1ed}
+.nav-drop-inner{width:280px;padding:8px;border-radius:20px;box-shadow:0 30px 60px -20px #000c,inset 0 1px 0 #ffffff12}
+.nav-drop .nav-drop-inner,.nav-drop .ind-panel-inner{background:var(--nav-drop-surface);border:1px solid var(--nav-drop-border)}
+.nav-drop .nav-drop-inner,.nav-drop .ind-panel-inner{-webkit-backdrop-filter:blur(20px)}
+.nav-drop>.nav-drop-panel>.nav-drop-inner,.nav-drop>.nav-drop-panel>.ind-panel-inner{backdrop-filter:blur(20px)}
 .nav-drop-inner a{display:block;padding:12px 14px;border-radius:14px;text-decoration:none;transition:background .2s}
-.nav-drop-inner a:hover,.nav-drop-inner a[aria-current="page"]{background:#ffffff0d}
+.nav-drop-inner a:hover{background:var(--nav-drop-hover)}
+.nav-drop-inner a[aria-current="page"]{background:var(--nav-drop-active);color:var(--nav-drop-active-text)}
+.nav-drop-inner a[aria-current="page"] b{color:var(--nav-drop-active-text)}
 .nav-drop-inner b{display:block;font:600 14px/1.2 'Manrope',Arial,sans-serif;color:#f4f2ee}
 .nav-drop-inner small{display:block;margin-top:4px;font:500 12.5px/1.35 'Manrope',Arial,sans-serif;color:#9a99a5}
 
