@@ -26,7 +26,7 @@
   "/resources": {"modified": "2026-11-11", "src": ["app/resources/page.tsx"]},
   "/careers": {"modified": "2026-11-11", "reviewedThrough": "2026-12-16", "src": ["app/careers/page.tsx"]},
   "/authors/yash-kumar": {"modified": "2026-10-16", "reviewedThrough": "2026-11-04", "src": ["app/authors/[slug]/page.tsx", "lib/authors.ts"]},
-  "/authors/snehil-srivastava": {"modified": "2026-10-16", "reviewedThrough": "2026-11-04", "src": ["app/authors/[slug]/page.tsx", "lib/authors.ts"]},
+  "/authors/snehil-srivastava": {"modified": "2026-12-29", "reviewedThrough": "2026-11-04", "src": ["app/authors/[slug]/page.tsx", "lib/authors.ts"]},
   "/authors/sandeep-kumar": {"modified": "2026-10-22", "reviewedThrough": "2026-11-04", "src": ["app/authors/[slug]/page.tsx", "lib/authors.ts"]},
   "/authors/asmit-choudhary": {"modified": "2026-11-04", "src": ["app/authors/[slug]/page.tsx", "lib/authors.ts"]},
   "/contact": {"modified": "2026-11-18", "src": ["app/contact"]},
