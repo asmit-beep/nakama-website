@@ -332,6 +332,7 @@ export const whichPagesDoAiEnginesCiteArticle: Article = {
  /** PREVIEW false: listed in the sitemap, llms files, RSS, resources and the author index. */
  noindex: PREVIEW,
  nofollow: PREVIEW,
+ nextSlug: 'review-sites-cited-by-chatgpt',
  coverImage: {src: `/journal/${SLUG}/hero.webp`, width: 1600, height: 900, alt: HERO_ALT},
  ogImage: {
   url: OG_URL,
