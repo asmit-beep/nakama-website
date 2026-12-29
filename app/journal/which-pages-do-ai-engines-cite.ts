@@ -8,14 +8,15 @@ import {stripJournalCta} from './cta';
  * PREVIEW false (as on the recent journal previews): listed in the sitemap, llms files, RSS, resources and the author index.
  * Preview deployments send X-Robots-Tag: noindex, nofollow, noarchive and sit behind Vercel Authentication.
  */
-const PUBLISHED_AT = '2026-12-29';
-const MODIFIED_AT = '2026-12-29';
+const PUBLISHED_AT = '2026-12-29T18:49:32+05:30';
+const MODIFIED_AT = '2026-12-29T18:49:32+05:30';
 const PREVIEW = false;
 
 const SLUG = 'which-pages-do-ai-engines-cite';
 const TITLE = "Most Cited Sources in ChatGPT and AI Search, by Page Type";
 const H1 = "Which pages do AI engines cite? The most cited sources in ChatGPT and AI search, by page type";
 const DESCRIPTION = "The most cited sources in ChatGPT and AI search, by page type. See which formats each engine cites, how the question changes them, and why studies differ.";
+const dayOf = (iso: string) => iso.slice(0, 10);
 const FRESHNESS = 'Updated 29 Dec 2026';
 const CANONICAL = `https://www.nakama.in/journal/${SLUG}`;
 const AUTHOR_URL = 'https://www.nakama.in/authors/yash-kumar';
@@ -124,7 +125,7 @@ ${coverHtml}
 <p>Your pages should match the format that each buyer question already pulls, engine by engine. Pricing and product facts belong on your own site, feature comparisons favor documentation, and "best" or alternatives questions depend mostly on lists and reviews that others publish.</p>
 <ul><li><strong>Pricing and product pages.</strong> Publish current prices, specifications and limits in plain text. These pages answer the factual questions where your own site is the usual source.</li><li><strong>Documentation.</strong> Write one clear page per feature, integration and limit, since ChatGPT often cites docs for feature comparisons.</li><li><strong>Guides.</strong> Build guides around how-to and how-to-choose questions, and title them in the words buyers use.</li><li><strong>Listicles and comparisons.</strong> Earn inclusion in independent lists and reviews for "best", review and alternatives questions. Don't rely on a list that ranks your own product first.</li><li><strong>Video and community pages.</strong> Plan for them separately if your buyers use AI Overviews or AI Mode.</li></ul>
 <p>Match the wording of the question before adding extra page elements. The October 2026 preprint by Mahe Chen and Nick Koudas compared pages on the same website and found that titles and paragraphs matching the question were associated with more citations. FAQ blocks, structured data and summary boxes showed an effect only across different websites.</p>
-<p>Content hidden behind a click or JavaScript can be cited less. In <a href="https://www.seerinteractive.com/insights/hidden-content-ai-citations" target="_blank" rel="nofollow noopener">Seer Interactive's December 2026 test</a> of one client page, moving features from a pop-up into the page HTML raised Perplexity citations of that page from 13% to 72% of tracked answers and ChatGPT citations from 14% to 44%, 13 days after launch, while a control page rose 3 points on each. Keep key facts in the page's initial HTML, as covered in our check on <a href="https://www.nakama.in/journal/geo-audit#step-4-is-your-key-saas-content-visible-without-javascript">content visible without JavaScript</a>.</p>
+<p>Content hidden behind a click or JavaScript can be cited less. In <a href="https://seerinteractive.com/insights/hidden-content-ai-citations" target="_blank" rel="nofollow noopener">Seer Interactive's December 2026 test</a> of one client page, moving features from a pop-up into the page HTML raised Perplexity citations of that page from 13% to 72% of tracked answers and ChatGPT citations from 14% to 44%, 13 days after launch, while a control page rose 3 points on each. Keep key facts in the page's initial HTML, as covered in our check on <a href="https://www.nakama.in/journal/geo-audit#step-4-is-your-key-saas-content-visible-without-javascript">content visible without JavaScript</a>.</p>
 <p>To apply this, <a href="https://www.nakama.in/journal/geo-audit#step-5-which-sources-do-ai-engines-cite-for-my-category">find which sources AI cites for your category</a>, sort them by page type for each engine, and fix the gaps on the pages you control. Our <a href="https://www.nakama.in/journal/answer-engine-optimization">answer engine optimization playbook</a> covers the wider process.</p>
 <p>Measure more than once. Ahrefs' October 29, 2026 study found 50% to 83% of citations gone the next day, depending on the engine, with about 75% of those returning within 20 days across all five. See <a href="https://www.nakama.in/journal/track-brand-mentions-in-ai-search">how to track brand mentions in AI search</a> for a repeatable setup.</p>
 <p>If you want that map for your own category, a Nakama Growth <a href="https://www.nakama.in/services/ai-visibility-audit">AI visibility audit</a> runs your buyer prompts across AI engines and shows which sources they cite.</p>
@@ -190,8 +191,8 @@ const articleLd = {
    "headline": "Which pages do AI engines cite? The most cited sources in ChatGPT and AI search, by page type",
    "description": "The most cited sources in ChatGPT and AI search, by page type. See which formats each engine cites, how the question changes them, and why studies differ.",
    "image": [HERO_PNG, OG_URL],
-   "datePublished": "2026-12-29",
-   "dateModified": "2026-12-29",
+   "datePublished": PUBLISHED_AT,
+   "dateModified": MODIFIED_AT,
    "inLanguage": "en",
    "mainEntityOfPage": "https://www.nakama.in/journal/which-pages-do-ai-engines-cite",
    "url": "https://www.nakama.in/journal/which-pages-do-ai-engines-cite",
@@ -324,7 +325,7 @@ export const whichPagesDoAiEnginesCiteArticle: Article = {
  readTime: `${Math.max(2, Math.round(plainWords / 220))} min read`,
  motif: 'guide',
  metaTitle: TITLE,
- date: MODIFIED_AT,
+ date: dayOf(MODIFIED_AT),
  publishedAt: PUBLISHED_AT,
  modifiedAt: MODIFIED_AT,
  authorName: 'Yash Kumar',
