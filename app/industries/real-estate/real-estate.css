@@ -507,3 +507,11 @@ main.re-page .re .re-final{padding-top:100px}
   main.re-page .re .re-lr li.is-word img{height:15px}
   main.re-page .re .re-lr span{font-size:12px;white-space:normal;text-align:center}
 }
+
+/* Client logo strip: 7 logos including Cars24 and Monk CI */
+main.re-page .re .re-lr li.is-lockup img{height:26px}
+main.re-page .re .re-lr img[src$="/geo/monkci.svg"]{height:30px}
+@media (max-width:700px){
+ main.re-page .re .re-lr li.is-lockup img{height:19px}
+ main.re-page .re .re-lr img[src$="/geo/monkci.svg"]{height:22px}
+}

@@ -362,10 +362,12 @@ export const FAQ: {q: string; a: string; href?: string; linkLabel?: string}[] = 
 export const PROOF_LABEL = 'Brands we have grown in AI search';
 /** Same marks, files, order and alt treatment as live real estate. */
 export const PROOF_LOGOS = [
+ {name: 'Cars24', src: '/clients/white/cars24.svg', w: 332, h: 68, word: true, lockup: true},
  {name: 'Synup', src: '/clients/white/synup.svg', w: 557, h: 151, word: true},
  {name: 'Inventive AI', src: '/clients/white/inventive.png', w: 158, h: 157, word: false},
  {name: 'HubEngage', src: '/clients/white/hubengage.png', w: 160, h: 160, word: false},
  {name: 'StarAgile', src: '/clients/white/staragile.png', w: 250, h: 150, word: false},
+ {name: 'Monk CI', src: '/geo/monkci.svg', w: 48, h: 48, word: false},
  {name: 'BacklinkOS', src: '/clients/white/backlinkos.png', w: 84, h: 79, word: false},
 ] as const;
 export const LBL_FIN = '16 · Next step';

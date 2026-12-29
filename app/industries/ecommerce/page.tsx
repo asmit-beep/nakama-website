@@ -146,7 +146,7 @@ export default function EcommerceIndustry() {
       </div>
       <ul className="ec-lr">
        {PROOF_LOGOS.map(logo => (
-        <li key={logo.name} className={logo.word ? 'is-word' : undefined}>
+        <li key={logo.name} className={[logo.word ? 'is-word' : '', 'lockup' in logo && logo.lockup ? 'is-lockup' : ''].filter(Boolean).join(' ') || undefined}>
          {/* eslint-disable-next-line @next/next/no-img-element -- existing client marks, fixed size */}
          <img src={logo.src} alt={logo.word ? logo.name : ''} width={logo.w} height={logo.h} loading="lazy" decoding="async" />
          {logo.word ? null : <span>{logo.name}</span>}

@@ -452,3 +452,11 @@ main.ec-page .ec .ec-rel a:hover{color:var(--cr);border-color:var(--hl2)}
 @media (max-width:800px){
   main.ec-page .ec .ec-hero{padding-top:88px}
 }
+
+/* Client logo strip: 7 logos including Cars24 and Monk CI */
+main.ec-page .ec .ec-lr li.is-lockup img{height:26px}
+main.ec-page .ec .ec-lr img[src$="/geo/monkci.svg"]{height:30px}
+@media (max-width:700px){
+ main.ec-page .ec .ec-lr li.is-lockup img{height:19px}
+ main.ec-page .ec .ec-lr img[src$="/geo/monkci.svg"]{height:22px}
+}

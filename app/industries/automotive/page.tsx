@@ -169,7 +169,7 @@ export default function AutomotiveIndustry() {
      <p className="au-lgh" id="proof-l">{LOGOS_LABEL}</p>
      <ul className="au-lr" aria-labelledby="proof-l">
       {LOGOS.map(logo => (
-       <li key={logo.name} className={logo.word ? 'is-word' : undefined}>
+       <li key={logo.name} className={[logo.word ? 'is-word' : '', 'lockup' in logo && logo.lockup ? 'is-lockup' : ''].filter(Boolean).join(' ') || undefined}>
         {/* eslint-disable-next-line @next/next/no-img-element -- existing client marks, fixed size */}
         <img src={logo.src} alt={logo.word ? logo.name : ''} width={logo.w} height={logo.h} loading="lazy" decoding="async" />
         {logo.word ? null : <span>{logo.name}</span>}

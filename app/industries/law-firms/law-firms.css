@@ -395,3 +395,12 @@ main.lf-page .lf .lf-faq p a,main.lf-page .lf .rel a{color:var(--cr)}
 main.lf-page .lf .lf-faq p a{text-decoration:underline;text-decoration-color:var(--hl3);text-underline-offset:4px}
 /* FAQ question is an h3 inside summary (sibling pattern); it takes the summary type */
 main.lf-page .lf .lf-faq summary h3{font:inherit;letter-spacing:normal;margin:0;color:inherit}
+
+/* Client logo strip: 7 logos including Cars24 and Monk CI, same treatment as /industries/travel-hospitality */
+main.lf-page .lf .lr li.is-lockup img{height:26px}
+/* The strip filter turns every pixel white, which fills the Monk CI tile and hides its glyph. Keep its own tones. */
+main.lf-page .lf .lr img[src$="/geo/monkci.svg"]{filter:grayscale(1);opacity:.8;height:28px}
+@media (max-width:700px){
+ main.lf-page .lf .lr li.is-lockup img{height:19px}
+ main.lf-page .lf .lr img[src$="/geo/monkci.svg"]{height:22px}
+}

@@ -473,3 +473,13 @@ main.geo-page .geo-btn-primary,main.geo-page .geo-btn-primary:hover,main.geo-pag
 
 .geo-hero-logos img[src$="/staragile.png"]{filter:grayscale(1) brightness(2)}
 main.geo-page .geo-hero h1{text-wrap:balance}
+
+/* Hero logo strip, 7 logos: one row from 1280px; below that a centered 4 + 3 wrap (never a single logo alone). Scoped to this hero strip. */
+.geo-logos{width:100%}
+@media (min-width:1280px){
+ .geo-logos{max-width:920px}
+ .geo-hero-logos{column-gap:28px}
+}
+@media (min-width:701px) and (max-width:1279px){
+ .geo-logos{max-width:620px}
+}

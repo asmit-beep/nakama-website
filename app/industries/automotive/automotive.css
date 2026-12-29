@@ -328,3 +328,12 @@ main.au-page .au .au-rv{opacity:1;transform:none}
  main.au-page .au .au-hero .au-ctas{flex-direction:column;align-items:stretch}
  main.au-page .au .au-hero .au-ctas .au-btn{width:100%}
 }
+
+/* Client logo strip: 7 logos including Cars24 and Monk CI, same treatment as /industries/travel-hospitality */
+main.au-page .au .au-lr li.is-lockup img{height:26px}
+/* The strip filter turns every pixel white, which fills the Monk CI tile and hides its glyph. Keep its own tones. */
+main.au-page .au .au-lr img[src$="/geo/monkci.svg"]{filter:grayscale(1);opacity:.8;height:28px}
+@media (max-width:700px){
+ main.au-page .au .au-lr li.is-lockup img{height:19px}
+ main.au-page .au .au-lr img[src$="/geo/monkci.svg"]{height:22px}
+}

@@ -411,3 +411,11 @@ main.hc-page .hc .hc-rel a:hover{color:var(--cr);border-color:var(--hl2)}
 @media (max-width:800px){
   main.hc-page .hc .hc-hero{padding-top:88px}
 }
+
+/* Client logo strip: 7 logos including Cars24 and Monk CI */
+main.hc-page .hc .hc-lr li.is-lockup img{height:26px}
+main.hc-page .hc .hc-lr img[src$="/geo/monkci.svg"]{height:30px}
+@media (max-width:700px){
+ main.hc-page .hc .hc-lr li.is-lockup img{height:19px}
+ main.hc-page .hc .hc-lr img[src$="/geo/monkci.svg"]{height:22px}
+}

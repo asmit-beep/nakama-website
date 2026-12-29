@@ -876,3 +876,11 @@ main.ft-page .ft .fx-fs p{margin:6px 0 0;font-size:15px;line-height:1.55;color:v
  main.ft-page .ft .fx-fs li:not(:last-child) .fx-fsn:after{display:none}
 }
 main.ft-page .ft .ft-ans a{color:var(--cr);text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(156,151,180,.7)}
+
+/* Client logo strip: 7 logos including Cars24 and Monk CI */
+main.ft-page .ft .ft-lr li.is-lockup img{height:26px}
+main.ft-page .ft .ft-lr img[src$="/geo/monkci.svg"]{height:30px}
+@media (max-width:700px){
+ main.ft-page .ft .ft-lr li.is-lockup img{height:19px}
+ main.ft-page .ft .ft-lr img[src$="/geo/monkci.svg"]{height:22px}
+}
