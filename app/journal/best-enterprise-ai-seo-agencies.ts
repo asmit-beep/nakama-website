@@ -143,7 +143,7 @@ const articleLd = {
    "@type": "Person",
    "@id": "https://www.nakama.in/authors/snehil-srivastava#person",
    "name": "Snehil Srivastava",
-   "jobTitle": "CEO & Creative Director",
+   "jobTitle": "Co-founder and Creative Director",
    "url": "https://www.nakama.in/authors/snehil-srivastava",
    "worksFor": {
     "@id": "https://www.nakama.in/#organization"
@@ -204,7 +204,7 @@ const faqHtml = FAQS.map(({q, a, html}) => `<h3 id="${faqId(q)}">${esc(q)}</h3>\
 const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol style="list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;padding:0;margin:0 0 1.25rem;font-size:.9rem"><li><a href="https://www.nakama.in/">Home</a></li><li aria-hidden="true">/</li><li><a href="https://www.nakama.in/resources">Resources</a></li><li aria-hidden="true">/</li><li aria-current="page">${TITLE}</li></ol></nav>
 <h1 id="best-enterprise-ai-seo-agencies-in-2026-for-tech-and-ai-brands">${H1}</h1>
 <p>Updated ${modifiedDate}</p>
-<p>By <a href="https://www.nakama.in/authors/snehil-srivastava" rel="author">Snehil Srivastava</a>, CEO &amp; Creative Director, Nakama Growth</p>
+<p>By <a href="https://www.nakama.in/authors/snehil-srivastava" rel="author">Snehil Srivastava</a>, Co-founder and Creative Director, Nakama Growth</p>
 ${figure(`${SLUG}-cover`, COVER_ALT, 1920, 1080, true)}
 <p>The best enterprise AI SEO agency passes your security and procurement review, can run several brands or regions, and publishes how it measures AI answers. Our picks by use case: Nakama Growth for tech and AI brands that want a measured baseline before a large retainer, Brainlabs for multi-region teams, and iPullRank for complex programs across many business units.</p>
 <p>Every agency page cited here was read that day unless another date is shown.</p>
@@ -366,9 +366,9 @@ ${faqHtml}
 <p><a href="/services/ai-visibility-audit">Get an AI visibility audit</a> or <a href="/pricing#quote">book a call</a>.</p>
 <h2 id="about-the-author">About the author</h2>
 <div class="author-box" id="snehil-srivastava">
-<img src="/authors/snehil-srivastava-nakama-ceo.webp" srcset="/authors/snehil-srivastava-nakama-ceo.webp 400w, /authors/snehil-srivastava-nakama-ceo-800.webp 800w" sizes="96px" alt="Snehil Srivastava, CEO &amp; Creative Director of Nakama Growth" width="96" height="96" loading="lazy" decoding="async">
+<img src="/authors/snehil-srivastava-nakama-ceo.webp" srcset="/authors/snehil-srivastava-nakama-ceo.webp 400w, /authors/snehil-srivastava-nakama-ceo-800.webp 800w" sizes="96px" alt="Snehil Srivastava, Co-founder and Creative Director of Nakama Growth" width="96" height="96" loading="lazy" decoding="async">
 <div class="author-box-text">
-<p><a href="https://www.nakama.in/authors/snehil-srivastava" rel="author">Snehil Srivastava</a> is CEO and Creative Director of Nakama Growth, an AEO and GEO agency in India that helps B2B and SaaS brands get named when buyers ask AI tools what to choose. He is a creative strategist and content lead. He has spent multiple years building brands.</p>
+<p><a href="https://www.nakama.in/authors/snehil-srivastava" rel="author">Snehil Srivastava</a> is Co-founder and Creative Director of Nakama Growth, an AEO and GEO agency in India that helps B2B and SaaS brands get named when buyers ask AI tools what to choose. He is a creative strategist and content lead. He has spent multiple years building brands.</p>
 </div>
 </div>`;
 

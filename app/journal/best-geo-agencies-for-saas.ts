@@ -47,7 +47,7 @@ const articleLd = {
    "@type": "Person",
    "@id": "https://www.nakama.in/authors/snehil-srivastava#person",
    "name": "Snehil Srivastava",
-   "jobTitle": "CEO & Creative Director",
+   "jobTitle": "Co-founder and Creative Director",
    "url": "https://www.nakama.in/authors/snehil-srivastava",
    "worksFor": {
     "@id": "https://www.nakama.in/#organization"
@@ -181,7 +181,7 @@ export const bestGeoAgenciesForSaasJsonLd = [articleLd, faqLd];
 const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol style="list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;padding:0;margin:0 0 1.25rem;font-size:.9rem"><li><a href="https://www.nakama.in/">Home</a></li><li aria-hidden="true">/</li><li><a href="https://www.nakama.in/resources">Resources</a></li><li aria-hidden="true">/</li><li aria-current="page">Best GEO Agencies for SaaS Companies (2026)</li></ol></nav>
 <h1 id="best-geo-agencies-for-saas-companies-2026">Best GEO Agencies for SaaS Companies (2026)</h1>
 <p>Last updated ${modifiedDate}. Agency sites checked 21 Oct 2026.</p>
-<p>By <a href="https://www.nakama.in/authors/snehil-srivastava" rel="author">Snehil Srivastava</a>, CEO &amp; Creative Director, Nakama Growth</p>
+<p>By <a href="https://www.nakama.in/authors/snehil-srivastava" rel="author">Snehil Srivastava</a>, Co-founder and Creative Director, Nakama Growth</p>
 <figure><img src="/journal/best-geo-agencies-for-saas/best-geo-agencies-for-saas-hero.png" alt="Nakama journal cover: best GEO agencies for SaaS companies 2026, prices and stages compared" width="1600" height="900" fetchpriority="high" decoding="async"></figure>
 <p>The best GEO agency for SaaS companies depends on stage and budget. Our picks by buyer fit: Rock The Rankings for Series A to D teams, MADX Digital for the lowest price on a 12-month term, Nakama Growth for off-site AI mentions, Breaking B2B for senior-led programs, and DerivateX for $5M to $50M ARR. Sites checked 21 Oct 2026.</p>
 <p>In G2's April 2025 survey of 1,169 B2B software decision makers, generative AI chatbots were the top source influencing vendor shortlists, at 17.1% (<a href="https://learn.g2.com/hubfs/G2-2025-Buyer-Behavior-Report-AI-Always-Included.pdf">G2 report</a>). In that report, 79% said AI search changed how they research. If ChatGPT leaves you off the list, the demo never gets booked.</p>
@@ -346,9 +346,9 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <p>Want to see which rivals AI names in your category? <a href="https://www.nakama.in/contact">Book a short call with Nakama Growth</a> to walk through your buyer prompts.</p>
 <h2 id="about-the-author">About the author</h2>
 <div class="author-box" id="snehil-srivastava">
-<img src="/authors/snehil-srivastava-nakama-ceo.webp" srcset="/authors/snehil-srivastava-nakama-ceo.webp 400w, /authors/snehil-srivastava-nakama-ceo-800.webp 800w" sizes="96px" alt="Snehil Srivastava, CEO &amp; Creative Director of Nakama Growth" width="96" height="96" loading="lazy" decoding="async">
+<img src="/authors/snehil-srivastava-nakama-ceo.webp" srcset="/authors/snehil-srivastava-nakama-ceo.webp 400w, /authors/snehil-srivastava-nakama-ceo-800.webp 800w" sizes="96px" alt="Snehil Srivastava, Co-founder and Creative Director of Nakama Growth" width="96" height="96" loading="lazy" decoding="async">
 <div class="author-box-text">
-<p><a href="https://www.nakama.in/authors/snehil-srivastava" rel="author">Snehil Srivastava</a> is CEO and Creative Director of Nakama Growth, an AEO and GEO agency in India that helps B2B and SaaS brands get named when buyers ask AI tools what to choose. He is a creative strategist and content lead.</p>
+<p><a href="https://www.nakama.in/authors/snehil-srivastava" rel="author">Snehil Srivastava</a> is Co-founder and Creative Director of Nakama Growth, an AEO and GEO agency in India that helps B2B and SaaS brands get named when buyers ask AI tools what to choose. He is a creative strategist and content lead.</p>
 </div>
 </div>`;
 
@@ -379,7 +379,7 @@ export const bestGeoAgenciesForSaasArticle: Article = {
   "paragraphs": [
    "Best GEO Agencies for SaaS Companies (2026)",
    `Last updated ${modifiedDate}. Agency sites checked 21 Oct 2026.`,
-   "By Snehil Srivastava, CEO & Creative Director, Nakama Growth",
+   "By Snehil Srivastava, Co-founder and Creative Director, Nakama Growth",
    "The best GEO agency for SaaS companies depends on stage and budget. Our picks by buyer fit: Rock The Rankings for Series A to D teams, MADX Digital for the lowest price on a 12-month term, Nakama Growth for off-site AI mentions, Breaking B2B for senior-led programs, and DerivateX for $5M to $50M ARR. Sites checked 21 Oct 2026.",
    "In G2's April 2025 survey of 1,169 B2B software decision makers, generative AI chatbots were the top source influencing vendor shortlists, at 17.1% ( G2 report ). In that report, 79% said AI search changed how they research. If ChatGPT leaves you off the list, the demo never gets booked.",
    "Quick picks",
@@ -618,7 +618,7 @@ export const bestGeoAgenciesForSaasArticle: Article = {
  {
   "heading": "About the author",
   "paragraphs": [
-   "Snehil Srivastava is CEO and Creative Director of Nakama Growth, an AEO and GEO agency in India that helps B2B and SaaS brands get named when buyers ask AI tools what to choose. He is a creative strategist and content lead."
+   "Snehil Srivastava is Co-founder and Creative Director of Nakama Growth, an AEO and GEO agency in India that helps B2B and SaaS brands get named when buyers ask AI tools what to choose. He is a creative strategist and content lead."
   ]
  }
 ],

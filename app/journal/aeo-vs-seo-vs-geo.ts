@@ -50,7 +50,7 @@ const articleLd = {
    "@type": "Person",
    "@id": "https://www.nakama.in/authors/snehil-srivastava#person",
    "name": "Snehil Srivastava",
-   "jobTitle": "CEO & Creative Director",
+   "jobTitle": "Co-founder and Creative Director",
    "url": "https://www.nakama.in/authors/snehil-srivastava",
    "worksFor": {
     "@id": "https://www.nakama.in/#organization"
@@ -228,7 +228,7 @@ export const aeoVsSeoVsGeoJsonLd = [articleLd, breadcrumbLd, faqLd];
 const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol style="list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;padding:0;margin:0 0 1.25rem;font-size:.9rem"><li><a href="https://www.nakama.in/">Home</a></li><li aria-hidden="true">/</li><li><a href="https://www.nakama.in/resources">Resources</a></li><li aria-hidden="true">/</li><li aria-current="page">AEO vs SEO vs GEO: the difference and what to do first</li></ol></nav>
 <h1 id="aeo-vs-seo-vs-geo-the-difference-and-what-to-do-first">AEO vs SEO vs GEO: the difference and what to do first</h1>
 <p>Published ${publishedDate}. Last updated ${modifiedDate}.</p>
-<p>By <a href="https://www.nakama.in/authors/snehil-srivastava" rel="author">Snehil Srivastava</a>, CEO &amp; Creative Director, Nakama Growth</p>
+<p>By <a href="https://www.nakama.in/authors/snehil-srivastava" rel="author">Snehil Srivastava</a>, Co-founder and Creative Director, Nakama Growth</p>
 <p>AEO vs SEO: the difference is that SEO ranks pages in search results, while AEO (answer engine optimization) makes a passage the answer a search feature or assistant shows. GEO vs SEO: the difference is that GEO (generative engine optimization) aims to get your brand cited or named inside AI-generated answers. Google says work on both is still SEO.</p>
 <figure><img src="/journal/aeo-vs-seo-vs-geo/aeo-vs-seo-vs-geo-hero.png" alt="AEO vs SEO vs GEO compared, three overlapping circles with SEO as the shared base" width="1600" height="900" fetchpriority="high" decoding="async"></figure>
 
@@ -394,9 +394,9 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <p>Treat AEO and GEO as SEO with two extra jobs: earning mentions on sources you do not own, and measuring answers that change from run to run. For help with both, see Nakama Growth’s <a href="https://www.nakama.in/services/aeo">AEO services</a> and <a href="https://www.nakama.in/services/geo">GEO services</a>. To compare providers, see our <a href="https://www.nakama.in/journal/best-aeo-agencies">best AEO agencies</a> guide (ten firms), <a href="https://www.nakama.in/journal/best-generative-engine-optimization-agencies">best GEO agencies</a> guide (nine firms) and <a href="https://www.nakama.in/journal/best-aeo-consultants">best AEO consultants</a> guide (nine independent consultants). Buyers in India can start with our <a href="https://www.nakama.in/journal/best-aeo-agencies-india">India AEO agency shortlist</a>. To do the work yourself, start with <a href="https://www.nakama.in/journal/how-to-rank-in-chatgpt">how to rank in ChatGPT</a> and <a href="https://www.nakama.in/journal/how-to-rank-in-google-ai-overviews">how to rank in Google AI Overviews</a>.</p>
 <h2 id="about-the-author">About the author</h2>
 <div class="author-box" id="snehil-srivastava">
-<img src="/authors/snehil-srivastava-nakama-ceo.webp" srcset="/authors/snehil-srivastava-nakama-ceo.webp 400w, /authors/snehil-srivastava-nakama-ceo-800.webp 800w" sizes="96px" alt="Snehil Srivastava, CEO &amp; Creative Director of Nakama Growth" width="96" height="96" loading="lazy" decoding="async">
+<img src="/authors/snehil-srivastava-nakama-ceo.webp" srcset="/authors/snehil-srivastava-nakama-ceo.webp 400w, /authors/snehil-srivastava-nakama-ceo-800.webp 800w" sizes="96px" alt="Snehil Srivastava, Co-founder and Creative Director of Nakama Growth" width="96" height="96" loading="lazy" decoding="async">
 <div class="author-box-text">
-<p><a href="https://www.nakama.in/authors/snehil-srivastava" rel="author">Snehil Srivastava</a> is CEO and Creative Director of Nakama Growth, an AEO and GEO agency in India that helps B2B and SaaS brands get named when buyers ask AI tools what to choose. He is a creative strategist and content lead. He has spent multiple years building brands.</p>
+<p><a href="https://www.nakama.in/authors/snehil-srivastava" rel="author">Snehil Srivastava</a> is Co-founder and Creative Director of Nakama Growth, an AEO and GEO agency in India that helps B2B and SaaS brands get named when buyers ask AI tools what to choose. He is a creative strategist and content lead. He has spent multiple years building brands.</p>
 </div>
 </div>`;
 
@@ -427,7 +427,7 @@ export const aeoVsSeoVsGeoArticle: Article = {
   "paragraphs": [
    "AEO vs SEO vs GEO: the difference and what to do first",
    "Published 16 Oct 2026. Last updated 16 Oct 2026.",
-   "By Snehil Srivastava , CEO & Creative Director, Nakama Growth",
+   "By Snehil Srivastava , Co-founder and Creative Director, Nakama Growth",
    "AEO vs SEO: the difference is that SEO ranks pages in search results, while AEO (answer engine optimization) makes a passage the answer a search feature or assistant shows. GEO vs SEO: the difference is that GEO (generative engine optimization) aims to get your brand cited or named inside AI-generated answers. Google says work on both is still SEO."
   ]
  },
@@ -608,7 +608,7 @@ export const aeoVsSeoVsGeoArticle: Article = {
  {
   "heading": "About the author",
   "paragraphs": [
-   "Snehil Srivastava is CEO and Creative Director of Nakama Growth, an AEO and GEO agency in India that helps B2B and SaaS brands get named when buyers ask AI tools what to choose. He is a creative strategist and content lead. He has spent multiple years building brands."
+   "Snehil Srivastava is Co-founder and Creative Director of Nakama Growth, an AEO and GEO agency in India that helps B2B and SaaS brands get named when buyers ask AI tools what to choose. He is a creative strategist and content lead. He has spent multiple years building brands."
   ]
  }
 ],

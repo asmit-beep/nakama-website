@@ -43,7 +43,7 @@ const articleLd = {
    "worksFor": {
     "@id": "https://www.nakama.in/#organization"
    },
-   "jobTitle": "CEO & Creative Director",
+   "jobTitle": "Co-founder and Creative Director",
    "image": "https://www.nakama.in/authors/snehil-srivastava-nakama-ceo-800.webp",
    "sameAs": [
     "https://www.linkedin.com/in/snehil-srivastava-356739175/"
@@ -143,7 +143,7 @@ export const answerEngineOptimizationJsonLd = [articleLd];
 const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol style="list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;padding:0;margin:0 0 1.25rem;font-size:.9rem"><li><a href="https://www.nakama.in/">Home</a></li><li aria-hidden="true">/</li><li><a href="https://www.nakama.in/resources">Resources</a></li><li aria-hidden="true">/</li><li aria-current="page">Answer engine optimization for SaaS: a 2026 playbook</li></ol></nav>
 <h1 id="answer-engine-optimization-for-saas-a-2026-playbook">Answer engine optimization for SaaS: a 2026 playbook</h1>
 <p>Updated ${modifiedDate}</p>
-<p>By <a href="https://www.nakama.in/authors/snehil-srivastava" rel="author">Snehil Srivastava</a>, CEO &amp; Creative Director, Nakama Growth</p>
+<p>By <a href="https://www.nakama.in/authors/snehil-srivastava" rel="author">Snehil Srivastava</a>, Co-founder and Creative Director, Nakama Growth</p>
 <figure><img src="/journal/answer-engine-optimization/og.webp" alt="Answer engine optimization for SaaS (2026), a playbook by Nakama Growth" width="1200" height="630" fetchpriority="high" decoding="async"></figure>
 <p>Answer engine optimization for SaaS is the work of getting your product named and cited when buyers ask ChatGPT, Perplexity, Gemini, Claude, Google AI Overviews or AI Mode which tool to pick. This playbook covers how those engines choose sources, the six steps that move citations, and how to measure results with 2026 data.</p>
 <blockquote><p><strong>Quick answer</strong></p><ul style="list-style:disc;padding-left:1.4em"><li><strong>Own the facts.</strong> In a <a href="https://ahrefs.com/blog/query-fan-out-chatgpt/">20,000 prompt Ahrefs test</a>, 84.4% of factual questions about pricing, features or company details cited at least one official site.</li><li><strong>Earn the comparisons.</strong> For "A vs B" questions, official sites got only 46.4% of citations, so third-party pages carry the rest.</li><li><strong>Track prompts.</strong> Fewer than two in five URLs cited in Google AI Overviews rank in the top 10 results for that query, so rankings alone can't tell you if AI cites you.</li></ul></blockquote>
@@ -234,7 +234,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <h3 id="is-aeo-worth-it-for-early-stage-saas">Is AEO worth it for early-stage SaaS?</h3>
 <p>Early-stage teams can start cheaply. Opening crawler access and publishing clear pricing and feature pages cost little, and factual prompts favour official sources. Off-site work can scale later as your category prompts become clear. Start by tracking ten to twenty buyer prompts so you can see which ones move first.</p>
 <h2 id="about-the-author">About the author</h2>
-<div class="author-box" id="snehil-srivastava"><img src="/authors/snehil-srivastava-nakama-ceo.webp" srcset="/authors/snehil-srivastava-nakama-ceo.webp 400w, /authors/snehil-srivastava-nakama-ceo-800.webp 800w" sizes="96px" alt="Snehil Srivastava, CEO &amp; Creative Director of Nakama Growth" width="96" height="96" loading="lazy" decoding="async"><div class="author-box-text"><p><a href="https://www.nakama.in/authors/snehil-srivastava" rel="author">Snehil Srivastava</a> is CEO and Creative Director of Nakama Growth, an AEO and GEO agency in India that helps B2B and SaaS brands get named when buyers ask AI tools what to choose. He is a creative strategist and content lead. He has spent multiple years building brands.</p></div></div>`;
+<div class="author-box" id="snehil-srivastava"><img src="/authors/snehil-srivastava-nakama-ceo.webp" srcset="/authors/snehil-srivastava-nakama-ceo.webp 400w, /authors/snehil-srivastava-nakama-ceo-800.webp 800w" sizes="96px" alt="Snehil Srivastava, Co-founder and Creative Director of Nakama Growth" width="96" height="96" loading="lazy" decoding="async"><div class="author-box-text"><p><a href="https://www.nakama.in/authors/snehil-srivastava" rel="author">Snehil Srivastava</a> is Co-founder and Creative Director of Nakama Growth, an AEO and GEO agency in India that helps B2B and SaaS brands get named when buyers ask AI tools what to choose. He is a creative strategist and content lead. He has spent multiple years building brands.</p></div></div>`;
 
 export const answerEngineOptimizationArticle: Article = {
  slug: 'answer-engine-optimization',
@@ -264,7 +264,7 @@ export const answerEngineOptimizationArticle: Article = {
   "paragraphs": [
    "Answer engine optimization for SaaS: a 2026 playbook",
    `Updated ${modifiedDate}`,
-   "By Snehil Srivastava, CEO & Creative Director, Nakama Growth",
+   "By Snehil Srivastava, Co-founder and Creative Director, Nakama Growth",
    "Answer engine optimization for SaaS is the work of getting your product named and cited when buyers ask ChatGPT, Perplexity, Gemini, Claude, Google AI Overviews or AI Mode which tool to pick. This playbook covers how those engines choose sources, the six steps that move citations, and how to measure results with 2026 data.",
    "Quick answer",
    "Own the facts. In a 20,000 prompt Ahrefs test, 84.4% of factual questions about pricing, features or company details cited at least one official site.",
@@ -465,7 +465,7 @@ export const answerEngineOptimizationArticle: Article = {
  {
   "heading": "About the author",
   "paragraphs": [
-   "Snehil Srivastava is CEO and Creative Director of Nakama Growth, an AEO and GEO agency in India that helps B2B and SaaS brands get named when buyers ask AI tools what to choose. He is a creative strategist and content lead. He has spent multiple years building brands."
+   "Snehil Srivastava is Co-founder and Creative Director of Nakama Growth, an AEO and GEO agency in India that helps B2B and SaaS brands get named when buyers ask AI tools what to choose. He is a creative strategist and content lead. He has spent multiple years building brands."
   ]
  }
  ],

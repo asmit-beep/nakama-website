@@ -131,7 +131,7 @@ const articleLd = {
    "@type": "Person",
    "@id": `${AUTHOR_URL}#person`,
    "name": "Snehil Srivastava",
-   "jobTitle": "CEO & Creative Director",
+   "jobTitle": "Co-founder and Creative Director",
    "url": AUTHOR_URL,
    "worksFor": {
     "@id": "https://www.nakama.in/#organization"
@@ -214,16 +214,16 @@ const ctaBand = journalCta({
 const faqHtml = FAQS.map(({q, a}) => `<h3 id="${faqId(q)}">${q}</h3>\n<p>${a}</p>`).join('\n');
 
 const authorBox = `<div class="author-box" id="snehil-srivastava">
-<img src="/authors/snehil-srivastava-nakama-ceo.webp" srcset="/authors/snehil-srivastava-nakama-ceo.webp 400w, /authors/snehil-srivastava-nakama-ceo-800.webp 800w" sizes="96px" alt="Snehil Srivastava, CEO &amp; Creative Director of Nakama Growth" width="96" height="96" loading="lazy" decoding="async">
+<img src="/authors/snehil-srivastava-nakama-ceo.webp" srcset="/authors/snehil-srivastava-nakama-ceo.webp 400w, /authors/snehil-srivastava-nakama-ceo-800.webp 800w" sizes="96px" alt="Snehil Srivastava, Co-founder and Creative Director of Nakama Growth" width="96" height="96" loading="lazy" decoding="async">
 <div class="author-box-text">
-<p><a href="${AUTHOR_URL}" rel="author">Snehil Srivastava</a> is CEO and Creative Director of Nakama Growth, an AEO and GEO agency in India that helps B2B and SaaS brands get named when buyers ask AI tools what to choose. He is a creative strategist and content lead. He has spent multiple years building brands.</p>
+<p><a href="${AUTHOR_URL}" rel="author">Snehil Srivastava</a> is Co-founder and Creative Director of Nakama Growth, an AEO and GEO agency in India that helps B2B and SaaS brands get named when buyers ask AI tools what to choose. He is a creative strategist and content lead. He has spent multiple years building brands.</p>
 </div>
 </div>`;
 
 const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol style="list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;padding:0;margin:0 0 1.25rem;font-size:.9rem"><li><a href="https://www.nakama.in/">Home</a></li><li aria-hidden="true">/</li><li><a href="https://www.nakama.in/resources">Resources</a></li><li aria-hidden="true">/</li><li aria-current="page">${TITLE}</li></ol></nav>
 <h1 id="${faqId(H1)}">${H1}</h1>
 <p>${FRESHNESS}</p>
-<p>By <a href="${AUTHOR_URL}" rel="author">Snehil Srivastava</a>, CEO &amp; Creative Director, Nakama Growth</p>
+<p>By <a href="${AUTHOR_URL}" rel="author">Snehil Srivastava</a>, Co-founder and Creative Director, Nakama Growth</p>
 ${figure('chatgpt-seo-agency-cover.webp', COVER_ALT, 1920, 1080, true)}
 <p>A ChatGPT SEO agency is a paid engagement to improve how your business is represented in ChatGPT answers. Its proposal should identify the ChatGPT experience it will assess, the work it will deliver, and the evidence you can inspect. You are buying accountable work, not a reserved place in an answer.</p>
 <h2 id="what-does-a-chatgpt-seo-agency-actually-cover">What does a ChatGPT SEO agency actually cover?</h2>

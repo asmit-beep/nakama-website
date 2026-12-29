@@ -51,7 +51,7 @@ const articleLd = {
    "@type": "Person",
    "@id": "https://www.nakama.in/authors/snehil-srivastava#person",
    "name": "Snehil Srivastava",
-   "jobTitle": "CEO & Creative Director",
+   "jobTitle": "Co-founder and Creative Director",
    "url": "https://www.nakama.in/authors/snehil-srivastava",
    "worksFor": {
     "@id": "https://www.nakama.in/#organization"
@@ -201,7 +201,7 @@ export const howToRankInChatgptJsonLd = [articleLd, breadcrumbLd, faqLd];
 const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol style="list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;padding:0;margin:0 0 1.25rem;font-size:.9rem"><li><a href="https://www.nakama.in/">Home</a></li><li aria-hidden="true">/</li><li><a href="https://www.nakama.in/resources">Resources</a></li><li aria-hidden="true">/</li><li aria-current="page">How to rank in ChatGPT (and get cited): what works in 2026</li></ol></nav>
 <h1 id="how-to-rank-in-chatgpt-and-get-cited-what-works-in-2026">How to rank in ChatGPT (and get cited): what works in 2026</h1>
 <p>Published ${publishedDate}. Last updated ${modifiedDate}.</p>
-<p>By <a href="https://www.nakama.in/authors/snehil-srivastava" rel="author">Snehil Srivastava</a>, CEO &amp; Creative Director, Nakama Growth</p>
+<p>By <a href="https://www.nakama.in/authors/snehil-srivastava" rel="author">Snehil Srivastava</a>, Co-founder and Creative Director, Nakama Growth</p>
 <p>How to rank in ChatGPT starts with one fact: ChatGPT cites pages its own search retrieves, and a top Google position predicts little about which ones. Let OpenAI's search crawler in, answer the buyer's exact question in plain words, and earn other sites that name you.</p>
 <figure><img src="/journal/how-to-rank-in-chatgpt/how-to-rank-in-chatgpt-hero.png" alt="Graded list of ChatGPT citation tactics with evidence labels on a dark Nakama background" width="1600" height="900" fetchpriority="high" decoding="async"></figure>
 <blockquote>
@@ -325,9 +325,9 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <p>Appearing in ChatGPT has no promised timeline. OpenAI says robots.txt changes can take about 24 hours to take effect in search, but retrieval and citation depend on ChatGPT's own ranking, and OpenAI says placement is not guaranteed. A 2026 Toronto preprint also found cited pages drifting over weeks, so measure monthly.</p>
 <h2 id="about-the-author">About the author</h2>
 <div class="author-box" id="snehil-srivastava">
-<img src="/authors/snehil-srivastava-nakama-ceo.webp" srcset="/authors/snehil-srivastava-nakama-ceo.webp 400w, /authors/snehil-srivastava-nakama-ceo-800.webp 800w" sizes="96px" alt="Snehil Srivastava, CEO &amp; Creative Director of Nakama Growth" width="96" height="96" loading="lazy" decoding="async">
+<img src="/authors/snehil-srivastava-nakama-ceo.webp" srcset="/authors/snehil-srivastava-nakama-ceo.webp 400w, /authors/snehil-srivastava-nakama-ceo-800.webp 800w" sizes="96px" alt="Snehil Srivastava, Co-founder and Creative Director of Nakama Growth" width="96" height="96" loading="lazy" decoding="async">
 <div class="author-box-text">
-<p><a href="https://www.nakama.in/authors/snehil-srivastava" rel="author">Snehil Srivastava</a> is CEO and Creative Director of Nakama Growth, an AEO and GEO agency in India that helps B2B and SaaS brands get named when buyers ask AI tools what to choose. He is a creative strategist and content lead. He has spent multiple years building brands.</p>
+<p><a href="https://www.nakama.in/authors/snehil-srivastava" rel="author">Snehil Srivastava</a> is Co-founder and Creative Director of Nakama Growth, an AEO and GEO agency in India that helps B2B and SaaS brands get named when buyers ask AI tools what to choose. He is a creative strategist and content lead. He has spent multiple years building brands.</p>
 </div>
 </div>`;
 
@@ -359,7 +359,7 @@ export const howToRankInChatgptArticle: Article = {
   "paragraphs": [
    "How to rank in ChatGPT (and get cited): what works in 2026",
    "Published 17 Oct 2026. Last updated 28 Nov 2026.",
-   "By Snehil Srivastava , CEO & Creative Director, Nakama Growth",
+   "By Snehil Srivastava , Co-founder and Creative Director, Nakama Growth",
    "How to rank in ChatGPT starts with one fact: ChatGPT cites pages its own search retrieves, and a top Google position predicts little about which ones. Let OpenAI's search crawler in, answer the buyer's exact question in plain words, and earn other sites that name you.",
    "TL;DR",
    "\"Ranking\" in ChatGPT means being named or cited often across repeated runs of one question.",
@@ -524,7 +524,7 @@ export const howToRankInChatgptArticle: Article = {
  {
   "heading": "About the author",
   "paragraphs": [
-   "Snehil Srivastava is CEO and Creative Director of Nakama Growth, an AEO and GEO agency in India that helps B2B and SaaS brands get named when buyers ask AI tools what to choose. He is a creative strategist and content lead. He has spent multiple years building brands."
+   "Snehil Srivastava is Co-founder and Creative Director of Nakama Growth, an AEO and GEO agency in India that helps B2B and SaaS brands get named when buyers ask AI tools what to choose. He is a creative strategist and content lead. He has spent multiple years building brands."
   ]
  }
 ],
