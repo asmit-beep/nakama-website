@@ -1,5 +1,7 @@
 /* /about additions. Every rule is scoped to this page. */
 main.about-page .ab-location{margin-top:16px;font-size:14px;line-height:1.5;font-weight:500;color:#b9b7c0}
+main.about-page :is(.ip-meaning p,.ip-meaning small,#case-studies .ip-head p){text-wrap:pretty}
+main.about-page .ip-logos>span{color:#9493a0}
 main.about-page :is(.founder-band,.ab-team,.ab-work-grid) a:focus-visible{outline:2px solid #ffd2ad;outline-offset:3px}
 
 /* Portraits */
@@ -28,7 +30,7 @@ main.about-page .fb-portrait{
 main.about-page .fb-portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 0%;filter:grayscale(1);transition:filter .2s ease}
 main.about-page .fb-portrait:hover img,main.about-page .fb-grid:focus-within .fb-portrait img{filter:grayscale(0)}
 main.about-page .fb-sign{margin-top:16px}
-main.about-page .fb-sign-name{display:inline-block;font-size:17px;line-height:1.3;font-weight:600;color:#f3f1ed;text-decoration:none}
+main.about-page .fb-sign-name{display:inline-flex;align-items:center;min-height:44px;font-size:17px;line-height:1.3;font-weight:600;color:#f3f1ed;text-decoration:none}
 main.about-page .fb-sign-role{display:block;margin-top:2px;font-size:13px;line-height:1.4;color:#9493a0;max-width:200px}
 .site-frame.about-page main.about-page h2.fb-eyebrow{display:flex;align-items:center;gap:10px;margin:0 0 16px;font:600 12px/1 var(--ip-font);letter-spacing:.14em;text-transform:uppercase;color:#b9b7c0}
 main.about-page .fb-eyebrow i{width:6px;height:6px;border-radius:50%;background:#f07c32;flex:none}

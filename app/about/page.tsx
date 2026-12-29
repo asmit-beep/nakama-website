@@ -67,7 +67,7 @@ export default function About(){
     title="Not a vendor."
     accent="A nakama."
     lead="We get brands named when buyers ask ChatGPT, Reddit or YouTube what to pick. The name is how we want to work: alongside you, with a stake in the outcome."
-    afterLead={<p className="ab-location">Based in Delhi, India. Serving brands in India and worldwide.</p>}
+    afterLead={<p className="ab-location">Nakama Growth is a GEO and AEO agency based in Delhi, India, serving B2B and SaaS brands in India and worldwide.</p>}
     aside={<div className="ip-meaning">
      <svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="abg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#fff1e4"/><stop offset="1" stopColor="#c9cbff"/></linearGradient></defs><path d="M9 57V30A23 23 0 0 1 55 30V57H42V30A10 10 0 0 0 22 30V57Z" fill="url(#abg)"/><circle cx="32" cy="30" r="5.6" fill="#f07c32"/></svg>
      <span className="word">nakama</span>
@@ -108,7 +108,7 @@ export default function About(){
        </div>
       </div>
       <div className="fb-letter">
-       <h2 className="fb-eyebrow" id="founder-note-label"><i aria-hidden="true"/>A note from the founder</h2>
+       <h2 className="fb-eyebrow" id="founder-note-label"><i aria-hidden="true"/>A note from our co-founder</h2>
        <p className="fb-display">{LETTER.display}</p>
        {LETTER.body.map(t=><p className="fb-body" key={t}>{t}</p>)}
       </div>
@@ -164,7 +164,7 @@ export default function About(){
    <IpSection id="case-studies">
     <IpHead eyebrow="Case studies" title={<>The work, with the queries.</>} lead="Nakama Growth publishes case studies and live placements you can run yourself."/>
     <div className="ab-work-grid">
-     {WORK.map(w=><Link key={w.href} href={w.href} className="ip-card ab-work" aria-label={`${w.client}: Read the case study`}>
+     {WORK.map(w=><Link key={w.href} href={w.href} className="ip-card ab-work">
       <div className="ab-work-top">
        <h3 className={w.wordmark?'ab-client is-wordmark':'ab-client'}><img src={w.logo} alt={w.wordmark?w.client:''} width={w.w} height={w.h} loading="lazy"/>{!w.wordmark&&w.client}</h3>
        <span className="ip-eyebrow">Case study</span>
