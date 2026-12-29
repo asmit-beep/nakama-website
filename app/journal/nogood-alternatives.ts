@@ -10,7 +10,7 @@ import {journalCta, stripJournalCta} from './cta';
  * llms.txt, llms-full.txt, RSS, the resources index and the author index.
  */
 const PUBLISHED_AT = '2026-11-25T09:00:00+05:30';
-const MODIFIED_AT = '2026-12-29T18:49:33+05:30';
+const MODIFIED_AT = '2026-12-29T19:00:56+05:30';
 const PREVIEW = false;
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
