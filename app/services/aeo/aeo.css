@@ -546,3 +546,13 @@ main.aeo-page .aeo-hero h1{font-size:clamp(34px,4vw,58px);max-width:1080px;margi
  .aeo-hero-copy .aeo-split-line{order:2}
  .aeo-hero-copy .aeo-logos{order:3}
 }
+
+/* Hero logo strip, 7 logos: one row from 1280px; below that a centered 4 + 3 wrap (never a single logo alone). Scoped to this hero strip. */
+.aeo-logos{width:100%}
+@media (min-width:1280px){
+ .aeo-logos{max-width:920px}
+ .aeo-hero-logos{column-gap:28px}
+}
+@media (min-width:701px) and (max-width:1279px){
+ .aeo-logos{max-width:620px}
+}
