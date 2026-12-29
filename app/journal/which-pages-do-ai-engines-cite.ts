@@ -8,8 +8,8 @@ import {stripJournalCta} from './cta';
  * PREVIEW false (as on the recent journal previews): listed in the sitemap, llms files, RSS, resources and the author index.
  * Preview deployments send X-Robots-Tag: noindex, nofollow, noarchive and sit behind Vercel Authentication.
  */
-const PUBLISHED_AT = '2026-12-29T18:49:32+05:30';
-const MODIFIED_AT = '2026-12-29T18:49:32+05:30';
+const PUBLISHED_AT = '2026-12-29T19:28:54+05:30';
+const MODIFIED_AT = '2026-12-29T19:28:54+05:30';
 const PREVIEW = false;
 
 const SLUG = 'which-pages-do-ai-engines-cite';
