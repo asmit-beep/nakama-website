@@ -52,6 +52,10 @@ const teamLd={
  })),
 };
 
+/** Extended team photos. Set to true once ext-1.webp to ext-6.webp are in public/about/team/extended/. */
+const EXT_PHOTOS_READY=false;
+const EXT_PHOTOS=[1,2,3,4,5,6].map(n=>`/about/team/extended/ext-${n}.webp`);
+
 export default function About(){
  return (
   <Shell className="about-page shell-cinema ip-page">
@@ -146,6 +150,15 @@ export default function About(){
       </div>
      </li>)}
     </ul>
+    <div className="ab-ext">
+     <div className="ab-ext-stack" aria-hidden="true">
+      {EXT_PHOTOS.map(src=>EXT_PHOTOS_READY
+       ?<span className="ab-ext-bubble" key={src}><img src={src} alt="" width={96} height={96} loading="lazy" decoding="async"/></span>
+       :<span className="ab-ext-bubble is-placeholder" key={src}/>)}
+      <span className="ab-ext-bubble ab-ext-initials">RG</span>
+     </div>
+     <p className="ab-ext-line">Plus our interns and the freelance video editors and designers we work with regularly.</p>
+    </div>
    </IpSection>
 
    <IpSection id="case-studies">
