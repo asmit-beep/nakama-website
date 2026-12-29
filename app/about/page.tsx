@@ -134,7 +134,9 @@ export default function About(){
     </div>
     <ul className="ab-team-grid">
      {TEAM.map(({author:a,owns,linkedin})=><li className="ab-person" key={a.slug}>
-      <Portrait a={a} size={112}/>
+      <span className="ab-portrait">
+       <img src={`/about/team/${a.slug}.webp`} alt="" width={112} height={112} loading="lazy" decoding="async"/>
+      </span>
       <div className="ab-person-body">
        <h3><Link href={authorPath(a.slug)}>{a.name}</Link></h3>
        <p className="ab-role">{a.jobTitle}</p>
