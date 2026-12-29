@@ -1,5 +1,5 @@
 import {pageMeta,Crumbs,JsonLd,abs,SITE_URL} from '@/lib/seo';
-import {getAuthor,authorPath,authorUrl,authorId,type Author} from '@/lib/authors';
+import {getAuthor,authorPath,authorUrl,authorId} from '@/lib/authors';
 import Link from 'next/link';
 import {ArrowUpRight} from 'lucide-react';
 import type {Metadata} from 'next';
@@ -22,7 +22,8 @@ const partnership=[
  ['One team, start to finish','Research, writing, video and reporting sit with the same people, so nothing gets lost in a handoff.'],
 ] as const;
 
-const LETTER="Snehil and I started Nakama Growth because the name describes how we want to work: alongside you, with a stake in where it leads. Buyers now decide in Reddit threads, YouTube comparisons and AI answers, often before they visit your site, so that is where we do the work. We keep a small roster, so every partner gets the founding team's attention. And every placement we report comes with a link you can open, so you can check it yourself.";
+/** Founder letter: one display sentence, then one or more body paragraphs. */
+const LETTER:{display:string;body:string[]}={display:"Snehil and I started Nakama Growth because we wanted to be the kind of team we'd want in our own corner.",body:["In Japanese, nakama means a companion, someone who shares the work and cares where it leads, and that's what we try to be for every brand we take on. Buyers now make up their minds in Reddit threads, YouTube comparisons and AI answers, and we genuinely enjoy helping good companies get found there. We keep our roster small on purpose, because we'd rather know your product, your people and your goals properly than spread ourselves thin. If we work together, you'll hear from us directly, and you'll be able to check every result yourself."]};
 
 const TEAM=([
  ['yash-kumar','Leads the work on earning mentions on the sources AI tools read.'],
@@ -50,13 +51,6 @@ const teamLd={
   ...(a.links?.length?{sameAs:a.links.map(l=>l.url)}:{}),
  })),
 };
-
-/* Placeholder until cutout portraits exist: the author headshot, cropped in CSS to its inner circle. */
-function Portrait({a,size}:{a:Author;size:number}){
- return <span className="ab-portrait">
-  <img src={a.image.src} srcSet={`${a.image.src} 400w, ${a.image.src800} 800w`} sizes={`${Math.round(size*1.5)}px`} alt="" width={size} height={size} loading="lazy" decoding="async"/>
- </span>;
-}
 
 export default function About(){
  return (
@@ -97,21 +91,24 @@ export default function About(){
     </div>
    </IpSection>
 
-   <IpSection id="founder-note" className="ab-note">
-    <div className="ip-split">
-     <h2 className="ip-eyebrow ab-kicker">A note from the founder</h2>
-     <div className="ab-letter">
-      <p>{LETTER}</p>
-      <div className="ab-sign">
-       <Portrait a={FOUNDER} size={40}/>
-       <div>
-        <Link href={authorPath(FOUNDER.slug)} className="ab-sign-name">Yash Kumar</Link>
-        <span className="ab-sign-role">Co-founder and CEO, Nakama Growth</span>
+   <section className="founder-band" id="founder-note" aria-labelledby="founder-note-label">
+    <div className="ip-wrap">
+     <div className="fb-grid">
+      <figure className="fb-portrait">
+       <img src="/about/team/yash-kumar.webp" srcSet="/about/team/yash-kumar.webp 1x, /about/team/yash-kumar-800.webp 2x" alt={FOUNDER.image.alt} width={400} height={400} loading="lazy" decoding="async"/>
+      </figure>
+      <div className="fb-letter">
+       <h2 className="fb-eyebrow" id="founder-note-label"><i aria-hidden="true"/>A note from the founder</h2>
+       <p className="fb-display">{LETTER.display}</p>
+       {LETTER.body.map(t=><p className="fb-body" key={t}>{t}</p>)}
+       <div className="fb-sign">
+        <Link className="fb-sign-name" href={authorPath(FOUNDER.slug)}>{FOUNDER.name}</Link>
+        <span className="fb-sign-role">Co-founder and CEO, Nakama Growth</span>
        </div>
       </div>
      </div>
     </div>
-   </IpSection>
+   </section>
 
    <IpSection>
     <IpHead eyebrow="What we believe" title={<>The rules we <em>hold ourselves to.</em></>} lead="Whoever the client is, whatever the platform."/>
