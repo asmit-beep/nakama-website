@@ -3,14 +3,14 @@ import {journalCta, stripJournalCta} from './cta';
 
 /**
  * PUBLISH TIME for this article. ISO 8601 with +05:30.
- * PUBLISHED_AT and MODIFIED_AT are 25 Nov 2026 IST. They feed datePublished
- * and dateModified. The visible line is "Updated 25 Nov 2026".
+ * PUBLISHED_AT is 25 Nov 2026 IST and feeds datePublished. MODIFIED_AT is
+ * 29 Dec 2026 IST and feeds dateModified. The visible line is "Updated 29 Dec 2026".
  *
  * PREVIEW is false: index,follow, and this note is listed in the sitemap,
  * llms.txt, llms-full.txt, RSS, the resources index and the author index.
  */
 const PUBLISHED_AT = '2026-11-25T09:00:00+05:30';
-const MODIFIED_AT = '2026-11-25T09:00:00+05:30';
+const MODIFIED_AT = '2026-12-29T19:04:11+05:30';
 const PREVIEW = false;
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
@@ -21,11 +21,11 @@ const modifiedDate = shortDate(MODIFIED_AT);
 const SLUG = 'nogood-alternatives';
 const CANONICAL = `https://www.nakama.in/journal/${SLUG}`;
 const H1 = 'NoGood Alternatives (2026): AI Search Agencies for SaaS';
-const DESCRIPTION = 'Compare 10 NoGood alternatives for AI search: what each sells, published price and minimum term, one real weakness and who it fits. Checked 25 Nov 2026.';
+const DESCRIPTION = 'Compare 11 NoGood alternatives for AI search: what each sells, published price and minimum term, one real weakness and who it fits. Checked 25 Nov 2026.';
 const KEYWORDS = 'nogood alternatives, best competitors to nogood, nogood competitors, nogood alternative, alternatives to nogood for ai search optimization, agencies like nogood, companies like nogood';
 const HERO_ALT = 'NoGood alternatives in 2026: AI search agencies for SaaS, tech and AI teams';
-const PRICE_ALT = 'Published starting price and minimum term for 10 NoGood alternatives, checked 25 Nov 2026';
-const CHOSE_ALT = 'How we chose and ordered 10 NoGood alternatives for AI search';
+const PRICE_ALT = "Published starting price and minimum term for 11 NoGood alternatives, checked 25 Nov 2026 on each agency's own website, with Top Search Agency terms from the agency on 29 Dec 2026";
+const CHOSE_ALT = 'How we chose and ordered 11 NoGood alternatives for AI search';
 const VS_ALT = 'NoGood vs Nakama Growth: growth squad compared with an AI search plan for SaaS';
 const OG_ALT = HERO_ALT;
 const HERO_URL = `${CANONICAL}/nogood-alternatives-hero.webp`;
@@ -51,7 +51,7 @@ const FAQS: {q: string; a: string}[] = [
  },
  {
   q: 'Which NoGood alternatives publish a price?',
-  a: 'LoudFace (from $5,000 a month), Rock The Rankings (from $5,500 a month), Grow and Convert (from $10,000 a month) and Omniscient Digital (from $120,000 a year) publish starting prices. Nakama Growth gives a custom quote.',
+  a: 'Top Search Agency (from $1,800 a month), LoudFace (from $5,000 a month), Rock The Rankings (from $5,500 a month), Grow and Convert (from $10,000 a month) and Omniscient Digital (from $120,000 a year) publish starting prices. Nakama Growth gives a custom quote.',
  },
  {
   q: 'Does NoGood work with SaaS companies?',
@@ -71,11 +71,12 @@ const AGENCIES: {name: string; anchor: string; site: string}[] = [
  {name: 'Graphite', anchor: '3-graphite', site: 'https://graphite.io/'},
  {name: 'LoudFace', anchor: '4-loudface', site: 'https://www.loudface.co/'},
  {name: 'Rock The Rankings', anchor: '5-rock-the-rankings', site: 'https://www.rocktherankings.com/'},
- {name: 'Grow and Convert', anchor: '6-grow-and-convert', site: 'https://www.growandconvert.com/'},
- {name: 'iPullRank', anchor: '7-ipullrank', site: 'https://ipullrank.com/'},
- {name: 'Siege Media', anchor: '8-siege-media', site: 'https://www.siegemedia.com/'},
- {name: 'TripleDart', anchor: '9-tripledart', site: 'https://www.tripledart.com/'},
- {name: 'Single Grain', anchor: '10-single-grain', site: 'https://www.singlegrain.com/'},
+ {name: 'Top Search Agency', anchor: '6-top-search-agency', site: 'https://topsearchagency.com/'},
+ {name: 'Grow and Convert', anchor: '7-grow-and-convert', site: 'https://www.growandconvert.com/'},
+ {name: 'iPullRank', anchor: '8-ipullrank', site: 'https://ipullrank.com/'},
+ {name: 'Siege Media', anchor: '9-siege-media', site: 'https://www.siegemedia.com/'},
+ {name: 'TripleDart', anchor: '10-tripledart', site: 'https://www.tripledart.com/'},
+ {name: 'Single Grain', anchor: '11-single-grain', site: 'https://www.singlegrain.com/'},
 ];
 
 const articleLd = {
@@ -220,7 +221,7 @@ const bodyHtml = `<nav aria-label="Breadcrumb" class="article-breadcrumb"><ol st
 <p>Updated ${modifiedDate}</p>
 <p>By <a href="${AUTHOR_URL}" rel="author">Asmit Choudhary</a>, AI &amp; GEO Strategist, Nakama Growth</p>
 ${fig('nogood-alternatives-hero', HERO_ALT, true)}
-<p>The best competitors to NoGood for AI search are Nakama Growth, Omniscient Digital, Graphite, LoudFace and Rock The Rankings. NoGood is a full-stack growth agency with an average retainer above $20,000 a month. We checked 10 NoGood alternatives on price and proof, and each sells AI search (AEO and GEO) as a named service.</p>
+<p>The best competitors to NoGood for AI search are Nakama Growth, Omniscient Digital, Graphite, LoudFace and Rock The Rankings. NoGood is a full-stack growth agency with an average retainer above $20,000 a month. We checked 11 NoGood alternatives on price and proof, and each sells AI search (AEO and GEO) as a named service.</p>
 ${toc}
 <h2 id="${slugId('What are the best NoGood alternatives for AI search?')}">What are the best NoGood alternatives for AI search?</h2>
 <p>The table below covers the AI search part of NoGood's work only. Prices and terms are what each agency publishes on its own site.</p>
@@ -234,6 +235,7 @@ ${toc}
 <tr><th scope="row">Graphite</th><td>Product-led tech teams that want research-led AEO tied to sign-ups</td><td>Price and term not published</td><td>No public price to plan around</td></tr>
 <tr><th scope="row">LoudFace</th><td>B2B SaaS and fintech teams that also want their website rebuilt</td><td>From $5,000 a month; 3-month initial engagement</td><td>AI search is sold inside a wider site and content retainer</td></tr>
 <tr><th scope="row">Rock The Rankings</th><td>SaaS teams with in-house writers who need a GEO strategy and QA layer</td><td>Strategy from $5,500 a month and done for you from $8,650 a month, both at the 90-day rate; month to month costs more</td><td>The entry price covers strategy, not execution</td></tr>
+<tr><th scope="row">Top Search Agency</th><td>Funded seed to Series A SaaS and AI teams that want SEO, content and AI search in one program</td><td>From $1,800 a month; 3-month minimum, then month to month</td><td>No paid media, social or creative work</td></tr>
 <tr><th scope="row">Grow and Convert</th><td>B2B SaaS teams that judge AI search on trials and pipeline from bottom-funnel content</td><td>From $10,000 a month; term not published</td><td>Higher entry than most AI search specialists</td></tr>
 <tr><th scope="row">iPullRank</th><td>Mid-market and enterprise brands that need a structured AI search program</td><td>Price not published; programs run 3 or 12 months</td><td>Built for larger teams; no public price</td></tr>
 <tr><th scope="row">Siege Media</th><td>SaaS teams that want AI visibility through content, research reports and digital PR</td><td>Price and term not published on pages we could read</td><td>Serves many industries beyond SaaS</td></tr>
@@ -247,7 +249,7 @@ ${fig('nogood-alternatives-price-terms', PRICE_ALT)}
 ${fig('nogood-alternatives-how-we-chose', CHOSE_ALT)}
 <blockquote>
 <p><strong>How we ranked these NoGood alternatives</strong></p>
-<p style="margin-top:14px"><strong>Checked on:</strong> 25 Nov 2026. We checked 10 agencies on price and proof. Every price, term and claim comes from the agency's own website, linked in its entry.</p>
+<p style="margin-top:14px"><strong>Checked on:</strong> 25 Nov 2026. We checked 11 agencies on price and proof. Every price, term and claim comes from the agency's own website, linked in its entry.</p>
 <p style="margin-top:14px"><strong>Order:</strong> by fit for a SaaS, tech or AI team moving only its AI search work. The numbers are for navigation.</p>
 <p style="margin-top:14px"><strong>What we checked for each agency:</strong></p>
 <ol>
@@ -291,7 +293,7 @@ ${fig('nogood-alternatives-how-we-chose', CHOSE_ALT)}
 ${fig('nogood-alternatives-vs-nakama-growth', VS_ALT)}
 <p>Choose NoGood if paid media and creative must sit in the same team as AI search. Choose Nakama Growth if AI search is the only gap and you want each result tied to a query you can run yourself. Read more on its ${a('https://www.nakama.in/services/aeo', 'AEO agency for SaaS')} page.</p>
 <h2 id="${slugId('Alternatives to NoGood for AI search optimization')}">Alternatives to NoGood for AI search optimization</h2>
-<p><strong>Best for SaaS, tech and AI teams moving only their AI search work: Nakama Growth.</strong> The other nine follow in order of fit.</p>
+<p><strong>Best for SaaS, tech and AI teams moving only their AI search work: Nakama Growth.</strong> The other ten follow in order of fit.</p>
 <h3 id="1-nakama-growth">1. Nakama Growth</h3>
 <p><strong>Best for:</strong> SaaS, tech and AI teams that want AI search handled as one plan, with proof they can re-run.</p>
 <p>Nakama Growth sells one plan with no tiers. It covers a buyer prompt map, AI visibility tracking, a competitor and source audit, answer-first editorial content, community participation on Reddit, Quora and forums, YouTube, digital PR and review site presence (${a('https://www.nakama.in/pricing', 'pricing')}). See its ${a('https://www.nakama.in/services/geo', 'GEO services for SaaS')}.</p>
@@ -317,26 +319,31 @@ ${fig('nogood-alternatives-vs-nakama-growth', VS_ALT)}
 <p>Rock The Rankings runs a ${a('https://www.rocktherankings.com/services/saas-geo-agency', 'SaaS GEO program')} covering prompt mapping, AI visibility audits and citations.</p>
 <p><strong>Price:</strong> Strategy and Consulting from $5,500 a month and Done-for-You from $8,650 a month, both at the 90-day rate; month to month costs more.</p>
 <p><strong>Weakness:</strong> the entry tier is strategy only, and the page notes "most engagements land at $10K+."</p>
-<h3 id="6-grow-and-convert">6. Grow and Convert</h3>
+<h3 id="6-top-search-agency">6. Top Search Agency</h3>
+<p><strong>Best for:</strong> SaaS and AI teams that want AI search run together with SEO and content.</p>
+<p><a href="https://topsearchagency.com/">Top Search Agency</a> runs technical SEO, comparison and alternatives pages, content from founder interviews, links and AI search as one program. It tracks 25 to 100 buyer prompts, depending on the plan, across ChatGPT, Perplexity, Gemini and Google's AI results. Markaz (YC W22) now gets around 150K monthly organic visits and has 444 pages cited in AI answers.</p>
+<p><strong>Price:</strong> Pipeline Starter from $1,800 a month, Launch from $3,500 and Scale from $7,000.</p>
+<p><strong>Weakness:</strong> a search and content specialist, so it cannot replace NoGood's paid, social or creative squads.</p>
+<h3 id="7-grow-and-convert">7. Grow and Convert</h3>
 <p><strong>Best for:</strong> B2B SaaS teams that judge AI search on trials and pipeline.</p>
 <p>Grow and Convert sells a ${a('https://www.growandconvert.com/b2b-saas-geo-agency/', 'B2B SaaS GEO service')} built on bottom-funnel content, and works with "CMOs and VPs of Marketing at B2B SaaS companies."</p>
 <p><strong>Price:</strong> "Starting at $10,000 per month." A minimum term is not published.</p>
 <p><strong>Weakness:</strong> a higher entry point than most AI search specialists, and the work is content-led.</p>
-<h3 id="7-ipullrank">7. iPullRank</h3>
+<h3 id="8-ipullrank">8. iPullRank</h3>
 <p><strong>Best for:</strong> mid-market and enterprise brands that need a structured, measured AI search program.</p>
 <p>iPullRank calls itself an "Enterprise and Mid-Market AI Search Agency" (${a('https://ipullrank.com/', 'ipullrank.com')}). Its AI Search Strategy Program runs as a 3-month Emerging engagement or 12-month Growth and Elite programs.</p>
 <p><strong>Weakness:</strong> no published price, and the program design suits larger teams more than an early-stage SaaS company.</p>
-<h3 id="8-siege-media">8. Siege Media</h3>
+<h3 id="9-siege-media">9. Siege Media</h3>
 <p><strong>Best for:</strong> SaaS teams that want AI visibility through content, research reports and digital PR.</p>
 <p>Siege Media runs a ${a('https://www.siegemedia.com/services/saas-geo-agency', 'SaaS GEO service')} that includes "research reports &amp; digital PR."</p>
 <p><strong>Price and term:</strong> not published on the pages we could read; its pricing page did not load for us.</p>
 <p><strong>Weakness:</strong> it also runs GEO for fintech, healthcare, ecommerce, travel and other industries, so SaaS is one of many verticals.</p>
-<h3 id="9-tripledart">9. TripleDart</h3>
+<h3 id="10-tripledart">10. TripleDart</h3>
 <p><strong>Best for:</strong> SaaS teams that want AEO and paid media from one SaaS-only agency.</p>
 <p>TripleDart calls itself an "AI-Native B2B SaaS Marketing Agency." Its ${a('https://www.tripledart.com/aeo-agency', 'AEO page')} covers AEO audits, answer-first content, AI Overview work and structured data.</p>
 <p><strong>Price:</strong> the only price on its AEO page is Paid Performance "starting at $6,500/month." An AEO price and term are not published.</p>
 <p><strong>Weakness:</strong> AEO is one line in a broad agency offer, which is closer to NoGood's model than a specialist.</p>
-<h3 id="10-single-grain">10. Single Grain</h3>
+<h3 id="11-single-grain">11. Single Grain</h3>
 <p><strong>Best for:</strong> teams that want the closest NoGood-style channel mix at a smaller scale.</p>
 <p>Single Grain's ${a('https://www.singlegrain.com/agency/aeo-services/', 'AEO services')} build "an AEO playbook that earns citations from AI assistants" alongside SEO and content, and it also sells paid media and CRO.</p>
 <p><strong>Weakness:</strong> no published price on its site, and AI search is one of many channels.</p>
