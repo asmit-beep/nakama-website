@@ -100,10 +100,12 @@ export function IpCta({title=<>Let’s map where your brand<br/><em>should show 
 }
 
 export const CLIENT_LOGOS=[
- ['Inventive AI','/clients/white/inventive.png'],
+ ['Cars24','/clients/white/cars24.svg'],
  ['Synup','/clients/white/synup.svg'],
+ ['Inventive AI','/clients/white/inventive.png'],
  ['HubEngage','/clients/white/hubengage.png'],
  ['StarAgile','/clients/white/staragile.png'],
+ ['Monk CI','/geo/monkci.svg'],
  ['BacklinkOS','/clients/white/backlinkos.png'],
 ] as const;
 

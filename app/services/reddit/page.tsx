@@ -47,6 +47,16 @@ const clients = [
  {name: 'StarAgile', src: '/geo/staragile.png', hero: 27, proof: 38, word: false},
 ] as const;
 
+/** Hero strip: same marks as the /services/geo hero strip, plus Cars24 and Monk CI. Order: Cars24, Synup, Inventive AI, HubEngage, StarAgile, Monk CI. The proof grid below keeps `clients`. */
+const heroClients = [
+ {name: 'Cars24', src: '/geo/cars24.svg', hero: 24, word: false},
+ {name: 'Synup', src: '/geo/synup.svg', hero: 22, word: false},
+ {name: 'Inventive AI', src: '/geo/inventive.png', hero: 20, word: false},
+ {name: 'HubEngage', src: '/geo/hubengage.png', hero: 22, word: true},
+ {name: 'StarAgile', src: '/geo/staragile.png', hero: 27, word: false},
+ {name: 'Monk CI', src: '/geo/monkci.svg', hero: 26, word: true},
+] as const;
+
 const faq = [
  ['What does a Reddit marketing agency do for a SaaS, tech or AI company?', 'Our Reddit marketing services find where your buyers talk, read what they say about you, and join those threads with helpful answers. Get a Reddit quote to see the scope.'],
  ['Do you buy upvotes or use fake accounts?', 'Never. We never buy votes or use fake accounts. If a community doesn\'t allow brand replies, we listen and report instead.'],
@@ -208,7 +218,7 @@ export default function RedditServices() {
       </div>
       <div className="reddit-logos">
        <ul className="reddit-hero-logos">
-        {clients.map(c => (
+        {heroClients.map(c => (
          <li key={c.name}>
           <LogoMark name={c.name} src={c.src} height={c.hero} word={c.word} wordClass="reddit-word" />
          </li>

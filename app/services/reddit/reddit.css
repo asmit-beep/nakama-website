@@ -483,3 +483,6 @@ main.reddit-page button.reddit-btn-ghost:hover{color:#fff}
  }
  .reddit-btn:hover,.reddit-hero-logos li:hover img,.reddit-proof-cell:hover img{transform:none}
 }
+
+/* Hero strip: Cars24 lockup, same lift as /services/geo */
+.reddit-hero-logos img[src$="/cars24.svg"]{filter:grayscale(1) brightness(2.2)}

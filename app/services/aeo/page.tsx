@@ -38,8 +38,8 @@ const clients = [
 
 type Client = (typeof clients)[number];
 
-/** Hero strip order, same as /services/geo: Cars24, Synup, Inventive AI, HubEngage, Monk CI, StarAgile. Logos only. */
-const heroOrder = ['Cars24', 'Synup', 'Inventive AI', 'HubEngage', 'Monk CI', 'StarAgile'] as const;
+/** Hero strip order, same as /services/geo: Cars24, Synup, Inventive AI, HubEngage, StarAgile, Monk CI. Logos only. */
+const heroOrder = ['Cars24', 'Synup', 'Inventive AI', 'HubEngage', 'StarAgile', 'Monk CI'] as const;
 const heroClients = heroOrder.map(n => clients.find(c => c.name === n)!);
 const synup = clients[0];
 const staragile = clients[3];
