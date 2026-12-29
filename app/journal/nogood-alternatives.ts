@@ -51,7 +51,7 @@ const FAQS: {q: string; a: string}[] = [
  },
  {
   q: 'Which NoGood alternatives publish a price?',
-  a: 'LoudFace (from $5,000 a month), Rock The Rankings (from $5,500 a month), Grow and Convert (from $10,000 a month) and Omniscient Digital (from $120,000 a year) publish starting prices. Nakama Growth gives a custom quote.',
+  a: 'Top Search Agency (from $1,800 a month), LoudFace (from $5,000 a month), Rock The Rankings (from $5,500 a month), Grow and Convert (from $10,000 a month) and Omniscient Digital (from $120,000 a year) publish starting prices. Nakama Growth gives a custom quote.',
  },
  {
   q: 'Does NoGood work with SaaS companies?',
