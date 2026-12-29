@@ -12,13 +12,14 @@ export function IpAtmos({tone='teal'}:{tone?:Tone}){
  return <div className={`ip-atmos ip-tone-${tone}`} aria-hidden="true"><i className="a1"/><i className="a2"/><i className="a3"/><div className="ip-grid"/></div>;
 }
 
-export function IpHero({eyebrow,title,accent,lead,children,aside,tone='teal'}:{eyebrow:string;title:ReactNode;accent:ReactNode;lead:ReactNode;children?:ReactNode;aside?:ReactNode;tone?:Tone}){
+export function IpHero({eyebrow,title,accent,lead,afterLead,children,aside,tone='teal'}:{eyebrow:string;title:ReactNode;accent:ReactNode;lead:ReactNode;afterLead?:ReactNode;children?:ReactNode;aside?:ReactNode;tone?:Tone}){
  return <section className={`ip-hero ip-tone-${tone}${aside?' has-aside':''}`}>
   <div className="ip-wrap ip-hero-in">
    <Reveal className="ip-hero-copy">
     <span className="ip-eyebrow"><i/>{eyebrow}</span>
     <h1>{title}<span className="ip-grad">{accent}</span></h1>
     <p className="ip-lead">{lead}</p>
+    {afterLead}
     {children&&<div className="ip-actions">{children}</div>}
    </Reveal>
    {aside&&<Reveal className="ip-hero-aside">{aside}</Reveal>}

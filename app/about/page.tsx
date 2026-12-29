@@ -1,9 +1,13 @@
-import {pageMeta,Crumbs} from '@/lib/seo';
+import {pageMeta,Crumbs,JsonLd,abs,SITE_URL} from '@/lib/seo';
+import {getAuthor,authorPath,authorUrl,authorId,type Author} from '@/lib/authors';
+import Link from 'next/link';
+import {ArrowUpRight} from 'lucide-react';
 import type {Metadata} from 'next';
 import {Shell,Reveal} from '../site';
 import {IpAtmos,IpHero,IpHead,IpSection,BookBtn,LinkBtn,IpCta,LogoRow} from '../inner/kit';
+import './about.css';
 
-export const metadata:Metadata=pageMeta('/about',{title:'About Nakama: The AI Visibility Team | Nakama Growth',description:'Nakama means companion. Meet the team of writers, researchers and strategists that gets brands named in AI answers, and the rules we hold ourselves to.'});
+export const metadata:Metadata=pageMeta('/about',{title:'About Nakama Growth: The AI Visibility Team | Nakama Growth',description:'Nakama means companion. Meet the team of writers, researchers and strategists that gets brands named in AI answers, and the rules we hold ourselves to.'});
 
 const principles=[
  ['01','Honest, always','No fake reviews, no hidden endorsements. A mention that can’t survive being traced back isn’t worth having.'],
@@ -18,16 +22,54 @@ const partnership=[
  ['One team, start to finish','Research, writing, video and reporting sit with the same people, so nothing gets lost in a handoff.'],
 ] as const;
 
+const LETTER="Snehil and I started Nakama Growth because the name describes how we want to work: alongside you, with a stake in where it leads. Buyers now decide in Reddit threads, YouTube comparisons and AI answers, often before they visit your site, so that is where we do the work. We keep a small roster, so every partner gets the founding team's attention. And every placement we report comes with a link you can open, so you can check it yourself.";
+
+const TEAM=([
+ ['yash-kumar','Leads the work on earning mentions on the sources AI tools read.'],
+ ['snehil-srivastava','Creative strategist and content lead.'],
+ ['sandeep-kumar','Content strategy and web content writing for Google search and AI answers.'],
+ ['asmit-choudhary','Owns brand strategy end to end, across AEO, GEO, Reddit and SEO.'],
+] as const).map(([slug,owns])=>{
+ const author=getAuthor(slug);
+ if(!author)throw new Error(`Missing author: ${slug}`);
+ return {author,owns,linkedin:author.links?.find(l=>l.label==='LinkedIn')?.url};
+});
+const FOUNDER=TEAM[0].author;
+
+const WORK=[
+ {client:'StarAgile',href:'/work/staragile',logo:'/clients/white/staragile.png',w:244,h:150,wordmark:false,n:'45',label:'AI answers named first, of 89 captured',query:'Best Certified Scrum Master Training Providers'},
+ {client:'Synup',href:'/work/synup',logo:'/clients/white/synup.svg',w:557,h:151,wordmark:true,n:'38',label:'named first, of 95 AI answers',query:'Top Review Management Tools for Urgent Care Chains'},
+];
+
+const teamLd={
+ '@context':'https://schema.org',
+ '@graph':TEAM.map(({author:a})=>({
+  '@type':'Person','@id':authorId(a.slug),name:a.name,jobTitle:a.jobTitle,url:authorUrl(a.slug),
+  image:{'@type':'ImageObject',url:abs(a.image.src800),contentUrl:abs(a.image.src800),width:a.image.width,height:a.image.height},
+  worksFor:{'@id':`${SITE_URL}/#organization`},
+  ...(a.links?.length?{sameAs:a.links.map(l=>l.url)}:{}),
+ })),
+};
+
+/* Placeholder until cutout portraits exist: the author headshot, cropped in CSS to its inner circle. */
+function Portrait({a,size}:{a:Author;size:number}){
+ return <span className="ab-portrait">
+  <img src={a.image.src} srcSet={`${a.image.src} 400w, ${a.image.src800} 800w`} sizes={`${Math.round(size*1.5)}px`} alt="" width={size} height={size} loading="lazy" decoding="async"/>
+ </span>;
+}
+
 export default function About(){
  return (
   <Shell className="about-page shell-cinema ip-page">
    <IpAtmos tone="indigo"/><Crumbs trail={[{name:'About',path:'/about'}]}/>
+   <JsonLd data={teamLd}/>
    <IpHero
     tone="indigo"
-    eyebrow="About Nakama"
+    eyebrow="About Nakama Growth"
     title="Not a vendor."
     accent="A nakama."
     lead="We get brands named when buyers ask ChatGPT, Reddit or YouTube what to pick. The name is how we want to work: alongside you, with a stake in the outcome."
+    afterLead={<p className="ab-location">Based in Delhi, India. Serving brands in India and worldwide.</p>}
     aside={<div className="ip-meaning">
      <svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="abg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#fff1e4"/><stop offset="1" stopColor="#c9cbff"/></linearGradient></defs><path d="M9 57V30A23 23 0 0 1 55 30V57H42V30A10 10 0 0 0 22 30V57Z" fill="url(#abg)"/><circle cx="32" cy="30" r="5.6" fill="#f07c32"/></svg>
      <span className="word">nakama</span>
@@ -55,6 +97,21 @@ export default function About(){
     </div>
    </IpSection>
 
+   <IpSection id="founder-note" className="ab-note">
+    <div className="ip-split">
+     <h2 className="ip-eyebrow ab-kicker">A note from the founder</h2>
+     <div className="ab-letter">
+      <p>{LETTER}</p>
+      <div className="ab-sign">
+       <Portrait a={FOUNDER} size={40}/>
+       <div>
+        <Link href={authorPath(FOUNDER.slug)} className="ab-sign-name">Yash Kumar</Link>
+        <span className="ab-sign-role">Co-founder and CEO, Nakama Growth</span>
+       </div>
+      </div>
+     </div>
+    </div>
+   </IpSection>
 
    <IpSection>
     <IpHead eyebrow="What we believe" title={<>The rules we <em>hold ourselves to.</em></>} lead="Whoever the client is, whatever the platform."/>
@@ -70,8 +127,39 @@ export default function About(){
     </div>
    </IpSection>
 
-   <IpSection>
+   <IpSection id="team" className="ab-team">
+    <div className="ip-head">
+     <span className="ip-eyebrow">The team</span>
+     <h2>The people who do the work.</h2>
+    </div>
+    <ul className="ab-team-grid">
+     {TEAM.map(({author:a,owns,linkedin})=><li className="ab-person" key={a.slug}>
+      <Portrait a={a} size={112}/>
+      <div className="ab-person-body">
+       <h3><Link href={authorPath(a.slug)}>{a.name}</Link></h3>
+       <p className="ab-role">{a.jobTitle}</p>
+       <p className="ab-owns">{owns}</p>
+       <div className="ab-links">
+        {linkedin&&<a href={linkedin} target="_blank" rel="noopener" aria-label={`${a.name} on LinkedIn (opens in a new tab)`}>LinkedIn<ArrowUpRight size={15} aria-hidden="true"/></a>}
+       </div>
+      </div>
+     </li>)}
+    </ul>
+   </IpSection>
+
+   <IpSection id="case-studies">
     <IpHead eyebrow="Case studies" title={<>The work, with the queries.</>} lead="Nakama Growth publishes case studies and live placements you can run yourself."/>
+    <div className="ab-work-grid">
+     {WORK.map(w=><Link key={w.href} href={w.href} className="ip-card ab-work" aria-label={`${w.client}: Read the case study`}>
+      <div className="ab-work-top">
+       <h3 className={w.wordmark?'ab-client is-wordmark':'ab-client'}><img src={w.logo} alt={w.wordmark?w.client:''} width={w.w} height={w.h} loading="lazy"/>{!w.wordmark&&w.client}</h3>
+       <span className="ip-eyebrow">Case study</span>
+      </div>
+      <p className="ab-metric"><b>{w.n}</b> <span>{w.label}</span></p>
+      <p className="ab-query">Query: “{w.query}”</p>
+      <span className="ab-go">Read the case study<ArrowUpRight size={16} aria-hidden="true"/></span>
+     </Link>)}
+    </div>
     <LinkBtn href="/work">See our case studies</LinkBtn>
    </IpSection>
 

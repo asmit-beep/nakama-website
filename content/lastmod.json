@@ -22,7 +22,7 @@
   "/work": {"modified": "2026-12-09", "src": ["app/work/page.tsx", "app/work/cards.tsx", "app/work/copy.ts", "app/work/proof.tsx", "app/proof-data.ts"]},
   "/process": {"modified": "2026-11-11", "reviewedThrough": "2026-11-26", "src": ["app/process"]},
   "/pricing": {"modified": "2026-11-26", "reviewedThrough": "2026-12-16", "src": ["app/pricing"]},
-  "/about": {"modified": "2026-11-11", "reviewedThrough": "2026-12-16", "src": ["app/about"]},
+  "/about": {"modified": "2026-12-29", "reviewedThrough": "2026-12-16", "src": ["app/about"]},
   "/resources": {"modified": "2026-11-11", "src": ["app/resources/page.tsx"]},
   "/careers": {"modified": "2026-11-11", "reviewedThrough": "2026-12-16", "src": ["app/careers/page.tsx"]},
   "/authors/yash-kumar": {"modified": "2026-10-16", "reviewedThrough": "2026-11-04", "src": ["app/authors/[slug]/page.tsx", "lib/authors.ts"]},
