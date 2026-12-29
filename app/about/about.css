@@ -1,5 +1,5 @@
 /* /about additions. Every rule is scoped to this page. */
-main.about-page .ab-location{margin-top:16px;font-size:14px;line-height:1.5;font-weight:500;color:#b9b7c0}
+main.about-page .ab-location{margin-top:16px;font-size:14px;line-height:1.5;font-weight:500;color:#b9b7c0;text-wrap:balance}
 main.about-page :is(.ip-meaning p,.ip-meaning small,#case-studies .ip-head p){text-wrap:pretty}
 main.about-page .ip-logos>span{color:#9493a0}
 main.about-page :is(.founder-band,.ab-team,.ab-work-grid) a:focus-visible{outline:2px solid #ffd2ad;outline-offset:3px}
