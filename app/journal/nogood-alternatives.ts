@@ -10,7 +10,7 @@ import {journalCta, stripJournalCta} from './cta';
  * llms.txt, llms-full.txt, RSS, the resources index and the author index.
  */
 const PUBLISHED_AT = '2026-11-25T09:00:00+05:30';
-const MODIFIED_AT = '2026-12-29T19:00:56+05:30';
+const MODIFIED_AT = '2026-12-29T19:04:11+05:30';
 const PREVIEW = false;
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
@@ -24,7 +24,7 @@ const H1 = 'NoGood Alternatives (2026): AI Search Agencies for SaaS';
 const DESCRIPTION = 'Compare 11 NoGood alternatives for AI search: what each sells, published price and minimum term, one real weakness and who it fits. Checked 25 Nov 2026.';
 const KEYWORDS = 'nogood alternatives, best competitors to nogood, nogood competitors, nogood alternative, alternatives to nogood for ai search optimization, agencies like nogood, companies like nogood';
 const HERO_ALT = 'NoGood alternatives in 2026: AI search agencies for SaaS, tech and AI teams';
-const PRICE_ALT = 'Published starting price and minimum term for 11 NoGood alternatives, checked 25 Nov 2026';
+const PRICE_ALT = "Published starting price and minimum term for 11 NoGood alternatives, checked 25 Nov 2026 on each agency's own website, with Top Search Agency terms from the agency on 29 Dec 2026";
 const CHOSE_ALT = 'How we chose and ordered 11 NoGood alternatives for AI search';
 const VS_ALT = 'NoGood vs Nakama Growth: growth squad compared with an AI search plan for SaaS';
 const OG_ALT = HERO_ALT;
