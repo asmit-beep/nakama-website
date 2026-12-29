@@ -24,6 +24,9 @@ export const authors:Author[]=[
    'Yash Kumar is Co-founder and CEO of Nakama Growth, an AEO and GEO agency in India that helps B2B and SaaS brands get named when buyers ask ChatGPT, Perplexity, Gemini and Google AI Overviews what to choose. He leads Nakama\u2019s work on earning mentions on the sources those tools read.',
   ],
   image:{src:'/authors/yash-kumar-nakama-ceo.webp',src800:'/authors/yash-kumar-nakama-ceo-800.webp',width:800,height:800,alt:'Yash Kumar, Co-founder and CEO of Nakama Growth'},
+ links:[
+  {label:'LinkedIn',url:'https://www.linkedin.com/in/yash-kumar-483475137/'},
+ ],
  },
  {
   slug:'snehil-srivastava',

@@ -25,7 +25,7 @@ main.about-page .ab-person h3 a{display:inline-flex;align-items:center;min-heigh
 main.about-page :is(.ab-person h3 a,.ab-sign-name):hover{color:#ffd2ad;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
 main.about-page .ab-role{min-height:2.8em;font-size:14px;line-height:1.4;font-weight:600;color:#ceb89f}
 main.about-page .ab-owns{margin-top:8px;font-size:15.5px;line-height:1.65;color:var(--ip-mute)}
-main.about-page .ab-links{margin-top:auto;padding-top:8px;min-height:52px}
+main.about-page .ab-links{margin-top:auto;padding-top:8px}
 main.about-page .ab-links a{display:inline-flex;align-items:center;gap:6px;min-width:44px;min-height:44px;font-size:14px;line-height:1.4;font-weight:600;color:#f2c7a4;text-decoration:none}
 main.about-page .ab-links a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
 
@@ -45,10 +45,7 @@ main.about-page .ab-go{display:inline-flex;align-items:center;gap:6px;margin-top
 /* The shared footer uses content-visibility:auto, which leaves it blank in full-page captures. */
 .site-frame.about-page>footer.site-footer{content-visibility:visible;contain:layout style paint}
 
-@media (max-width:1080px){
- main.about-page .ab-team-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
- main.about-page .ab-links:empty{display:none}
-}
+@media (max-width:1080px){main.about-page .ab-team-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:900px){main.about-page .ab-note .ip-split{gap:20px}}
 @media (max-width:620px){
  main.about-page .ab-letter{font-size:17px}
