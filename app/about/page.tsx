@@ -52,8 +52,7 @@ const teamLd={
  })),
 };
 
-/** Extended team photos. Set to true once ext-1.webp to ext-6.webp are in public/about/team/extended/. */
-const EXT_PHOTOS_READY=false;
+/** Extended team photos. */
 const EXT_PHOTOS=[1,2,3,4,5,6].map(n=>`/about/team/extended/ext-${n}.webp`);
 
 export default function About(){
@@ -152,9 +151,7 @@ export default function About(){
     </ul>
     <div className="ab-ext">
      <div className="ab-ext-stack" aria-hidden="true">
-      {EXT_PHOTOS.map(src=>EXT_PHOTOS_READY
-       ?<span className="ab-ext-bubble" key={src}><img src={src} alt="" width={96} height={96} loading="lazy" decoding="async"/></span>
-       :<span className="ab-ext-bubble is-placeholder" key={src}/>)}
+      {EXT_PHOTOS.map(src=><span className="ab-ext-bubble" key={src}><img src={src} alt="" width={96} height={96} loading="lazy" decoding="async"/></span>)}
       <span className="ab-ext-bubble ab-ext-initials">RG</span>
      </div>
      <p className="ab-ext-line">Plus our interns and the freelance video editors and designers we work with regularly.</p>
