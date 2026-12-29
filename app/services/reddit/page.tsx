@@ -47,7 +47,7 @@ const clients = [
  {name: 'StarAgile', src: '/geo/staragile.png', hero: 27, proof: 38, word: false},
 ] as const;
 
-/** Hero strip: same marks as the /services/geo hero strip, plus Cars24 and Monk CI. Order: Cars24, Synup, Inventive AI, HubEngage, StarAgile, Monk CI. The proof grid below keeps `clients`. */
+/** Hero strip: same marks as the /services/geo hero strip, plus Cars24 and Monk CI. Order: Cars24, Synup, Inventive AI, HubEngage, StarAgile, Monk CI, BacklinkOS. The proof grid below keeps `clients`. */
 const heroClients = [
  {name: 'Cars24', src: '/geo/cars24.svg', hero: 24, word: false},
  {name: 'Synup', src: '/geo/synup.svg', hero: 22, word: false},
@@ -55,6 +55,7 @@ const heroClients = [
  {name: 'HubEngage', src: '/geo/hubengage.png', hero: 22, word: true},
  {name: 'StarAgile', src: '/geo/staragile.png', hero: 27, word: false},
  {name: 'Monk CI', src: '/geo/monkci.svg', hero: 26, word: true},
+ {name: 'BacklinkOS', src: '/geo/backlinkos.png', hero: 22, word: true},
 ] as const;
 
 const faq = [

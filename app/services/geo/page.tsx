@@ -61,12 +61,13 @@ const clients = [
  {name: 'StarAgile', src: '/geo/staragile.png', hero: 27, proof: 38, word: false, w: 186, h: 64},
  {name: 'Cars24', src: '/geo/cars24.svg', hero: 24, proof: 32, word: false, w: 332, h: 68},
  {name: 'Monk CI', src: '/geo/monkci.svg', hero: 26, proof: 34, word: true, w: 48, h: 48},
+ {name: 'BacklinkOS', src: '/geo/backlinkos.png', hero: 22, proof: 30, word: true, w: 84, h: 79},
 ] as const;
 
 type Client = (typeof clients)[number];
 
-/** Hero strip order: Cars24, Synup, Inventive AI, HubEngage, StarAgile, Monk CI. */
-const heroOrder = ['Cars24', 'Synup', 'Inventive AI', 'HubEngage', 'StarAgile', 'Monk CI'] as const;
+/** Hero strip order: Cars24, Synup, Inventive AI, HubEngage, StarAgile, Monk CI, BacklinkOS. */
+const heroOrder = ['Cars24', 'Synup', 'Inventive AI', 'HubEngage', 'StarAgile', 'Monk CI', 'BacklinkOS'] as const;
 const heroClients = heroOrder.map(n => clients.find(c => c.name === n)!);
 const synup = clients[0];
 const staragile = clients[3];
