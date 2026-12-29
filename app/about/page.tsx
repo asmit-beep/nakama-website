@@ -23,7 +23,7 @@ const partnership=[
 ] as const;
 
 /** Founder letter: one display sentence, then one or more body paragraphs. */
-const LETTER:{display:string;body:string[]}={display:"Snehil and I started Nakama Growth because we wanted to be the kind of team we'd want in our own corner.",body:["In Japanese, nakama means a companion, someone who shares the work and cares where it leads, and that's what we try to be for every brand we take on. Buyers now make up their minds in Reddit threads, YouTube comparisons and AI answers, and we genuinely enjoy helping good companies get found there. We keep our roster small on purpose, because we'd rather know your product, your people and your goals properly than spread ourselves thin. If we work together, you'll hear from us directly, and you'll be able to check every result yourself."]};
+const LETTER:{display:string;body:string[]}={display:"Snehil and I started Nakama Growth because we wanted to be the kind of team we'd want in our own corner.",body:["In Japanese, nakama means a companion, someone who shares the work and cares where it leads, and that's what we try to be for every brand we take on.","Buyers now make up their minds in Reddit threads, YouTube comparisons and AI answers, and we genuinely enjoy helping good companies get found there. We keep our roster small on purpose, because we'd rather know your product, your people and your goals properly than spread ourselves thin. If we work together, you'll hear from us directly, and you'll be able to check every result yourself."]};
 
 const TEAM=([
  ['yash-kumar','Leads the work on earning mentions on the sources AI tools read.'],
@@ -94,17 +94,19 @@ export default function About(){
    <section className="founder-band" id="founder-note" aria-labelledby="founder-note-label">
     <div className="ip-wrap">
      <div className="fb-grid">
-      <figure className="fb-portrait">
-       <img src="/about/team/yash-kumar.webp" srcSet="/about/team/yash-kumar.webp 1x, /about/team/yash-kumar-800.webp 2x" alt={FOUNDER.image.alt} width={400} height={400} loading="lazy" decoding="async"/>
-      </figure>
+      <div className="fb-rail">
+       <figure className="fb-portrait">
+        <img src="/about/team/yash-kumar.webp" srcSet="/about/team/yash-kumar.webp 1x, /about/team/yash-kumar-800.webp 2x" alt={FOUNDER.image.alt} width={400} height={400} loading="lazy" decoding="async"/>
+       </figure>
+       <div className="fb-sign">
+        <Link className="fb-sign-name" href={authorPath(FOUNDER.slug)}>{FOUNDER.name}</Link>
+        <span className="fb-sign-role">Co-founder and CEO, <br/>Nakama Growth</span>
+       </div>
+      </div>
       <div className="fb-letter">
        <h2 className="fb-eyebrow" id="founder-note-label"><i aria-hidden="true"/>A note from the founder</h2>
        <p className="fb-display">{LETTER.display}</p>
        {LETTER.body.map(t=><p className="fb-body" key={t}>{t}</p>)}
-       <div className="fb-sign">
-        <Link className="fb-sign-name" href={authorPath(FOUNDER.slug)}>{FOUNDER.name}</Link>
-        <span className="fb-sign-role">Co-founder and CEO, Nakama Growth</span>
-       </div>
       </div>
      </div>
     </div>
