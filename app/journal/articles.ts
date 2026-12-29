@@ -43,6 +43,7 @@ import {doesLinkedinHelpAiVisibilityArticle} from './does-linkedin-help-ai-visib
 import {doesDigitalPrHelpAiVisibilityArticle} from './does-digital-pr-help-ai-visibility';
 import {doesRedditHelpAiVisibilityArticle} from './does-reddit-help-ai-visibility';
 import {whiteLabelGeoPartnerGuideArticle} from './white-label-geo-partner-guide';
+import {whichPagesDoAiEnginesCiteArticle} from './which-pages-do-ai-engines-cite';
 export type Article={
  slug:string,category:string,title:string,description:string,readTime:string,motif:string,
  sections:{heading:string,paragraphs:string[]}[],
@@ -75,6 +76,7 @@ export type Article={
  coverImage?:{src:string,width:number,height:number,alt?:string},
 };
 export const articles:Article[]=[
+ whichPagesDoAiEnginesCiteArticle,
  whiteLabelGeoPartnerGuideArticle,
  doesRedditHelpAiVisibilityArticle,
  doesDigitalPrHelpAiVisibilityArticle,
