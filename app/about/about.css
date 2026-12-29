@@ -45,7 +45,10 @@ main.about-page .ab-go{display:inline-flex;align-items:center;gap:6px;margin-top
 /* The shared footer uses content-visibility:auto, which leaves it blank in full-page captures. */
 .site-frame.about-page>footer.site-footer{content-visibility:visible;contain:layout style paint}
 
-@media (max-width:1080px){main.about-page .ab-team-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:1080px){
+ main.about-page .ab-team-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ main.about-page .ab-links:empty{display:none}
+}
 @media (max-width:900px){main.about-page .ab-note .ip-split{gap:20px}}
 @media (max-width:620px){
  main.about-page .ab-letter{font-size:17px}

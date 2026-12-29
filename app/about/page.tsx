@@ -7,7 +7,7 @@ import {Shell,Reveal} from '../site';
 import {IpAtmos,IpHero,IpHead,IpSection,BookBtn,LinkBtn,IpCta,LogoRow} from '../inner/kit';
 import './about.css';
 
-export const metadata:Metadata=pageMeta('/about',{title:'About Nakama Growth: The AI Visibility Team | Nakama Growth',description:'Nakama means companion. Meet the team of writers, researchers and strategists that gets brands named in AI answers, and the rules we hold ourselves to.'});
+export const metadata:Metadata=pageMeta('/about',{title:'About Us: The AI Visibility Team | Nakama Growth',description:'Nakama means companion. Meet the team of writers, researchers and strategists that gets brands named in AI answers, and the rules we hold ourselves to.'});
 
 const principles=[
  ['01','Honest, always','No fake reviews, no hidden endorsements. A mention that can’t survive being traced back isn’t worth having.'],
