@@ -49,13 +49,13 @@ const clients = [
 
 /** Hero strip: same marks as the /services/geo hero strip, plus Cars24 and Monk CI. Order: Cars24, Synup, Inventive AI, HubEngage, StarAgile, Monk CI, BacklinkOS. The proof grid below keeps `clients`. */
 const heroClients = [
- {name: 'Cars24', src: '/geo/cars24.svg', hero: 24, word: false},
+ {name: 'Cars24', src: '/geo/cars24.svg', hero: 24, width: 117, word: false},
  {name: 'Synup', src: '/geo/synup.svg', hero: 22, word: false},
  {name: 'Inventive AI', src: '/geo/inventive.png', hero: 20, word: false},
  {name: 'HubEngage', src: '/geo/hubengage.png', hero: 22, word: true},
  {name: 'StarAgile', src: '/geo/staragile.png', hero: 27, word: false},
- {name: 'Monk CI', src: '/geo/monkci.svg', hero: 26, word: true},
- {name: 'BacklinkOS', src: '/geo/backlinkos.png', hero: 22, word: true},
+ {name: 'Monk CI', src: '/geo/monkci.svg', hero: 26, width: 26, word: true},
+ {name: 'BacklinkOS', src: '/geo/backlinkos.png', hero: 22, width: 23, word: true},
 ] as const;
 
 const faq = [
@@ -165,11 +165,11 @@ function BookLink({className, rail = false}: {className: string; rail?: boolean}
  );
 }
 
-function LogoMark({name, src, height, word, wordClass}: {name: string; src: string; height: number; word: boolean; wordClass: string}) {
+function LogoMark({name, src, height, width, word, wordClass}: {name: string; src: string; height: number; width?: number; word: boolean; wordClass: string}) {
  return (
   <>
    {/* eslint-disable-next-line @next/next/no-img-element -- pack marks are already trimmed to a fixed height */}
-   <img src={src} alt={name} style={{height}} />
+   <img src={src} alt={name} width={width} height={width ? height : undefined} style={{height}} />
    {word ? <span className={wordClass} aria-hidden="true">{name}</span> : null}
   </>
  );
@@ -221,7 +221,7 @@ export default function RedditServices() {
        <ul className="reddit-hero-logos">
         {heroClients.map(c => (
          <li key={c.name}>
-          <LogoMark name={c.name} src={c.src} height={c.hero} word={c.word} wordClass="reddit-word" />
+          <LogoMark name={c.name} src={c.src} height={c.hero} width={'width' in c ? c.width : undefined} word={c.word} wordClass="reddit-word" />
          </li>
         ))}
        </ul>
