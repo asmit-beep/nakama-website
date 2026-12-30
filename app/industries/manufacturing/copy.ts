@@ -7,14 +7,14 @@ export const BREADCRUMB = 'Manufacturing';
 /** Release date (IST). */
 export const GO_LIVE_DATE = '2026-12-31';
 export const MODIFIED_DATE = '2026-12-31';
-export const EYEBROW = 'Industries / Manufacturing';
+export const EYEBROW = 'Manufacturing';
 export const H1 = 'GEO Agency for Manufacturing Companies';
 export const LEAD = "Nakama Growth is a generative engine optimization (GEO) and answer engine optimization (AEO) agency for manufacturing companies in India and worldwide. We help MSMEs, OEM suppliers, industrial exporters, and B2B manufacturers make their capabilities, specifications, and certifications clear so buyers find and verify them in ChatGPT, Perplexity, Gemini, and Google AI search.";
 export const CTA_PRIMARY = 'Book a call';
 export const CTA_PRIMARY_HREF = '/pricing#quote';
 export const CTA_SECONDARY = 'AI visibility audit';
 export const CTA_SECONDARY_HREF = '/services/ai-visibility-audit';
-export const LOGOS_LABEL = 'Brands we have worked with outside manufacturing';
+export const LOGOS_LABEL = 'Trusted by brands';
 export const LOGOS = [
  {name: 'Cars24', src: '/clients/white/cars24.svg', w: 332, h: 68, word: true, lockup: true, alt: 'Cars24 logo'},
  {name: 'Synup', src: '/clients/white/synup.svg', w: 557, h: 151, word: true, alt: 'Synup logo'},

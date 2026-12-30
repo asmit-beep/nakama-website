@@ -17,8 +17,6 @@ main.au-page .au.mf .au-hero-in{max-width:1440px;margin:0 auto;grid-template-col
 main.au-page .au.mf .au-hero h1{font-size:80px;max-width:1120px;margin:20px 0 24px;line-height:1}
 main.au-page .au.mf .au-hero .au-lead{color:var(--cream);max-width:760px;margin-top:0}
 main.au-page .au.mf .au-hero .au-ctas{margin-top:32px}
-main.au-page .au.mf .au-crumb{color:var(--mute);margin-bottom:24px}
-main.au-page .au.mf .au-eyebrow{color:var(--cream)}
 
 /* rhythm */
 main.au-page .au.mf .mf-sec{padding:112px 120px 112px 160px;background:var(--band)}
@@ -207,7 +205,6 @@ main.au-page .au.mf .au-band .au-lead{max-width:620px}
 @media(max-width:700px){
  main.au-page .au.mf .mf-sec{padding:64px 20px}
  main.au-page .au.mf .au-hero-in{padding:112px 20px 56px}
- main.au-page .au.mf .au-hero .au-crumb{margin-bottom:20px}
  main.au-page .au.mf .au-hero h1{font-size:40px;line-height:1.05;margin:16px 0 20px}
  main.au-page .au.mf .au-hero .au-lead{font-size:17px;line-height:1.55}
  main.au-page .au.mf .au-hero .au-ctas{margin-top:28px;flex-direction:column;align-items:stretch}
@@ -493,7 +490,8 @@ main.au-page .au.mf{
 /* hero: compact single column, no glow */
 main.au-page .au.mf .au-hero{min-height:0;padding:120px 0 48px;background:var(--ink)}
 main.au-page .au.mf .au-hero-in{display:block;width:100%;max-width:1120px;margin:0 auto;padding:0 40px}
-main.au-page .au.mf .au-hero-top{display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px;margin-bottom:24px}
+main.au-page .au.mf .au-hero-top{display:block;margin-bottom:24px}
+main.au-page .au.mf .au-hero .au-crumb a[aria-current]{color:var(--cream)}
 main.au-page .au.mf .au-hero h1{font-size:clamp(44px,3.9vw,56px);line-height:1.06;letter-spacing:-.03em;max-width:24ch;margin:0 0 24px}
 main.au-page .au.mf .au-hero .au-lead{font-size:19px;line-height:1.58;color:var(--mute);max-width:62ch;margin:0 0 32px}
 main.au-page .au.mf .au-hero .au-ctas{margin-top:0}
