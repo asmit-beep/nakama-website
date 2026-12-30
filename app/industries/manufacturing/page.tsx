@@ -18,6 +18,7 @@ import {
  SVC_LEAD, T1_HEADS, T1_ROWS, T2_HEADS, T2_ROWS, T3_HEADS, T3_ROWS, T4_HEADS, T4_ROWS, TITLE,
 } from './copy';
 import {AutomotiveMotion} from '../automotive/motion';
+import {ChapterBar, type Chapter} from './ChapterBar';
 import '../automotive/automotive.css';
 import './manufacturing.css';
 
@@ -106,6 +107,16 @@ function Head({id, title, text, split = false, after}: {id: string; title: strin
  );
 }
 
+const CHAPTERS: Chapter[] = [
+ {id: 'ch-def', label: 'Generative engine optimization'},
+ {id: 'ch-buyers', label: 'B2B buyers'},
+ {id: 'ch-publish', label: 'Website for AI engines'},
+ {id: 'ch-rfq', label: 'Exporters and OEM suppliers'},
+ {id: 'ch-services', label: 'GEO and answer engine'},
+ {id: 'ch-90days', label: 'First 90 days'},
+ {id: 'ch-faq', label: 'FAQ'},
+];
+
 export default function ManufacturingIndustry() {
  preload('/fonts/manrope-700.woff2', {as: 'font', type: 'font/woff2', crossOrigin: 'anonymous'});
  preload('/fonts/manrope-600.woff2', {as: 'font', type: 'font/woff2', crossOrigin: 'anonymous'});
@@ -126,7 +137,7 @@ export default function ManufacturingIndustry() {
          <Link href={SLUG} aria-current="page">{BREADCRUMB}</Link>
         </p>
        </nav>
-       <p className="au-eyebrow"><i className="au-rec" aria-hidden="true" />{EYEBROW}</p>
+       <p className="au-eyebrow" aria-hidden="true"><i className="au-rec" aria-hidden="true" />{EYEBROW}</p>
       </div>
       <div className="au-hero-copy">
        <h1 id="h1">{H1}</h1>
@@ -156,18 +167,19 @@ export default function ManufacturingIndustry() {
      <div className="mf-in">
       <ol className="mf-path-list">
        <li><a className="mf-path-link" href="#buyers"><span className="mf-node" aria-hidden="true">01</span><span className="mf-path-title">B2B buyers use AI search</span></a></li>
-       <li><a className="mf-path-link" href="#directories"><span className="mf-node" aria-hidden="true">02</span><span className="mf-path-title">IndiaMART, TradeIndia, and Thomasnet</span></a></li>
-       <li className="is-ember"><a className="mf-path-link" href="#publish"><span className="mf-node" aria-hidden="true">03</span><span className="mf-path-title">Publish on its own website</span></a></li>
+       <li className="is-ember"><a className="mf-path-link" href="#publish"><span className="mf-node" aria-hidden="true">02</span><span className="mf-path-title">Publish on its own website</span></a></li>
+       <li><a className="mf-path-link" href="#directories"><span className="mf-node" aria-hidden="true">03</span><span className="mf-path-title">IndiaMART, TradeIndia, and Thomasnet</span></a></li>
        <li><a className="mf-path-link" href="#rfq"><span className="mf-node" aria-hidden="true">04</span><span className="mf-path-title">RFQ-style AI prompts</span></a></li>
       </ol>
      </div>
     </nav>
 
     <div className="mf-chapters">
+     <ChapterBar chapters={CHAPTERS} />
      <div className="mf-rail-track">
       <nav className="au-rail" aria-label="Page chapters">
        <i className="au-rail-bar" aria-hidden="true" />
-       <a className="on" href="#ch-def"><b /><span>Generative engine optimization</span></a>
+       <a className="on" href="#ch-def" aria-current="location"><b /><span>Generative engine optimization</span></a>
        <a href="#ch-buyers"><b /><span>B2B buyers</span></a>
        <a href="#ch-publish"><b /><span>Website for AI engines</span></a>
        <a href="#ch-rfq"><b /><span>Exporters and OEM suppliers</span></a>
@@ -178,6 +190,7 @@ export default function ManufacturingIndustry() {
      </div>
      <div className="mf-ch is-ink" id="ch-def">
     <section id="what-it-is" className="au-sec mf-sec" aria-labelledby="what-it-is-h">
+     <div className="mf-chapter-code" aria-hidden="true">01</div>
      <div className="au-split mf-side mf-defsplit">
       <div>
        <h2 id="what-it-is-h">{H2_DEF}</h2>
@@ -197,6 +210,7 @@ export default function ManufacturingIndustry() {
      </div>
      <div className="mf-ch is-card2" id="ch-buyers">
     <section id="buyers" className="au-sec mf-sec band1" aria-labelledby="buyers-h">
+     <div className="mf-chapter-code" aria-hidden="true">02</div>
      <div className="mf-buyerhead">
       <h2 id="buyers-h">{H2_BUYERS}</h2>
       <Lead text={BUYERS_LEAD} />
@@ -229,6 +243,7 @@ export default function ManufacturingIndustry() {
      </div>
      <div className="mf-ch is-ink" id="ch-publish">
     <section id="publish" className="au-sec mf-sec band2" aria-labelledby="publish-h">
+     <div className="mf-chapter-code" aria-hidden="true">03</div>
      <div className="mf-head mf-head-split au-split"><div><h2 id="publish-h">{H2_PUBLISH}</h2></div><div><Lead text={PUBLISH_LEAD} takeaway /></div></div>
      <ul className="au-plist mf-sentences mf-two" role="list">
       {sentences(PUBLISH_LEAD).slice(1).map((p, i) => <li key={p}><Num i={i} className="au-ix num" /><span className="au-pt">{p}</span></li>)}
@@ -260,6 +275,7 @@ export default function ManufacturingIndustry() {
      </div>
      <div className="mf-ch is-card2" id="ch-rfq">
     <section id="rfq" className="au-sec mf-sec band2" aria-labelledby="rfq-h">
+     <div className="mf-chapter-code" aria-hidden="true">04</div>
      <Head id="rfq-h" title={H2_RFQ} text={RFQ_LEAD} />
      <div className="mf-sub">
       <div className="mf-subhead">
@@ -292,6 +308,7 @@ export default function ManufacturingIndustry() {
      </div>
      <div className="mf-ch is-ink" id="ch-services">
     <section id="services" className="au-sec mf-sec band1" aria-labelledby="services-h">
+     <div className="mf-chapter-code" aria-hidden="true">05</div>
      <Head id="services-h" title={H2_SVC} text={SVC_LEAD} after={rest(SVC_LEAD, 1)} split />
      <div className="au-fits mf-services">
       {SERVICES.map(([h, href, p], i) => (
@@ -322,6 +339,7 @@ export default function ManufacturingIndustry() {
      </div>
      <div className="mf-ch is-card2" id="ch-90days">
     <section id="first-90-days" className="au-sec mf-sec band2" aria-labelledby="first-90-days-h">
+     <div className="mf-chapter-code" aria-hidden="true">06</div>
      <div className="au-split mf-side mf-roadside">
       <div>
        <h2 id="first-90-days-h">{H2_90}</h2>
@@ -380,6 +398,7 @@ export default function ManufacturingIndustry() {
      </div>
      <div className="mf-ch is-ink" id="ch-faq">
     <section id="faq" className="au-sec mf-sec" aria-labelledby="faq-h">
+     <div className="mf-chapter-code" aria-hidden="true">07</div>
      <div className="au-split mf-side">
       <div className="mf-sticky"><h2 className="au-faqh" id="faq-h">{H2_FAQ}</h2></div>
       <div className="au-faq">

@@ -945,3 +945,72 @@ main.au-page .au.mf :is(#what-it-is .mf-defcards > li,#what-it-is .mf-defcards .
  main.au-page .au.mf :is(#faq,#first-90-days) .au-split > div:first-child{position:static}
  main.au-page .au.mf #first-90-days > .au-split > div:first-child{position:static}
 }
+
+/* ===== UX review fixes ===== */
+/* Chapter openers */
+main.au-page .au.mf .mf-chapter-code{
+ display:block;width:100%;box-sizing:border-box;
+ border-top:1px solid rgba(243,241,237,.14);padding:16px 0 0;margin:0 0 16px;
+ font-family:var(--mono);font-size:12px;line-height:1;letter-spacing:.12em;
+ color:rgba(232,211,174,.8);
+}
+
+/* Rail and breadcrumb hit areas */
+main.au-page .au.mf .mf-rail-track .au-rail a{min-height:32px;padding-block:8px;box-sizing:border-box}
+main.au-page .au.mf .au-hero .au-crumb a{padding-block:12px;margin-block:-6px}
+
+/* Chapter bar at 1100px and below */
+main.au-page .au.mf .mf-chapter-bar{display:none}
+@media (max-width:1100px){
+ main.au-page .au.mf .mf-chapter-bar{
+  display:block;position:sticky;top:82px;height:44px;min-height:44px;z-index:45;
+  box-sizing:border-box;width:100%;
+  background:rgba(18,17,19,.98);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);
+  border-bottom:1px solid rgba(243,241,237,.12);
+  transform:translateY(0);
+ }
+ main.au-page .au.mf .mf-chapter-bar.is-hidden:not(:focus-within){
+  transform:translateY(calc(-100% - 82px));visibility:hidden;pointer-events:none;
+ }
+ main.au-page .au.mf .mf-chapter-bar-row{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  height:100%;box-sizing:border-box;padding:0 16px 0 24px;
+ }
+ main.au-page .au.mf .mf-chapter-current{
+  min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+  font-family:Manrope,system-ui,sans-serif;font-size:14px;font-weight:600;line-height:1.4;color:#f3f1ed;
+ }
+ main.au-page .au.mf .mf-chapter-toggle{
+  display:flex;align-items:center;justify-content:center;flex:0 0 44px;
+  width:44px;height:44px;padding:0;border:0;background:transparent;color:#f3f1ed;cursor:pointer;
+ }
+ main.au-page .au.mf .mf-chapter-list{
+  position:absolute;top:100%;left:0;right:0;margin:0;padding:0;list-style:none;
+  max-height:calc(100vh - 130px);overflow-y:auto;
+  background:rgba(18,17,19,.98);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);
+  border-bottom:1px solid rgba(243,241,237,.12);
+ }
+ main.au-page .au.mf .mf-chapter-list a{
+  display:flex;align-items:center;min-height:44px;box-sizing:border-box;padding:8px 16px;
+  font-family:Manrope,system-ui,sans-serif;font-size:14px;font-weight:500;color:#f3f1ed;text-decoration:none;
+ }
+ main.au-page .au.mf .mf-chapter-list a[aria-current="location"]{font-weight:600;background:rgba(243,241,237,.08)}
+ main.au-page .au.mf [id]{scroll-margin-top:168px}
+}
+@media (max-width:800px){
+ main.au-page .au.mf .mf-chapter-bar{top:70px}
+ main.au-page .au.mf .mf-chapter-bar.is-hidden:not(:focus-within){transform:translateY(calc(-100% - 70px))}
+}
+@media (max-width:900px){
+ main.au-page .au.mf .mf-chapter-bar-row{padding-left:16px}
+}
+@media (prefers-reduced-motion:no-preference){
+ main.au-page .au.mf .mf-chapter-bar{transition:transform .2s ease,visibility .2s}
+}
+@media (prefers-reduced-motion:reduce) and (max-width:1100px){
+ main.au-page .au.mf .mf-chapter-bar,
+ main.au-page .au.mf .mf-chapter-bar.is-hidden,
+ main.au-page .au.mf .mf-chapter-bar.is-hidden:not(:focus-within){
+  transform:none;visibility:visible;pointer-events:auto;transition:none;
+ }
+}
