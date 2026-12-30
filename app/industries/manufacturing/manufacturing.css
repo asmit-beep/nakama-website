@@ -995,8 +995,8 @@ main.au-page .au.mf .mf-chapter-bar{display:none}
   font-family:Manrope,system-ui,sans-serif;font-size:14px;font-weight:500;color:#f3f1ed;text-decoration:none;
  }
  main.au-page .au.mf .mf-chapter-list a[aria-current="location"]{font-weight:600;background:rgba(243,241,237,.08)}
- main.au-page .au.mf [id]{scroll-margin-top:168px}
 }
+main.au-page .au.mf [id]{scroll-margin-top:58px}
 @media (max-width:800px){
  main.au-page .au.mf .mf-chapter-bar{top:70px}
  main.au-page .au.mf .mf-chapter-bar.is-hidden:not(:focus-within){transform:translateY(calc(-100% - 70px))}
