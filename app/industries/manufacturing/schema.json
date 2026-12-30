@@ -29,7 +29,7 @@
   "@id": "https://www.nakama.in/industries/manufacturing#webpage",
   "url": "https://www.nakama.in/industries/manufacturing",
   "name": "GEO Agency for Manufacturing Companies | Nakama Growth",
-  "description": "Nakama Growth is a GEO and answer engine optimization agency for manufacturers in India and worldwide, helping suppliers get cited in AI search.",
+  "description": "Generative engine optimization for manufacturers in India and worldwide. Nakama Growth makes your specs, certifications and plant facts clear to AI search.",
   "inLanguage": "en",
   "isPartOf": {
    "@id": "https://www.nakama.in/#website"

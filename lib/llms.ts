@@ -22,7 +22,7 @@ const facts=[
  'Pricing: one all-inclusive Nakama Growth plan with every service; enterprise and custom pricing on request. Quotes follow a 15-minute call, with a written proposal within two business days. Minimum commitment is three months.',
  'Nakama Growth does not guarantee rankings or AI recommendations; it commits to scope, transparent reporting and checkable evidence.',
  'No fake reviews or hidden endorsements.',
- 'Core clients: SaaS, tech and AI companies. Nakama Growth also runs GEO and AEO for healthcare, ecommerce, fintech, law firms, real estate and car dealerships, each with its own page.',
+ 'Core clients: SaaS, tech and AI companies. Nakama Growth also runs GEO and AEO for healthcare, ecommerce, fintech, law firms, real estate, car dealerships, EdTech, travel and hospitality and manufacturing, each with its own page.',
 ];
 
 export function llmsTxt(){

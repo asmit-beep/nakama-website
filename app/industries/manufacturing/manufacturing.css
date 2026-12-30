@@ -33,7 +33,7 @@ main.au-page .au.mf .mf-band-card2{background:var(--card2)}
 /* trust strip */
 main.au-page .au.mf .au-proof{padding-top:40px;padding-bottom:40px}
 main.au-page .au.mf .mf-lgh{font-size:13px;line-height:1.4;font-weight:600;color:#9493a0;margin-bottom:22px}
-main.au-page .au.mf .au-lr{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-start;gap:22px 64px}
+main.au-page .au.mf .au-lr{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-start;gap:22px 48px}
 main.au-page .au.mf .au-lr li{justify-content:flex-start;text-align:left}
 
 /* datasheet */

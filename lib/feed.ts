@@ -38,7 +38,7 @@ export const corePages:{path:string;title:string;summary:string;priority:number;
  {path:'/services/youtube',title:'YouTube Marketing',summary:'Nakama Growth runs YouTube end to end for SaaS, tech and AI brands: script, shoot, edit, publish. Long-form, chaptered videos built to be easy to cite.',priority:.8,freq:'monthly',modified:registeredDate('/services/youtube')},
  ...(DPR_PREVIEW?[]:[{path:DPR_SLUG,title:'Digital PR services',summary:DPR_META,priority:.8,freq:'monthly' as const,modified:registeredDate(DPR_SLUG)}]),
  ...(AIA_PREVIEW?[]:[{path:AIA_SLUG,title:'AI Visibility Audit',summary:AIA_META,priority:.8,freq:'monthly' as const,modified:registeredDate(AIA_SLUG)}]),
- {path:'/industries',title:'Industries We Serve: GEO & AI Visibility by Sector | Nakama',summary:'Healthcare, ecommerce, real estate, fintech, law firms and automotive each have a live page.',priority:.8,freq:'monthly',modified:registeredDate('/industries')},
+ {path:'/industries',title:'Industries We Serve: GEO & AI Visibility by Sector | Nakama',summary:'Healthcare, ecommerce, real estate, fintech, law firms, automotive, EdTech, travel and hospitality and manufacturing each have a live page.',priority:.8,freq:'monthly',modified:registeredDate('/industries')},
  {path:'/industries/healthcare',title:HC_TITLE,summary:HC_META,priority:.8,freq:'monthly',modified:registeredDate('/industries/healthcare')},
  {path:'/industries/ecommerce',title:EC_TITLE,summary:EC_META,priority:.8,freq:'monthly',modified:registeredDate('/industries/ecommerce')},
  {path:'/industries/real-estate',title:RE_TITLE,summary:RE_META,priority:.8,freq:'monthly',modified:registeredDate('/industries/real-estate')},

@@ -2,8 +2,11 @@
 export const PREVIEW = false;
 export const SLUG = '/industries/manufacturing';
 export const TITLE = 'GEO Agency for Manufacturing Companies | Nakama Growth';
-export const META = 'Nakama Growth is a GEO and answer engine optimization agency for manufacturers in India and worldwide, helping suppliers get cited in AI search.';
+export const META = "Generative engine optimization for manufacturers in India and worldwide. Nakama Growth makes your specs, certifications and plant facts clear to AI search.";
 export const BREADCRUMB = 'Manufacturing';
+/** Release date (IST). */
+export const GO_LIVE_DATE = '2026-12-31';
+export const MODIFIED_DATE = '2026-12-31';
 export const EYEBROW = 'Industries / Manufacturing';
 export const H1 = 'GEO Agency for Manufacturing Companies';
 export const LEAD = "Nakama Growth is a generative engine optimization (GEO) and answer engine optimization (AEO) agency for manufacturing companies in India and worldwide. We help MSMEs, OEM suppliers, industrial exporters, and B2B manufacturers make their capabilities, specifications, and certifications clear so buyers find and verify them in ChatGPT, Perplexity, Gemini, and Google AI search.";
@@ -14,7 +17,12 @@ export const CTA_SECONDARY_HREF = '/services/ai-visibility-audit';
 export const LOGOS_LABEL = 'Brands we have worked with outside manufacturing';
 export const LOGOS = [
  {name: 'Cars24', src: '/clients/white/cars24.svg', w: 332, h: 68, word: true, lockup: true, alt: 'Cars24 logo'},
+ {name: 'Synup', src: '/clients/white/synup.svg', w: 557, h: 151, word: true, alt: 'Synup logo'},
+ {name: 'Inventive AI', src: '/clients/white/inventive.png', w: 158, h: 157, word: false, alt: 'Inventive AI logo'},
+ {name: 'HubEngage', src: '/clients/white/hubengage.png', w: 160, h: 160, word: false, alt: 'HubEngage logo'},
+ {name: 'StarAgile', src: '/clients/white/staragile.png', w: 250, h: 150, word: false, alt: 'StarAgile logo'},
  {name: 'Monk CI', src: '/geo/monkci.svg', w: 48, h: 48, word: false, alt: 'Monk CI logo'},
+ {name: 'BacklinkOS', src: '/clients/white/backlinkos.png', w: 84, h: 79, word: false, alt: 'BacklinkOS logo'},
 ] as const;
 
 export const H2_DEF = "What is generative engine optimization for manufacturing companies?";
@@ -56,9 +64,9 @@ export const T4_ROWS = [["\"ISO 9001 suppliers in Pune\"", "Active ISO 9001 cert
 export const OEM_AFTER = "When customer names or drawings are under a nondisclosure agreement, an OEM supplier can publish general process capabilities, public tolerance ranges, and industry experience, and keep customer-specific details in a private RFQ channel.";
 export const H2_CHANNELS = "Which third-party channels corroborate a manufacturing brand in AI search?";
 export const CHANNELS_LEAD = "Manufacturers can support their website with consistent information on YouTube, LinkedIn, B2B directories, trade media, and technical communities, which give AI engines and buyers other places to verify the company's capabilities:";
-export const CHANNELS = [["YouTube:", "Video and YouTube pages appear among Google AI Overview sources, and manufacturers can use YouTube videos to show capabilities that are hard to describe in text. Short factual videos of plant equipment, processes, QA labs, and product specs give buyers and engines visual proof. See our [YouTube marketing](/services/youtube) service."], ["LinkedIn:", "Keep your company profile aligned with website plant addresses, capabilities, certification milestones, and engineering leadership posts."], ["B2B directories and trade media:", "Align IndiaMART, TradeIndia, ExportersIndia, Thomasnet, Kompass, association lists, and trade press with current product lines. See our [digital PR](/services/digital-pr) service."], ["Technical communities:", "Engineers discuss vendor reliability and material trade-offs on Reddit, Quora, and the niche communities AI engines cite. See our [Reddit and community marketing](/services/reddit) service."]] as const;
+export const CHANNELS = [["YouTube:", "Manufacturers can use YouTube videos to show capabilities that are hard to describe in text. Short factual videos of plant equipment, processes, QA labs, and product specs give buyers and engines visual proof. See our [YouTube marketing](/services/youtube) service."], ["LinkedIn:", "Keep your company profile aligned with website plant addresses, capabilities, certification milestones, and engineering leadership posts."], ["B2B directories and trade media:", "Align IndiaMART, TradeIndia, ExportersIndia, Thomasnet, Kompass, association lists, and trade press with current product lines. See our [digital PR](/services/digital-pr) service."], ["Technical communities:", "Engineers discuss vendor reliability and material trade-offs on Reddit, Quora, and the niche communities AI engines cite. See our [Reddit and community marketing](/services/reddit) service."]] as const;
 export const H2_SVC = "How do GEO and answer engine optimization work together for manufacturers?";
-export const SVC_LEAD = "Nakama Growth combines generative engine optimization and answer engine optimization for manufacturers through four coordinated services:";
+export const SVC_LEAD = "GEO gets your manufacturing brand named in AI supplier answers by keeping facts consistent across the web, while answer engine optimization makes your own specification pages easy for engines to quote. Nakama Growth runs both together for manufacturers through four coordinated services:";
 export const SERVICES = [["Generative engine optimization (GEO)", "/services/geo", "Aligns entity facts across B2B marketplaces, directories, trade media, YouTube, and LinkedIn."], ["Answer engine optimization (AEO)", "/services/aeo", "Turns PDF-locked catalogs and generic copy into HTML specification pages, certification tables, and direct RFQ answers."], ["AI visibility audit", "/services/ai-visibility-audit", "Runs AEO and GEO audits for manufacturing brands in India and overseas across five AI engines."], ["Content marketing", "/services/content", "Builds application guides, material comparisons, and engineering FAQs reviewed with your technical team."]] as const;
 export const H2_PROMPTS = "Which manufacturing buyer prompts do we track, and how do we measure by country?";
 export const PROMPTS_LEAD = "Nakama Growth tracks manufacturing buyer prompts for each manufacturer's product families and export markets, covering process discovery, certification, export sourcing, and application comparison:";
