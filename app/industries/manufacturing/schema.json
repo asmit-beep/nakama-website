@@ -28,8 +28,8 @@
   "@type": "WebPage",
   "@id": "https://www.nakama.in/industries/manufacturing#webpage",
   "url": "https://www.nakama.in/industries/manufacturing",
-  "name": "GEO Agency for Manufacturing Companies | Nakama Growth",
-  "description": "Generative engine optimization for manufacturers in India and worldwide. Nakama Growth makes your specs, certifications and plant facts clear to AI search.",
+  "name": "Generative Engine Optimization for Manufacturing | Nakama Growth",
+  "description": "Generative engine optimization for manufacturing: Nakama Growth helps manufacturers in India and worldwide make specs and certifications clear to AI search.",
   "inLanguage": "en",
   "isPartOf": {
    "@id": "https://www.nakama.in/#website"
@@ -92,6 +92,7 @@
  {
   "@context": "https://schema.org",
   "@type": "FAQPage",
+  "@id": "https://www.nakama.in/industries/manufacturing#faq",
   "mainEntity": [
    {
     "@type": "Question",

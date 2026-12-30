@@ -1,8 +1,8 @@
 /** /industries/manufacturing copy. Source: copy/draft-v2.md, word for word. */
 export const PREVIEW = false;
 export const SLUG = '/industries/manufacturing';
-export const TITLE = 'GEO Agency for Manufacturing Companies | Nakama Growth';
-export const META = "Generative engine optimization for manufacturers in India and worldwide. Nakama Growth makes your specs, certifications and plant facts clear to AI search.";
+export const TITLE = 'Generative Engine Optimization for Manufacturing | Nakama Growth';
+export const META = "Generative engine optimization for manufacturing: Nakama Growth helps manufacturers in India and worldwide make specs and certifications clear to AI search.";
 export const BREADCRUMB = 'Manufacturing';
 /** Release date (IST). */
 export const GO_LIVE_DATE = '2026-12-31';
@@ -89,4 +89,4 @@ export const FAQ = [{"q": "What is the difference between GEO, answer engine opt
 export const H2_NEXT = "How can you see what AI answers say about your manufacturing brand?";
 export const NEXT_LEAD = "Start with a five-engine baseline for your priority product families and target countries. We show who gets cited today, where your website and directories disagree, and what to fix first.";
 export const RELATED_LABEL = 'Related Industries and Reading';
-export const RELATED = [{"label": "All industries", "href": "/industries"}, {"label": "GEO for automotive dealerships", "href": "/industries/automotive"}, {"label": "GEO for ecommerce brands", "href": "/industries/ecommerce"}, {"label": "GEO for healthcare brands", "href": "/industries/healthcare"}, {"label": "GEO and AEO pricing guide", "href": "/journal/geo-aeo-pricing"}, {"label": "How to hire an AEO agency", "href": "/journal/how-to-hire-an-aeo-agency"}, {"label": "Which pages do AI engines cite", "href": "/journal/which-pages-do-ai-engines-cite"}] as const;
+export const RELATED = [{"label": "All industries", "href": "/industries"}, {"label": "GEO for automotive dealerships", "href": "/industries/automotive"}, {"label": "GEO for ecommerce brands", "href": "/industries/ecommerce"}, {"label": "GEO for healthcare brands", "href": "/industries/healthcare"}] as const;

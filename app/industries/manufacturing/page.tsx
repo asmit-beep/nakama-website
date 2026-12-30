@@ -112,7 +112,7 @@ const CHAPTERS: Chapter[] = [
  {id: 'ch-buyers', label: 'B2B buyers'},
  {id: 'ch-publish', label: 'Website for AI engines'},
  {id: 'ch-rfq', label: 'Exporters and OEM suppliers'},
- {id: 'ch-services', label: 'GEO and answer engine'},
+ {id: 'ch-services', label: 'GEO and AEO'},
  {id: 'ch-90days', label: 'First 90 days'},
  {id: 'ch-faq', label: 'FAQ'},
 ];
@@ -183,7 +183,7 @@ export default function ManufacturingIndustry() {
        <a href="#ch-buyers"><b /><span>B2B buyers</span></a>
        <a href="#ch-publish"><b /><span>Website for AI engines</span></a>
        <a href="#ch-rfq"><b /><span>Exporters and OEM suppliers</span></a>
-       <a href="#ch-services"><b /><span>GEO and answer engine</span></a>
+       <a href="#ch-services"><b /><span>GEO and AEO</span></a>
        <a href="#ch-90days"><b /><span>First 90 days</span></a>
        <a href="#ch-faq"><b /><span>FAQ</span></a>
       </nav>
@@ -194,8 +194,7 @@ export default function ManufacturingIndustry() {
      <div className="au-split mf-side mf-defsplit">
       <div>
        <h2 id="what-it-is-h">{H2_DEF}</h2>
-       <Lead text={DEF[0]} />
-       <p className="mf-text">{rest(DEF[0], 1)}</p>
+       <p className="mf-lead mf-long"><Rich text={DEF[0]} /></p>
       </div>
       <div className="au-ws mf-aeo">
        <p className="mf-mid">{sentences(DEF[1])[0]}</p>
@@ -244,10 +243,7 @@ export default function ManufacturingIndustry() {
      <div className="mf-ch is-ink" id="ch-publish">
     <section id="publish" className="au-sec mf-sec band2" aria-labelledby="publish-h">
      <div className="mf-chapter-code" aria-hidden="true">03</div>
-     <div className="mf-head mf-head-split au-split"><div><h2 id="publish-h">{H2_PUBLISH}</h2></div><div><Lead text={PUBLISH_LEAD} takeaway /></div></div>
-     <ul className="au-plist mf-sentences mf-two" role="list">
-      {sentences(PUBLISH_LEAD).slice(1).map((p, i) => <li key={p}><Num i={i} className="au-ix num" /><span className="au-pt">{p}</span></li>)}
-     </ul>
+     <div className="mf-head mf-head-split au-split"><div><h2 id="publish-h">{H2_PUBLISH}</h2></div><div><p className="mf-lead mf-long mf-takeaway"><Rich text={PUBLISH_LEAD} /></p></div></div>
      <IndustryTable headers={T2_HEADS} rows={T2_ROWS} widths={['24%', '44%', '32%']} layout="stack" labelledBy="publish-h" repeatedHeaders codesInFirstColumn className="mf-frame mf-t2 lines" />
      <div className="au-ws mf-callout"><p>{PUBLISH_AFTER}</p></div>
     </section>
@@ -403,7 +399,7 @@ export default function ManufacturingIndustry() {
       <div className="mf-sticky"><h2 className="au-faqh" id="faq-h">{H2_FAQ}</h2></div>
       <div className="au-faq">
        {FAQ.map((item, i) => (
-        <details key={item.q} open={i === 0 ? true : undefined}>
+        <details key={item.q} id={`faq-${i + 1}`} open={i === 0 ? true : undefined}>
          <summary><h3>{item.q}</h3></summary>
          <p><Rich text={item.a} /></p>
         </details>
@@ -427,7 +423,7 @@ export default function ManufacturingIndustry() {
     <div className="au-relw mf-relw">
      <nav className="au-rel" aria-label="Related industries and reading">
       <span className="au-rel-l">{RELATED_LABEL}</span>
-      {[RELATED.slice(0, 4), RELATED.slice(4)].map((group, g) => (
+      {[RELATED.slice(0, 4), RELATED.slice(4)].filter(group => group.length > 0).map((group, g) => (
        <ul className={g === 0 ? 'mf-relgroup mf-rel0' : 'mf-relgroup mf-rel1'} key={g}>
         {group.map(link => (
          <li key={link.href}><Link href={link.href}>{link.label}<span aria-hidden="true">→</span></Link></li>

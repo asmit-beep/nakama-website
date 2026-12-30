@@ -24,14 +24,29 @@ export function ChapterBar({chapters}: {chapters: Chapter[]}) {
   rail.forEach(link => observer.observe(link, {attributes: true, attributeFilter: ['class']}));
   syncRail();
 
+  const mobile = window.matchMedia('(max-width: 1100px)');
+  const targets = chapters.map(chapter => document.getElementById(chapter.id));
+  let offsets: number[] = [];
+  const narrow = window.matchMedia('(max-width: 800px)');
+  let barTop = narrow.matches ? 70 : 82;
+  let frame = 0;
   let last = window.scrollY;
-  const update = () => {
-   const y = window.scrollY;
-   let index = 0;
+  const cacheMargins = () => {
+   barTop = narrow.matches ? 70 : 82;
    const padding = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
-   chapters.forEach((chapter, i) => {
-    const el = document.getElementById(chapter.id);
-    if (el && el.getBoundingClientRect().top <= padding + (parseFloat(getComputedStyle(el).scrollMarginTop) || 0) + 2) index = i;
+   offsets = targets.map(el => padding + (el ? parseFloat(getComputedStyle(el).scrollMarginTop) || 0 : 0) + 2);
+  };
+  const update = () => {
+   frame = 0;
+   if (!mobile.matches) return;
+   const y = window.scrollY;
+   const container = nav.current?.parentElement;
+   if (nav.current && container) {
+    nav.current.toggleAttribute('data-stuck', container.getBoundingClientRect().top <= barTop + 1);
+   }
+   let index = 0;
+   targets.forEach((el, i) => {
+    if (el && el.getBoundingClientRect().top <= offsets[i]) index = i;
    });
    setActive(index);
    if (reduce.matches || opened.current || y <= 0) {
@@ -42,23 +57,46 @@ export function ChapterBar({chapters}: {chapters: Chapter[]}) {
     last = y;
    }
   };
+  const schedule = () => {
+   if (!mobile.matches || frame) return;
+   frame = window.requestAnimationFrame(update);
+  };
+  const onResize = () => {
+   if (!mobile.matches) return;
+   cacheMargins();
+   schedule();
+  };
+  const detach = () => {
+   window.removeEventListener('scroll', schedule);
+   window.removeEventListener('resize', onResize);
+   reduce.removeEventListener('change', schedule);
+   if (frame) window.cancelAnimationFrame(frame);
+   frame = 0;
+  };
+  const configure = () => {
+   detach();
+   if (!mobile.matches) return;
+   last = window.scrollY;
+   cacheMargins();
+   window.addEventListener('scroll', schedule, {passive: true});
+   window.addEventListener('resize', onResize);
+   reduce.addEventListener('change', schedule);
+   schedule();
+  };
   const onKey = (event: KeyboardEvent) => {
    if (event.key === 'Escape' && opened.current) {
     setOpen(false);
     toggle.current?.focus({preventScroll: true});
    }
   };
-  update();
-  window.addEventListener('scroll', update, {passive: true});
-  window.addEventListener('resize', update);
+  configure();
+  mobile.addEventListener('change', configure);
   document.addEventListener('keydown', onKey);
-  reduce.addEventListener('change', update);
   return () => {
    observer.disconnect();
-   window.removeEventListener('scroll', update);
-   window.removeEventListener('resize', update);
+   detach();
+   mobile.removeEventListener('change', configure);
    document.removeEventListener('keydown', onKey);
-   reduce.removeEventListener('change', update);
   };
  }, [chapters]);
 
@@ -80,6 +118,15 @@ export function ChapterBar({chapters}: {chapters: Chapter[]}) {
      </svg>
     </button>
    </div>
+   <noscript>
+    <style>{`@media (max-width:1100px){
+main.au-page .au.mf .mf-chapter-bar{height:auto;position:static}
+main.au-page .au.mf .mf-chapter-bar-row{height:44px}
+main.au-page .au.mf .mf-chapter-toggle{display:none}
+@layer base{main.au-page .au.mf .mf-chapter-list[hidden]{display:block!important}}
+main.au-page .au.mf .mf-chapter-list[hidden]{position:static;max-height:none;overflow:visible}
+}`}</style>
+   </noscript>
    <ul id="mf-chapter-list" className="mf-chapter-list" hidden={!open}>
     {chapters.map((chapter, i) => (
      <li key={chapter.id}>
