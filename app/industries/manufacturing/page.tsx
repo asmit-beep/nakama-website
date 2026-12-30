@@ -8,7 +8,7 @@ import {IndustryTable} from '../_shared/IndustryTable';
 import schema from './schema.json';
 import {
  BREADCRUMB, BUYERS_AFTER, BUYERS_LEAD, BUYERS_STEPS, CHANNELS, CHANNELS_LEAD, CHOOSE, CHOOSE_AFTER,
- CHOOSE_LEAD, CTA_PRIMARY, CTA_PRIMARY_HREF, CTA_SECONDARY, CTA_SECONDARY_HREF, DEF, DIRS_LEAD,
+ CHOOSE_LEAD, CTA_PRIMARY, CTA_PRIMARY_HREF, DEF, DIRS_LEAD,
  DIRS_NOTE, DIRS_NOTE_LABEL, EXPORT_ITEMS, EXPORT_LEAD, EYEBROW, FAQ, FIT_NO, FIT_NO_H, FIT_YES,
  FIT_YES_H, GOOGLE_CHECKS, GOOGLE_LEAD, GO_LIVE_DATE, H1, H2_90, H2_BUYERS, H2_CHANNELS, H2_CHOOSE, H2_DEF,
  H2_DIRS, H2_FAQ, H2_GOOGLE, H2_NEXT, H2_PROMPTS, H2_PUBLISH, H2_RFQ, H2_SEGMENTS, H2_SVC,
@@ -72,14 +72,36 @@ function Rich({text}: {text: string}) {
  if (last < text.length) out.push(text.slice(last));
  return <>{out}</>;
 }
+const num = (i: number) => String(i + 1).padStart(2, '0');
 
-function LabeledList({items, className}: {items: readonly (readonly [string, string])[]; className: string}) {
+function sentences(text: string): string[] {
+ return text.split(/(?<=[.!?])\s+(?=[A-Z"[(])/);
+}
+
+function rest(text: string, from: number) {
+ return sentences(text).slice(from).join(' ');
+}
+
+function Lead({text}: {text: string}) {
+ const first = sentences(text)[0];
+ const plain = first.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/[*]/g, '');
+ const long = plain.trim().split(/\s+/).length > 34;
+ return <p className={long ? 'mf-lead mf-long' : 'mf-lead'}><Rich text={first} /></p>;
+}
+
+function Num({i, className = 'num'}: {i: number; className?: string}) {
+ return <span className={className} aria-hidden="true">{num(i)}</span>;
+}
+
+function Head({id, title, text, split = false, after}: {id: string; title: string; text: string; split?: boolean; after?: string}) {
  return (
-  <ul className={className} role="list">
-   {items.map(([label, text]) => (
-    <li key={label}><b>{label}</b> <Rich text={text} /></li>
-   ))}
-  </ul>
+  <div className={split ? 'mf-head mf-head-split au-split' : 'mf-head au-sh'}>
+   <div><h2 id={id}>{title}</h2></div>
+   <div>
+    <Lead text={text} />
+    {after ? <p className="mf-text"><Rich text={after} /></p> : null}
+   </div>
+  </div>
  );
 }
 
@@ -117,7 +139,7 @@ export default function ManufacturingIndustry() {
     </section>
 
     <section className="au-sec au-proof" id="proof" aria-labelledby="proof-l">
-     <p className="mf-lgh" id="proof-l">{LOGOS_LABEL}</p>
+     <p className="au-lgh" id="proof-l">{LOGOS_LABEL}</p>
      <ul className="au-lr" aria-labelledby="proof-l">
       {LOGOS.map(logo => (
        <li key={logo.name} className={[logo.word ? 'is-word' : '', 'lockup' in logo && logo.lockup ? 'is-lockup' : ''].filter(Boolean).join(' ') || undefined}>
@@ -129,136 +151,185 @@ export default function ManufacturingIndustry() {
      </ul>
     </section>
 
-    <section className="au-sec mf-readsec" id="what-it-is" aria-labelledby="def-h">
-     <h2 id="def-h">{H2_DEF}</h2>
-     {DEF.map((p, i) => <p className={i === 0 ? 'mf-read mf-read-first' : 'mf-read'} key={p}>{p}</p>)}
+    <section id="what-it-is" className="au-sec mf-sec" aria-labelledby="what-it-is-h">
+     <div className="au-split mf-side mf-defsplit">
+      <div>
+       <h2 id="what-it-is-h">{H2_DEF}</h2>
+       <Lead text={DEF[0]} />
+       <p className="mf-text">{rest(DEF[0], 1)}</p>
+      </div>
+      <div className="au-ws mf-aeo">
+       <p className="mf-mid">{sentences(DEF[1])[0]}</p>
+       <p className="mf-text">{rest(DEF[1], 1)}</p>
+      </div>
+     </div>
+     <ul className="mf-grid2 mf-defcards" role="list">
+      {DEF.slice(2).flatMap(p => sentences(p)).map(p => <li className="au-seg" key={p}><p>{p}</p></li>)}
+     </ul>
     </section>
 
-    <section className="au-sec mf-readsec" id="buyers" aria-labelledby="buyers-h">
-     <h2 id="buyers-h">{H2_BUYERS}</h2>
-     <p className="mf-read mf-read-first">{BUYERS_LEAD}</p>
-     <div className="mf-buyers-grid">
-      <figure className="mf-spec">
-       <figcaption className="mf-spec-h"><i className="mf-dot" aria-hidden="true" />{SPEC_LABEL}</figcaption>
+    <section id="buyers" className="au-sec mf-sec band1" aria-labelledby="buyers-h">
+     <div className="mf-buyerhead">
+      <h2 id="buyers-h">{H2_BUYERS}</h2>
+      <Lead text={BUYERS_LEAD} />
+      <figure className="au-ws mf-spec">
+       <figcaption className="au-tag">{SPEC_LABEL}</figcaption>
        <p className="mf-spec-q">{SPEC_PROMPT}</p>
-       <dl>
+       <dl className="au-ws-rows">
         {SPEC_ROWS.map(([label, value]) => (
          <div key={label}><dt>{label}</dt><dd>{value}</dd></div>
         ))}
        </dl>
       </figure>
-      <ol className="au-start" role="list">
-       {BUYERS_STEPS.map(([label, text], i) => (
-        <li key={label}><span>{i + 1}</span><div><b>{label}</b><p>{text}</p></div></li>
-       ))}
-      </ol>
      </div>
-     <p className="mf-read mf-after">{BUYERS_AFTER}</p>
+     <ol className="au-lrds mf-buyer" role="list">
+      {BUYERS_STEPS.map(([label, text], i) => (
+       <li key={label}><Num i={i} className="au-n num" /><div><h3>{label}</h3><p>{text}</p></div></li>
+      ))}
+     </ol>
+     <div className="au-ws mf-callout mf-ba">
+      <p className="mf-cream">{sentences(BUYERS_AFTER)[0]}</p>
+      <p>{rest(BUYERS_AFTER, 1)}</p>
+     </div>
     </section>
 
-    <section className="au-sec mf-band-card" id="segments" aria-labelledby="seg-h">
-     <h2 id="seg-h">{H2_SEGMENTS}</h2>
-     <p className="mf-read mf-read-first">{SEGMENTS_LEAD}</p>
-     <IndustryTable headers={T1_HEADS} rows={T1_ROWS} widths={['20%', '26%', '30%', '24%']} layout="stack" />
+    <section id="segments" className="au-sec mf-sec" aria-labelledby="segments-h">
+     <Head id="segments-h" title={H2_SEGMENTS} text={SEGMENTS_LEAD} />
+     <IndustryTable headers={T1_HEADS} rows={T1_ROWS} widths={['20%', '26%', '30%', '24%']} layout="cards" labelledBy="segments-h" className="mf-frame mf-t1" />
     </section>
 
-    <section className="au-sec" id="publish" aria-labelledby="pub-h">
-     <h2 id="pub-h">{H2_PUBLISH}</h2>
-     <p className="mf-read mf-read-first">{PUBLISH_LEAD}</p>
-     <IndustryTable headers={T2_HEADS} rows={T2_ROWS} widths={['26%', '41%', '33%']} layout="stack" codesInFirstColumn />
-     <p className="mf-read mf-after">{PUBLISH_AFTER}</p>
+    <section id="publish" className="au-sec mf-sec band2" aria-labelledby="publish-h">
+     <Head id="publish-h" title={H2_PUBLISH} text={PUBLISH_LEAD} split />
+     <ul className="au-plist mf-sentences mf-two" role="list">
+      {sentences(PUBLISH_LEAD).slice(1).map((p, i) => <li key={p}><Num i={i} className="au-ix num" /><span className="au-pt">{p}</span></li>)}
+     </ul>
+     <IndustryTable headers={T2_HEADS} rows={T2_ROWS} widths={['26%', '41%', '33%']} layout="stack" labelledBy="publish-h" repeatedHeaders codesInFirstColumn className="mf-frame mf-t2 lines" />
+     <div className="au-ws mf-callout"><p>{PUBLISH_AFTER}</p></div>
     </section>
 
-    <section className="au-sec mf-band-card2" id="directories" aria-labelledby="dir-h">
-     <h2 id="dir-h">{H2_DIRS}</h2>
-     <p className="mf-read mf-read-first">{DIRS_LEAD}</p>
-     <IndustryTable headers={T3_HEADS} rows={T3_ROWS} widths={['18%', '37%', '45%']} layout="stack" sentenceHeaders />
-     <p className="mf-note"><b>{DIRS_NOTE_LABEL}</b> {DIRS_NOTE}</p>
+    <section id="directories" className="au-sec mf-sec" aria-labelledby="directories-h">
+     <Head id="directories-h" title={H2_DIRS} text={DIRS_LEAD} />
+     <ul className="au-plist mf-sentences mf-three" role="list">
+      {sentences(DIRS_LEAD).slice(1).map((p, i) => <li key={p}><Num i={i} className="au-ix num" /><span className="au-pt">{p}</span></li>)}
+     </ul>
+     <IndustryTable headers={T3_HEADS} rows={T3_ROWS} widths={['18%', '37%', '45%']} layout="stack" labelledBy="directories-h" repeatedHeaders sentenceHeaders className="mf-frame mf-t3 compare" />
+     <div className="au-ws mf-callout mf-msme">
+      <p><b className="au-tag mf-call-label">{DIRS_NOTE_LABEL}</b> <span>{DIRS_NOTE}</span></p>
+     </div>
     </section>
 
-    <section className="au-sec mf-readsec" id="google" aria-labelledby="g-h">
-     <h2 id="g-h">{H2_GOOGLE}</h2>
-     <p className="mf-read mf-read-first"><Rich text={GOOGLE_LEAD} /></p>
-     <ul className="au-dash mf-dash mf-checks" role="list">
-      {GOOGLE_CHECKS.map(([label, text]) => (
-       <li key={label}><b>{label}</b> <Rich text={text} /></li>
+    <section id="google" className="au-sec mf-sec band1" aria-labelledby="google-h">
+     <Head id="google-h" title={H2_GOOGLE} text={GOOGLE_LEAD} after={rest(GOOGLE_LEAD, 1)} split />
+     <ol className="au-start mf-numbered mf-check" role="list">
+      {GOOGLE_CHECKS.map(([label, text], i) => (
+       <li key={label}><Num i={i} /><div><b>{label}</b><p><Rich text={text} /></p></div></li>
+      ))}
+     </ol>
+    </section>
+
+    <section id="rfq" className="au-sec mf-sec band2" aria-labelledby="rfq-h">
+     <Head id="rfq-h" title={H2_RFQ} text={RFQ_LEAD} />
+     <div className="mf-sub">
+      <div className="mf-subhead">
+       <h3>{H3_EXPORT}</h3>
+       <p className="mf-text">{EXPORT_LEAD}</p>
+      </div>
+      <ul className="mf-grid5" role="list">
+       {EXPORT_ITEMS.map(([label, text], i) => (
+        <li className="au-seg" key={label}><Num i={i} className="au-tag num" /><h4>{label}</h4><p>{text}</p></li>
+       ))}
+      </ul>
+     </div>
+     <div className="mf-sub">
+      <h3 id="oem-h">{H3_OEM}</h3>
+      <div className="au-ws mf-quote"><p><Rich text={OEM_LEAD} /></p></div>
+      <IndustryTable headers={T4_HEADS} rows={T4_ROWS} widths={['40%', '60%']} layout="pair" labelledBy="oem-h" className="mf-frame mf-t4 lines rfq" />
+      <p className="au-note mf-after">{OEM_AFTER}</p>
+     </div>
+    </section>
+
+    <section id="channels" className="au-sec mf-sec" aria-labelledby="channels-h">
+     <Head id="channels-h" title={H2_CHANNELS} text={CHANNELS_LEAD} split />
+     <ul className="mf-grid2" role="list">
+      {CHANNELS.map(([label, text], i) => (
+       <li className="au-seg" key={label}><Num i={i} /><h3>{label}</h3><p><Rich text={text} /></p></li>
       ))}
      </ul>
     </section>
 
-    <section className="au-sec mf-band-card mf-readsec" id="rfq" aria-labelledby="rfq-h">
-     <h2 id="rfq-h">{H2_RFQ}</h2>
-     <p className="mf-read mf-read-first">{RFQ_LEAD}</p>
-     <h3>{H3_EXPORT}</h3>
-     <p className="mf-read">{EXPORT_LEAD}</p>
-     <LabeledList items={EXPORT_ITEMS} className="au-dash mf-dash" />
-     <h3>{H3_OEM}</h3>
-     <p className="mf-read"><Rich text={OEM_LEAD} /></p>
-     <IndustryTable headers={T4_HEADS} rows={T4_ROWS} widths={['40%', '60%']} layout="pair" />
-     <p className="mf-read mf-after">{OEM_AFTER}</p>
-    </section>
-
-    <section className="au-sec mf-readsec" id="channels" aria-labelledby="ch-h">
-     <h2 id="ch-h">{H2_CHANNELS}</h2>
-     <p className="mf-read mf-read-first">{CHANNELS_LEAD}</p>
-     <LabeledList items={CHANNELS} className="au-dash mf-dash" />
-    </section>
-
-    <section className="au-sec" id="services" aria-labelledby="svc-h">
-     <h2 id="svc-h">{H2_SVC}</h2>
-     <p className="mf-read mf-read-first">{SVC_LEAD}</p>
-     <div className="au-fits mf-fits">
-      {SERVICES.map(([h, href, p]) => (
+    <section id="services" className="au-sec mf-sec band1" aria-labelledby="services-h">
+     <Head id="services-h" title={H2_SVC} text={SVC_LEAD} after={rest(SVC_LEAD, 1)} split />
+     <div className="au-fits mf-services">
+      {SERVICES.map(([h, href, p], i) => (
        <Link className="au-fit" href={href} key={href}>
-        <b>{h}</b>
+        <Num i={i} />
+        <b><span>{h}:</span></b>
         <p>{p}</p>
-        <span aria-hidden="true">→</span>
+        <span className="arrow" aria-hidden="true">→</span>
        </Link>
       ))}
      </div>
+     <p className="au-map-cta"><Link href={CTA_PRIMARY_HREF}>{CTA_PRIMARY}</Link></p>
     </section>
 
-    <section className="au-sec" id="prompts" aria-labelledby="pr-h">
-     <h2 id="pr-h">{H2_PROMPTS}</h2>
-     <p className="mf-read mf-read-first">{PROMPTS_LEAD}</p>
-     <ol className="au-plist mf-plist" role="list">
+    <section id="prompts" className="au-sec mf-sec" aria-labelledby="prompts-h">
+     <Head id="prompts-h" title={H2_PROMPTS} text={PROMPTS_LEAD} split />
+     <ol className="au-plist mf-prompts" role="list">
       {PROMPTS.map(([label, text], i) => (
-       <li key={label}><span className="au-ix">{i + 1}</span><span className="au-pt"><b>{label}</b> <Rich text={text} /></span></li>
+       <li key={label}>
+        <Num i={i} className="au-ix num" />
+        <div><b className="mf-plabel">{label}</b><span className="au-pt"><Rich text={text} /></span></div>
+       </li>
       ))}
      </ol>
-     <p className="mf-read mf-after"><Rich text={PROMPTS_AFTER} /></p>
+     <div className="au-ws mf-callout"><p><Rich text={PROMPTS_AFTER} /></p></div>
     </section>
 
-    <section className="au-sec mf-band-card" id="first-90-days" aria-labelledby="d90-h">
-     <h2 id="d90-h">{H2_90}</h2>
-     <p className="mf-read mf-read-first">{LEAD_90}</p>
-     <ol className="mf-roadmap" role="list">
-      {PHASES.map(phase => {
-       const cut = phase.title.indexOf(': ');
-       const when = cut >= 0 ? phase.title.slice(0, cut + 1) : phase.title;
-       const name = cut >= 0 ? phase.title.slice(cut + 2) : '';
-       return (
-        <li key={phase.title}>
-         <h3><span className="mf-phase">{when} </span><span>{name}</span></h3>
-         <ul role="list">
-          {phase.items.map(item => <li key={item}><Rich text={item} /></li>)}
-         </ul>
-        </li>
-       );
-      })}
-     </ol>
+    <section id="first-90-days" className="au-sec mf-sec band2" aria-labelledby="first-90-days-h">
+     <div className="au-split mf-side mf-roadside">
+      <div>
+       <h2 id="first-90-days-h">{H2_90}</h2>
+       <Lead text={LEAD_90} />
+       <p className="au-big" aria-hidden="true">90 days</p>
+      </div>
+      <ol className="au-cad mf-cad" role="list">
+       {PHASES.map(phase => {
+        const cut = phase.title.indexOf(': ');
+        const when = cut >= 0 ? phase.title.slice(0, cut + 1) : phase.title;
+        const name = cut >= 0 ? phase.title.slice(cut + 2) : '';
+        return (
+         <li key={phase.title}>
+          <h3><small className="au-big">{when}</small>{' '}<b>{name}</b></h3>
+          <ul role="list">
+           {phase.items.map(item => <li key={item}><Rich text={item} /></li>)}
+          </ul>
+         </li>
+        );
+       })}
+      </ol>
+     </div>
     </section>
 
-    <section className="au-sec mf-readsec" id="choose" aria-labelledby="choose-h">
-     <h2 id="choose-h">{H2_CHOOSE}</h2>
-     <p className="mf-read mf-read-first">{CHOOSE_LEAD}</p>
-     <LabeledList items={CHOOSE} className="au-dash mf-dash" />
-     <p className="mf-read mf-after"><Rich text={CHOOSE_AFTER} /></p>
+    <section id="choose" className="au-sec mf-sec" aria-labelledby="choose-h">
+     <div className="au-split mf-side">
+      <div className="mf-sticky">
+       <h2 id="choose-h">{H2_CHOOSE}</h2>
+       <Lead text={CHOOSE_LEAD} />
+      </div>
+      <div>
+       <ul className="au-start mf-numbered mf-eval" role="list">
+        {CHOOSE.map(([label, text], i) => (
+         <li key={label}><Num i={i} /><div><b>{label}</b><p>{text}</p></div></li>
+        ))}
+       </ul>
+       <p className="mf-after au-note"><Rich text={CHOOSE_AFTER} /></p>
+      </div>
+     </div>
     </section>
 
-    <section className="au-sec mf-band-card2" id="fit" aria-labelledby="fit-h">
-     <h2 id="fit-h">{H3_FIT}</h2>
-     <div className="au-fls mf-fls">
+    <section id="fit" className="au-sec mf-sec band1" aria-labelledby="fit-h">
+     <h2 className="mf-fit-h" id="fit-h">{H3_FIT}</h2>
+     <div className="au-fls mf-fit">
       <div className="au-fl au-fl-yes">
        <h3 id="fit-yes">{FIT_YES_H}</h3>
        <ul aria-labelledby="fit-yes" role="list">{FIT_YES.map(item => <li key={item}>{item}</li>)}</ul>
@@ -270,36 +341,40 @@ export default function ManufacturingIndustry() {
      </div>
     </section>
 
-    <section className="au-sec" id="faq" aria-labelledby="faq-h">
-     <h2 id="faq-h">{H2_FAQ}</h2>
-     <div className="au-faq mf-faq">
-      {FAQ.map((item, i) => (
-       <details key={item.q} open={i === 0 ? true : undefined}>
-        <summary><h3>{item.q}</h3></summary>
-        <p><Rich text={item.a} /></p>
-       </details>
-      ))}
+    <section id="faq" className="au-sec mf-sec" aria-labelledby="faq-h">
+     <div className="au-split mf-side">
+      <div className="mf-sticky"><h2 className="au-faqh" id="faq-h">{H2_FAQ}</h2></div>
+      <div className="au-faq">
+       {FAQ.map((item, i) => (
+        <details key={item.q} open={i === 0 ? true : undefined}>
+         <summary><h3>{item.q}</h3></summary>
+         <p><Rich text={item.a} /></p>
+        </details>
+       ))}
+      </div>
      </div>
     </section>
 
     <section className="au-band" id="book" aria-labelledby="book-h">
      <i className="au-key" aria-hidden="true" />
      <h2 id="book-h">{H2_NEXT}</h2>
-     <p className="au-lead">{NEXT_LEAD}</p>
+     <p className="au-lead mf-closelead">{sentences(NEXT_LEAD)[0]}</p>
+     <p className="au-lead2">{rest(NEXT_LEAD, 1)}</p>
      <div className="au-ctas">
       <Link className="au-btn au-btn-cream" href={CTA_PRIMARY_HREF}>{CTA_PRIMARY}</Link>
-      <Link className="au-btn au-btn-ghost" href={CTA_SECONDARY_HREF}>{CTA_SECONDARY}</Link>
      </div>
     </section>
 
-    <div className="au-relw">
+    <div className="au-relw mf-relw">
      <nav className="au-rel" aria-label="Related industries and reading">
       <span className="au-rel-l">{RELATED_LABEL}</span>
-      <ul>
-       {RELATED.map(link => (
-        <li key={link.href}><Link href={link.href}>{link.label}</Link></li>
-       ))}
-      </ul>
+      {[RELATED.slice(0, 4), RELATED.slice(4)].map((group, g) => (
+       <ul className={g === 0 ? 'mf-relgroup mf-rel0' : 'mf-relgroup mf-rel1'} key={g}>
+        {group.map(link => (
+         <li key={link.href}><Link href={link.href}>{link.label}<span aria-hidden="true">→</span></Link></li>
+        ))}
+       </ul>
+      ))}
      </nav>
     </div>
    </div>
