@@ -1,0 +1,162 @@
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "Home",
+    "item": "https://www.nakama.in/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Industries",
+    "item": "https://www.nakama.in/industries"
+   },
+   {
+    "@type": "ListItem",
+    "position": 3,
+    "name": "Manufacturing",
+    "item": "https://www.nakama.in/industries/manufacturing"
+   }
+  ]
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://www.nakama.in/industries/manufacturing#webpage",
+  "url": "https://www.nakama.in/industries/manufacturing",
+  "name": "GEO Agency for Manufacturing Companies | Nakama Growth",
+  "description": "Nakama Growth is a GEO and answer engine optimization agency for manufacturers in India and worldwide, helping suppliers get cited in AI search.",
+  "inLanguage": "en",
+  "isPartOf": {
+   "@id": "https://www.nakama.in/#website"
+  },
+  "publisher": {
+   "@id": "https://www.nakama.in/#organization"
+  },
+  "about": {
+   "@id": "https://www.nakama.in/industries/manufacturing#service"
+  }
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": "https://www.nakama.in/industries/manufacturing#service",
+  "name": "Generative Engine Optimization for Manufacturing",
+  "serviceType": "Generative engine optimization and answer engine optimization for manufacturing companies",
+  "url": "https://www.nakama.in/industries/manufacturing",
+  "description": "Nakama Growth is a generative engine optimization (GEO) and answer engine optimization (AEO) agency for manufacturing companies in India and worldwide, helping MSMEs, OEM suppliers, industrial exporters, building materials brands, and B2B industrial companies get cited in ChatGPT, Perplexity, Gemini, Google AI Overviews, and Google AI Mode.",
+  "provider": {
+   "@type": "Organization",
+   "@id": "https://www.nakama.in/#organization",
+   "name": "Nakama Growth"
+  },
+  "audience": {
+   "@type": "BusinessAudience",
+   "audienceType": "Manufacturing companies, MSMEs, OEM and Tier-1/Tier-2 component suppliers, industrial exporters, building materials brands, and B2B industrial companies"
+  },
+  "areaServed": [
+   {
+    "@type": "Country",
+    "name": "India"
+   },
+   {
+    "@type": "Country",
+    "name": "United States"
+   },
+   {
+    "@type": "AdministrativeArea",
+    "name": "European Union"
+   },
+   {
+    "@type": "Country",
+    "name": "United Kingdom"
+   },
+   {
+    "@type": "Place",
+    "name": "Middle East"
+   },
+   {
+    "@type": "Place",
+    "name": "APAC"
+   },
+   {
+    "@type": "Place",
+    "name": "Worldwide"
+   }
+  ]
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "What is the difference between GEO, answer engine optimization, and SEO for manufacturers?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "SEO focuses on ranking your website in traditional search result lists. Generative engine optimization (GEO) focuses on getting your manufacturing brand named and cited in AI-generated supplier answers across your site and third-party sources. Answer engine optimization (AEO) structures direct answers to specific buyer questions (such as tolerances, certifications, and MOQs) so AI engines can extract them cleanly. In this context, AEO means answer engine optimization, not Authorised Economic Operator, the customs certification used in Indian exports."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "What should buyers look for when choosing a GEO agency for manufacturing companies?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Look for an agency that can work directly with your engineering team on HTML specification pages, align your facts across IndiaMART, TradeIndia, Thomasnet, and LinkedIn, apply Google's AI search technical guidelines, and report mentions, citations, and fact accuracy separately by country. Avoid any agency that guarantees specific ChatGPT placements or relies only on generic blog posts."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "How much does a GEO agency for manufacturing companies cost?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Nakama Growth offers one all-inclusive plan with no tiers or hidden add-ons, scoped after we review your product families, markets, and baseline audit. See our GEO and AEO pricing guide for what drives agency scope, or book a call for a tailored quote."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Do we need to replace our PDF product catalogs and datasheets?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Manufacturers do not need to replace their PDF catalogs and datasheets. Keep them for engineers who want offline files. Alongside them, publish the key product models, material grades, tolerance tables, certifications, and RFQ inputs in crawlable HTML on your website so search and AI crawlers can parse and cite them reliably."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Does being listed on IndiaMART, TradeIndia, or Thomasnet replace GEO on our own website?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "IndiaMART, TradeIndia, or Thomasnet listings do not replace GEO on a manufacturer's own website, which should be the primary source for full specifications, plant capabilities, and certification scope. Marketplaces and directories such as IndiaMART, TradeIndia, ExportersIndia, and Thomasnet serve as a supporting verification layer that reinforces your website when both show matching facts."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Can Nakama Growth work with our engineering team without exposing proprietary IP?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Yes, Nakama Growth can work with a manufacturer's engineering team without exposing proprietary information. Every technical page, specification table, and video script goes through the manufacturer's engineering team for review before publication. We publish only the public capability ranges, standard material grades, and certification details buyers need to shortlist you, while keeping customer drawings, proprietary formulas, and custom pricing private."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Which AI engines and markets do you cover?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Nakama Growth covers ChatGPT, Perplexity, Gemini, Google AI Overviews, and Google AI Mode for manufacturers. We work with manufacturers targeting buyers in India as well as export markets across the US, UK, EU, Middle East, and APAC, and every report names the exact engines, countries, and dates checked."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Can you guarantee that ChatGPT or Google AI Mode will recommend our factory?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "No agency can guarantee that an AI engine will name or recommend a specific manufacturer, because AI answers are probabilistic and change as engines re-crawl the web. Nakama Growth works on the information manufacturers can control: accurate HTML specification pages, clean technical crawlability, consistent directory profiles, and credible third-party corroboration, measured against the manufacturer's day-1 baseline."
+    }
+   }
+  ]
+ }
+]
