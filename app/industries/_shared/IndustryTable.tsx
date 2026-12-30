@@ -4,7 +4,7 @@ type IndustryTableProps = {
   headers: readonly string[];
   rows: readonly (readonly string[])[];
   widths?: readonly string[];
-  /** stack: tables 1 to 3 become blocks below 860px. cards: rows are segment cards at every width. pair: table 4 stays a table at every width. */
+  /** stack: 3-column tables become cards at 768px and below. cards: rows are segment cards at every width. pair: 2-column tables become cards at 768px and below. */
   layout: 'stack' | 'cards' | 'pair';
   labelledBy?: string;
   repeatedHeaders?: boolean;
@@ -45,12 +45,8 @@ export function IndustryTable({headers, rows, widths, layout, labelledBy, repeat
           {rows.map(row => (
             <tr key={row[0]} role="row" className={cards ? 'au-seg' : undefined}>
               <th scope="row" role="rowheader" data-l={headers[0]}>
-                {cards ? (
-                  <>
-                    <span className="au-tag mf-dl" aria-hidden="true">{headers[0]}</span>
-                    <span className="mf-segname">{row[0]}</span>
-                  </>
-                ) : codesInFirstColumn ? <Codes text={row[0]} /> : row[0]}
+                {labels ? <span className="au-tag mf-dl" aria-hidden="true">{headers[0]}</span> : null}
+                {cards ? <span className="mf-segname">{row[0]}</span> : codesInFirstColumn ? <Codes text={row[0]} /> : row[0]}
               </th>
               {row.slice(1).map((cell, i) => (
                 <td key={headers[i + 1]} role="cell" data-l={headers[i + 1]}>

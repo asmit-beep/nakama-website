@@ -479,3 +479,201 @@ main.au-page .au.mf .mf-sec#prompts{padding:112px 120px 112px 160px}
 @media(max-width:700px){
  main.au-page .au.mf .mf-sec#prompts{padding:64px 20px}
 }
+
+
+/* ===== v3 direction 4 ===== */
+main.au-page .au.mf{
+ --line:rgba(243,241,237,.09);
+ --line-strong:rgba(243,241,237,.14);
+ --highlight:inset 0 1px 0 rgba(255,255,255,.06);
+ --tint:rgba(243,241,237,.04);
+ --card-lift:#151417;
+}
+
+/* hero: compact single column, no glow */
+main.au-page .au.mf .au-hero{min-height:0;padding:120px 0 48px;background:var(--ink)}
+main.au-page .au.mf .au-hero-in{display:block;width:100%;max-width:1120px;margin:0 auto;padding:0 40px}
+main.au-page .au.mf .au-hero-top{display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px;margin-bottom:24px}
+main.au-page .au.mf .au-hero h1{font-size:clamp(44px,3.9vw,56px);line-height:1.06;letter-spacing:-.03em;max-width:24ch;margin:0 0 24px}
+main.au-page .au.mf .au-hero .au-lead{font-size:19px;line-height:1.58;color:var(--mute);max-width:62ch;margin:0 0 32px}
+main.au-page .au.mf .au-hero .au-ctas{margin-top:0}
+
+/* logo strip */
+main.au-page .au.mf .au-proof{padding:32px 0 40px;border-top:1px solid var(--line);background:var(--ink)}
+main.au-page .au.mf .au-proof .au-lgh,
+main.au-page .au.mf .au-proof .au-lr{max-width:1120px;margin-left:auto;margin-right:auto;padding-left:40px;padding-right:40px;box-sizing:border-box}
+main.au-page .au.mf .au-lr{gap:22px 48px}
+
+/* buyer path */
+main.au-page .au.mf .mf-path{background:var(--card2);border-top:1px solid var(--line);padding:48px 0 56px}
+main.au-page .au.mf .mf-in{width:100%;max-width:1120px;margin:0 auto;padding:0 40px;box-sizing:border-box}
+main.au-page .au.mf .mf-path-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;position:relative}
+main.au-page .au.mf .mf-path-list:before{content:"";position:absolute;top:20px;left:20px;right:calc(25% - 4px);height:1px;background:var(--line-strong)}
+main.au-page .au.mf .mf-path-list li{position:relative;z-index:1}
+main.au-page .au.mf .mf-path-link{display:flex;flex-direction:column;align-items:flex-start;gap:16px;text-decoration:none;color:var(--cream);min-height:44px}
+main.au-page .au.mf .mf-node{width:40px;height:40px;border-radius:50%;border:1.5px solid rgba(243,241,237,.45);background:var(--card2);display:inline-flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:12px;font-weight:600;color:var(--cream);flex:none;box-sizing:border-box}
+main.au-page .au.mf .mf-path-list .is-ember .mf-node{border-color:var(--ember);color:var(--ember);background:rgba(240,124,50,.10);box-shadow:0 0 28px rgba(240,124,50,.30)}
+main.au-page .au.mf .mf-path-title{display:block;font-size:15px;line-height:1.4;font-weight:600;color:var(--cream);max-width:22ch}
+
+/* chapters */
+main.au-page .au.mf .mf-chapters{position:relative}
+main.au-page .au.mf .mf-ch{border-top:1px solid var(--line)}
+main.au-page .au.mf .mf-ch.is-ink{background:var(--ink)}
+main.au-page .au.mf .mf-ch.is-card2{background:var(--card2)}
+main.au-page .au.mf .mf-ch .mf-sec{background:transparent;padding:96px 40px;max-width:1120px;margin:0 auto;box-sizing:border-box}
+main.au-page .au.mf .mf-ch .mf-sec + .mf-sec{padding-top:80px;border-top:1px solid var(--line);margin-top:0}
+main.au-page .au.mf .mf-ch.is-card2 :is(.au-seg,.au-lrds > li,.au-fit,.au-ws,.mf-frame:not(.cards)){background:var(--card-lift)}
+main.au-page .au.mf :is(.au-seg,.au-lrds > li,.au-fit,.au-ws){box-shadow:var(--highlight);border-color:var(--line)}
+
+/* rail: starts in chapter 1, sticky, hidden at 1100 and below */
+main.au-page .au.mf .mf-rail-track{position:absolute;top:96px;bottom:0;left:24px;width:164px;z-index:40;pointer-events:none}
+main.au-page .au.mf .mf-rail-track .au-rail{position:sticky;top:144px;left:auto;transform:none;width:164px;max-width:164px;display:flex;flex-direction:column;gap:16px;pointer-events:auto;text-transform:none;letter-spacing:.01em}
+main.au-page .au.mf .mf-rail-track .au-rail a{display:flex;align-items:center;gap:12px;color:#f3f1ed8c;min-height:16px;font-size:11px;line-height:1.3;font-weight:500;text-decoration:none}
+main.au-page .au.mf .mf-rail-track .au-rail a b{width:7px;height:7px;background:#2a2829;margin:0}
+main.au-page .au.mf .mf-rail-track .au-rail a span{opacity:0;white-space:normal;overflow:visible;max-width:144px;text-transform:none;letter-spacing:.01em}
+main.au-page .au.mf .mf-rail-track .au-rail a.on{color:var(--cream)}
+main.au-page .au.mf .mf-rail-track .au-rail a.on b{background:var(--ember)}
+main.au-page .au.mf .mf-rail-track .au-rail a.on span,
+main.au-page .au.mf .mf-rail-track .au-rail a:hover span,
+main.au-page .au.mf .mf-rail-track .au-rail a:focus-visible span{opacity:1}
+
+/* type */
+main.au-page .au.mf h2{font-size:clamp(28px,2.8vw,38px);line-height:1.15;letter-spacing:-.025em;max-width:26ch}
+main.au-page .au.mf .mf-lead{font-size:22px;line-height:1.45;letter-spacing:-.015em}
+main.au-page .au.mf .mf-lead.mf-long{font-size:22px;line-height:1.45}
+main.au-page .au.mf .mf-takeaway{font-size:clamp(24px,2.2vw,30px);line-height:1.32;letter-spacing:-.02em;font-weight:600;color:var(--cream)}
+main.au-page .au.mf .mf-defcards li:nth-child(2) p.mf-takeaway{font-size:clamp(24px,2.2vw,30px);line-height:1.32}
+
+/* tables: one frame, sentence-case Manrope headers, flush primary tint */
+main.au-page .au.mf .ind-tbl.mf-frame:not(.cards){
+ padding:0;border:1px solid var(--line);border-radius:16px;background:var(--card);
+ overflow:hidden;box-shadow:var(--highlight);
+}
+main.au-page .au.mf .mf-ch.is-card2 .ind-tbl.mf-frame:not(.cards){background:var(--card-lift)}
+main.au-page .au.mf .ind-tbl:not(.cards) table{width:100%;border-collapse:collapse;border-spacing:0;table-layout:fixed}
+main.au-page .au.mf .ind-tbl:not(.cards) thead th{
+ font-family:Manrope,system-ui,sans-serif;font-size:14px;line-height:1.4;font-weight:600;letter-spacing:0;text-transform:none;
+ color:rgba(243,241,237,.70);text-align:left;vertical-align:bottom;
+ padding:18px 24px;border:0;border-bottom:1px solid var(--line-strong);background:transparent;box-shadow:none;
+}
+main.au-page .au.mf .ind-tbl:not(.cards) :is(tbody th,tbody td){
+ padding:24px;border:0;border-bottom:1px solid var(--line);
+ text-align:left;vertical-align:top;font-size:16px;line-height:1.55;background:transparent;box-shadow:none;
+}
+main.au-page .au.mf .ind-tbl:not(.cards) thead th + th,
+main.au-page .au.mf .ind-tbl:not(.cards) tbody :is(th,td) + td{border-left:1px solid var(--line)}
+main.au-page .au.mf .ind-tbl:not(.cards) tbody tr:last-child > *{border-bottom:0}
+main.au-page .au.mf .ind-tbl:not(.cards) tbody th{color:var(--cream);font-weight:600;font-size:16px}
+main.au-page .au.mf .ind-tbl:not(.cards) td{color:rgba(243,241,237,.68);font-weight:400}
+main.au-page .au.mf .ind-tbl:not(.cards) .mf-dl{display:none}
+main.au-page .au.mf .ind-tbl:not(.cards) .ind-tbl-codes{display:block;margin-top:6px;font-family:var(--mono);font-size:12px;font-weight:400;color:var(--mute)}
+
+main.au-page .au.mf :is(.mf-t2,.mf-t3,.mf-t4) :is(thead th,td):nth-child(2){background:var(--tint);box-shadow:none}
+main.au-page .au.mf :is(.mf-t2,.mf-t3,.mf-t4) thead th:nth-child(2){color:var(--cream);font-weight:700}
+main.au-page .au.mf :is(.mf-t2,.mf-t3,.mf-t4) td:nth-child(2){color:var(--cream)}
+main.au-page .au.mf .mf-t4.ind-tbl--pair{max-width:none}
+
+/* closing band stays a band; related stays */
+main.au-page .au.mf .au-band{background:var(--ink)}
+
+@media (min-width:1101px) and (max-width:1560px){
+ main.au-page .au.mf .au-hero-in,
+ main.au-page .au.mf .mf-in,
+ main.au-page .au.mf .au-proof .au-lgh,
+ main.au-page .au.mf .au-proof .au-lr,
+ main.au-page .au.mf .mf-ch .mf-sec{max-width:1200px;padding-left:196px;padding-right:48px}
+}
+
+@media (max-width:1100px){
+ main.au-page .au.mf .mf-rail-track,
+ main.au-page .au.mf .mf-rail-track .au-rail{display:none}
+ main.au-page .au.mf .mf-ch .mf-sec{padding:80px 24px}
+ main.au-page .au.mf .mf-ch .mf-sec + .mf-sec{padding-top:64px}
+ main.au-page .au.mf .au-hero-in,
+ main.au-page .au.mf .mf-in,
+ main.au-page .au.mf .au-proof .au-lgh,
+ main.au-page .au.mf .au-proof .au-lr{padding-left:24px;padding-right:24px}
+}
+
+@media (max-width:900px){
+ main.au-page .au.mf .au-hero{padding:96px 0 40px}
+ main.au-page .au.mf .au-hero-in,
+ main.au-page .au.mf .mf-in,
+ main.au-page .au.mf .au-proof .au-lgh,
+ main.au-page .au.mf .au-proof .au-lr,
+ main.au-page .au.mf .mf-ch .mf-sec{padding-left:16px;padding-right:16px}
+ main.au-page .au.mf .au-hero h1{font-size:34px;line-height:1.1;max-width:16ch}
+ main.au-page .au.mf .au-hero .au-lead{font-size:17px;line-height:1.55}
+ main.au-page .au.mf .au-proof{padding:24px 0 32px}
+ main.au-page .au.mf .mf-path-list{grid-template-columns:1fr;gap:16px}
+ main.au-page .au.mf .mf-path-list:before{top:17px;bottom:17px;left:17px;right:auto;width:1px;height:auto}
+ main.au-page .au.mf .mf-path-link{flex-direction:row;align-items:center;gap:16px}
+ main.au-page .au.mf .mf-node{width:34px;height:34px;font-size:11px}
+ main.au-page .au.mf .mf-ch .mf-sec{padding-top:56px;padding-bottom:56px}
+ main.au-page .au.mf .mf-ch .mf-sec + .mf-sec{padding-top:48px}
+ main.au-page .au.mf .mf-lead,
+ main.au-page .au.mf .mf-lead.mf-long{font-size:20px;line-height:1.45}
+ main.au-page .au.mf .mf-takeaway,
+ main.au-page .au.mf .mf-defcards li:nth-child(2) p.mf-takeaway{font-size:22px}
+}
+
+/* 3-column and 2-column tables become cards at 768px and below */
+@media (max-width:768px){
+ main.au-page .au.mf .ind-tbl.mf-frame:not(.cards){border:0;background:none;box-shadow:none;border-radius:0;overflow:visible}
+ main.au-page .au.mf .ind-tbl:not(.cards) :is(table,tbody){display:block;width:100%}
+ main.au-page .au.mf .ind-tbl:not(.cards) colgroup{display:none}
+ main.au-page .au.mf .ind-tbl:not(.cards) thead{display:block;position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ main.au-page .au.mf .ind-tbl:not(.cards) tbody{display:grid;gap:12px}
+ main.au-page .au.mf .ind-tbl:not(.cards) tbody tr{
+  display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;
+  background:var(--card);box-shadow:var(--highlight);padding:16px;overflow:hidden;
+ }
+ main.au-page .au.mf .mf-ch.is-card2 .ind-tbl:not(.cards) tbody tr{background:var(--card-lift)}
+ main.au-page .au.mf .ind-tbl:not(.cards) tbody :is(th,td){display:block;width:auto;padding:0;border:0;background:none;box-shadow:none}
+ main.au-page .au.mf .ind-tbl:not(.cards) tbody th{font-size:20px;line-height:1.3;padding-bottom:16px;border-bottom:1px solid var(--line);margin-bottom:16px}
+ main.au-page .au.mf .ind-tbl:not(.cards) .mf-dl{
+  display:block;font-family:Manrope,system-ui,sans-serif;font-size:11px;line-height:1.4;font-weight:600;letter-spacing:0;text-transform:none;color:rgba(243,241,237,.6);margin-bottom:4px;
+ }
+ main.au-page .au.mf .ind-tbl:not(.cards) tbody th .mf-dl{margin-bottom:6px}
+ main.au-page .au.mf .ind-tbl:not(.cards) td + td{margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
+ main.au-page .au.mf :is(.mf-t2,.mf-t3,.mf-t4) tbody td:nth-child(2){
+  order:0;margin:0 -16px;padding:14px 16px 16px;background:var(--tint);border-top:0;box-shadow:none;
+ }
+ main.au-page .au.mf :is(.mf-t2,.mf-t3) tbody td:nth-child(3){order:1}
+ main.au-page .au.mf :is(.mf-t2,.mf-t3,.mf-t4) tbody td:nth-child(2) .mf-dl{color:var(--cream);font-weight:700}
+}
+
+/* undo the v2 860px stack for 3-column tables between 769 and 860 */
+@media (min-width:769px) and (max-width:860px){
+ main.au-page .au.mf .mf-frame:not(.cards):not(.mf-t4) :is(table,tbody,tr){display:revert;width:auto}
+ main.au-page .au.mf .mf-frame:not(.cards):not(.mf-t4) table{display:table;width:100%}
+ main.au-page .au.mf .mf-frame:not(.cards):not(.mf-t4) tbody{display:table-row-group}
+ main.au-page .au.mf .mf-frame:not(.cards):not(.mf-t4) tr{display:table-row}
+ main.au-page .au.mf .mf-frame:not(.cards):not(.mf-t4) colgroup{display:table-column-group}
+ main.au-page .au.mf .mf-frame:not(.cards):not(.mf-t4) thead{display:table-header-group;position:static;width:auto;height:auto;overflow:visible;clip-path:none;white-space:normal}
+ main.au-page .au.mf .mf-frame:not(.cards):not(.mf-t4) :is(tbody th,td){display:table-cell}
+ main.au-page .au.mf .mf-frame:not(.cards):not(.mf-t4) .mf-dl{display:none}
+}
+
+
+/* v3 fixes: stacked card padding and one-row logo strip */
+@media (max-width:768px){
+ main.au-page .au.mf .ind-tbl.mf-frame:not(.cards) tbody :is(th,td){padding:12px 0}
+ main.au-page .au.mf .ind-tbl.mf-frame:not(.cards) tbody th{padding:0 0 16px}
+ main.au-page .au.mf .ind-tbl.mf-frame:not(.cards) :is(.mf-t2,.mf-t3,.mf-t4) tbody td:nth-child(2),
+ main.au-page .au.mf .ind-tbl.mf-frame:is(.mf-t2,.mf-t3,.mf-t4):not(.cards) tbody td:nth-child(2){
+  margin-left:-16px;margin-right:-16px;padding:14px 16px 16px;
+ }
+}
+@media (min-width:1101px){
+ main.au-page .au.mf .au-proof .au-lgh,
+ main.au-page .au.mf .au-proof .au-lr{
+  max-width:1440px;padding-left:160px;padding-right:120px;
+ }
+}
+
+/* v3: mobile hero CTA stays the compact pill from the d4 mock */
+@media (max-width:700px){
+ main.au-page .au.mf .au-hero .au-ctas{flex-direction:row;align-items:flex-start}
+ main.au-page .au.mf .au-hero .au-ctas .au-btn{width:auto;height:48px}
+}
