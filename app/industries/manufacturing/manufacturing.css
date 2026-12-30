@@ -677,3 +677,161 @@ main.au-page .au.mf .au-band{background:var(--ink)}
  main.au-page .au.mf .au-hero .au-ctas{flex-direction:row;align-items:flex-start}
  main.au-page .au.mf .au-hero .au-ctas .au-btn{width:auto;height:48px}
 }
+
+/* ===== v4 upgrades on d4 ===== */
+/* 1. Services and Channels: connected framed grids */
+main.au-page .au.mf :is(#services .au-fits.mf-services,#channels .mf-grid2){
+ gap:0;background:#121113;border:1px solid rgba(243,241,237,.09);border-radius:16px;
+ overflow:hidden;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);
+}
+main.au-page .au.mf #services .au-fits.mf-services{background:var(--card2)}
+main.au-page .au.mf :is(#services .au-fits.mf-services > .au-fit,#channels .mf-grid2 > .au-seg){
+ border:0;border-radius:0;box-shadow:none;padding:32px;min-height:0;
+}
+@media (min-width:901px){
+ main.au-page .au.mf :is(#services .au-fits.mf-services,#channels .mf-grid2){grid-template-columns:repeat(2,minmax(0,1fr))}
+ main.au-page .au.mf :is(#services .au-fits.mf-services,#channels .mf-grid2) > :nth-child(odd){border-right:1px solid rgba(243,241,237,.09)}
+ main.au-page .au.mf :is(#services .au-fits.mf-services,#channels .mf-grid2) > :nth-child(n+3){border-top:1px solid rgba(243,241,237,.09)}
+}
+@media (max-width:900px){
+ main.au-page .au.mf :is(#services .au-fits.mf-services,#channels .mf-grid2){grid-template-columns:minmax(0,1fr)}
+ main.au-page .au.mf :is(#services .au-fits.mf-services > .au-fit,#channels .mf-grid2 > .au-seg){padding:24px 16px}
+ main.au-page .au.mf :is(#services .au-fits.mf-services,#channels .mf-grid2) > * + *{border-top:1px solid rgba(243,241,237,.09)}
+ main.au-page .au.mf #services .au-fits.mf-services > .au-fit .arrow{right:16px}
+}
+main.au-page .au.mf #services .au-fits.mf-services > a.au-fit{transition:none}
+@media (hover:hover){
+ main.au-page .au.mf #services .au-fits.mf-services > a.au-fit:hover{background:rgba(243,241,237,.04)}
+}
+@media (prefers-reduced-motion:no-preference) and (hover:hover){
+ main.au-page .au.mf #services .au-fits.mf-services > a.au-fit{transition:background-color .2s ease}
+}
+@media (prefers-reduced-motion:reduce){
+ main.au-page .au.mf #services .au-fits.mf-services > a.au-fit{transition:none}
+}
+main.au-page .au.mf #services .au-fits.mf-services > a.au-fit:focus-visible{
+ background:rgba(243,241,237,.04);outline:2px solid rgba(243,241,237,.8);outline-offset:-2px;
+}
+
+/* 2. Split header for Segments only; Channels and Prompts stacked as in d4 */
+@media (min-width:1101px){
+ main.au-page .au.mf #segments > .mf-head.au-sh{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  gap:64px;align-items:end;margin-bottom:40px;
+ }
+ main.au-page .au.mf #segments > .mf-head.au-sh > *{margin:0}
+ main.au-page .au.mf #segments > .mf-head.au-sh h2{
+  font-family:Manrope,system-ui,sans-serif;font-weight:700;font-size:clamp(28px,2.8vw,38px);line-height:1.15;color:#f3f1ed;
+ }
+ main.au-page .au.mf #segments > .mf-head.au-sh .mf-lead{
+  font-family:Manrope,system-ui,sans-serif;font-size:20px;line-height:1.5;color:rgba(243,241,237,.72);margin:0;
+ }
+ main.au-page .au.mf :is(#channels,#prompts) > .mf-head.mf-head-split.au-split{display:block}
+ main.au-page .au.mf :is(#channels,#prompts) > .mf-head.mf-head-split.au-split > div + div{margin-top:28px}
+}
+
+/* 3. Horizontal closing band */
+@media (min-width:901px){
+ main.au-page .au.mf #book.au-band{
+  display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:64px;align-items:center;
+  width:calc(100% - 48px);max-width:1040px;margin:80px auto 80px;
+  padding:48px;background:#121113;border:1px solid rgba(243,241,237,.09);border-radius:16px;
+  text-align:left;box-sizing:border-box;
+ }
+ main.au-page .au.mf #book.au-band > .au-key{display:none}
+ main.au-page .au.mf #book.au-band h2{grid-column:1;grid-row:1;margin:0 0 16px;justify-self:start}
+ main.au-page .au.mf #book.au-band .au-lead.mf-closelead{grid-column:1;grid-row:2;margin:0}
+ main.au-page .au.mf #book.au-band .au-lead2{grid-column:1;grid-row:3;margin:18px 0 0;position:relative}
+ main.au-page .au.mf #book.au-band .au-ctas{grid-column:2;grid-row:1 / span 3;margin:0;width:auto;justify-content:flex-end}
+}
+@media (min-width:1101px) and (max-width:1560px){
+ main.au-page .au.mf #book.au-band{
+  width:calc(min(100%,1200px) - 244px);max-width:none;
+  margin-left:calc((100% - min(100%,1200px)) / 2 + 196px);margin-right:0;
+ }
+}
+
+/* 4. Framed seven-cell logo row */
+@media (min-width:1101px){
+ main.au-page .au.mf #proof .au-lgh,
+ main.au-page .au.mf #proof ul.au-lr{
+  width:calc(min(100%,1120px) - 80px);max-width:none;
+  margin-left:calc((100% - min(100%,1120px)) / 2 + 40px);margin-right:0;
+  padding-left:0;padding-right:0;box-sizing:border-box;
+ }
+ main.au-page .au.mf #proof ul.au-lr{
+  display:grid;grid-template-columns:repeat(7,minmax(0,1fr));align-items:stretch;gap:0;
+  border:1px solid rgba(243,241,237,.09);border-radius:16px;background:#121113;overflow:hidden;
+ }
+ main.au-page .au.mf #proof ul.au-lr > li{
+  min-width:0;min-height:72px;padding:16px 8px;justify-content:center;align-items:center;
+  flex-wrap:wrap;gap:8px;text-align:center;font-family:Manrope,system-ui,sans-serif;font-size:12px;color:#f3f1ed;
+ }
+ main.au-page .au.mf #proof ul.au-lr > li + li{border-left:1px solid rgba(243,241,237,.09)}
+ main.au-page .au.mf #proof ul.au-lr li img{max-width:100%;width:auto;height:auto;max-height:24px;min-width:0;flex-shrink:0;object-fit:contain}
+ main.au-page .au.mf #proof ul.au-lr > li span{font-family:Manrope,system-ui,sans-serif;font-size:12px;color:#f3f1ed}
+}
+@media (min-width:1101px) and (max-width:1560px){
+ main.au-page .au.mf #proof .au-lgh,
+ main.au-page .au.mf #proof ul.au-lr{
+  width:calc(min(100%,1200px) - 244px);max-width:none;
+  margin-left:calc((100% - min(100%,1200px)) / 2 + 196px);margin-right:0;
+ }
+}
+
+/* 5. Sticky FAQ and roadmap heading columns */
+@media (min-width:1101px){
+ main.au-page .au.mf :is(#faq,#first-90-days) .au-split > div:first-child{
+  position:sticky;top:112px;align-self:start;
+ }
+}
+@media (max-width:1100px){
+ main.au-page .au.mf :is(#faq,#first-90-days) .au-split > div:first-child{position:static}
+}
+@media (prefers-reduced-motion:reduce){
+ main.au-page .au.mf :is(#faq,#first-90-days) .au-split > div:first-child{position:static}
+}
+
+/* 6. Buyer datasheet with full-width header strip */
+main.au-page .au.mf #buyers .mf-buyerhead figure.au-ws.mf-spec{
+ padding:0;overflow:hidden;background:#121113;border:1px solid rgba(243,241,237,.09);border-radius:16px;
+}
+main.au-page .au.mf #buyers .mf-buyerhead figure.mf-spec > figcaption.au-tag{
+ margin:0;padding:16px 32px;background:#0f0e10;border-bottom:1px solid rgba(243,241,237,.09);
+ font-family:var(--mono);font-size:12px;color:#e8d3ae;
+}
+main.au-page .au.mf #buyers .mf-buyerhead figure.mf-spec > p.mf-spec-q{
+ padding:32px 32px 24px;margin:0;font-family:Manrope,system-ui,sans-serif;font-weight:600;font-size:24px;line-height:1.35;color:#f3f1ed;
+}
+main.au-page .au.mf #buyers .mf-buyerhead figure.mf-spec > dl.au-ws-rows{
+ margin:0;border-top:1px solid rgba(243,241,237,.14);
+}
+main.au-page .au.mf #buyers .mf-buyerhead figure.mf-spec dl.au-ws-rows > div{
+ padding:16px 32px;border-top:0;border-bottom:1px solid rgba(243,241,237,.09);
+}
+main.au-page .au.mf #buyers .mf-buyerhead figure.mf-spec dl.au-ws-rows > div:last-child{border-bottom:0}
+main.au-page .au.mf #buyers .mf-buyerhead figure.mf-spec dl.au-ws-rows > div :is(dt,dd){padding-top:0;padding-bottom:0}
+
+/* 7. Takeaways between top and bottom rules, kept in place */
+main.au-page .au.mf :is(#publish .mf-lead.mf-takeaway,#rfq > .mf-head .mf-lead,#first-90-days .mf-lead.mf-takeaway){
+ max-width:60ch;background:transparent;border:0;
+ border-top:1px solid rgba(243,241,237,.14);border-bottom:1px solid rgba(243,241,237,.14);
+ padding:24px 0;margin:0 0 40px;
+ font-family:Manrope,system-ui,sans-serif;font-weight:600;font-size:clamp(24px,2.2vw,30px);
+ line-height:1.32;letter-spacing:-.02em;color:#f3f1ed;
+}
+main.au-page .au.mf #publish > .mf-head p.mf-lead.mf-takeaway,
+main.au-page .au.mf #rfq > .mf-head .mf-lead,
+main.au-page .au.mf #first-90-days h2 + p.mf-lead.mf-takeaway{margin-top:28px}
+
+@media (max-width:900px){
+ main.au-page .au.mf #buyers .mf-buyerhead figure.mf-spec > figcaption.au-tag{padding:16px}
+ main.au-page .au.mf #buyers .mf-buyerhead figure.mf-spec > p.mf-spec-q{padding:24px 16px;font-size:20px;line-height:1.4}
+ main.au-page .au.mf #buyers .mf-buyerhead figure.mf-spec dl.au-ws-rows > div{
+  grid-template-columns:minmax(0,1fr);gap:4px;padding:16px;
+ }
+ main.au-page .au.mf #buyers .mf-buyerhead figure.mf-spec dl.au-ws-rows > div dd{padding-left:0;border-left:0}
+ main.au-page .au.mf :is(#publish .mf-lead.mf-takeaway,#rfq > .mf-head .mf-lead,#first-90-days .mf-lead.mf-takeaway){
+  max-width:none;width:100%;padding:16px 0;margin-bottom:32px;font-size:22px;
+ }
+}
