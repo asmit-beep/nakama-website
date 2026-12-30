@@ -303,7 +303,7 @@ export default function ManufacturingIndustry() {
        </Link>
       ))}
      </div>
-     <p className="au-map-cta"><Link href={CTA_PRIMARY_HREF}>{CTA_PRIMARY}</Link></p>
+     <p className="au-map-cta"><Link className="au-btn au-btn-cream" href={CTA_PRIMARY_HREF}>{CTA_PRIMARY}</Link></p>
     </section>
 
     <section id="prompts" className="au-sec mf-sec" aria-labelledby="prompts-h">

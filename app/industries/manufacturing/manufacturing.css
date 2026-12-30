@@ -294,7 +294,6 @@ main.au-page .au.mf .mf-spec dd{font-size:16px}
 main.au-page .au.mf .mf-buyer{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
 main.au-page .au.mf .mf-buyer li,main.au-page .au.mf .band1 .mf-buyer li{background:var(--card2);padding:28px 26px}
 main.au-page .au.mf .mf-buyer .au-n{width:40px;height:40px;color:var(--tan);border-color:#e8d3ae66;font-size:14px}
-main.au-page .au.mf .mf-buyer li:first-child .au-n{border-color:var(--ember);color:var(--ember)}
 main.au-page .au.mf .mf-buyer h3{font-size:21px;margin:24px 0 12px}
 main.au-page .au.mf .mf-buyer p{font-size:16px;line-height:1.6}
 
@@ -465,19 +464,16 @@ main.au-page .au.mf .au-lr li{justify-content:flex-start;text-align:left}
  main.au-page .au.mf .au-band .au-btn{width:100%;min-height:50px}
 }
 
-/* The global responsive rule #prompts otherwise overrides this section. */
-main.au-page .au.mf .mf-sec#prompts{padding:112px 120px 112px 160px}
-@media(min-width:1101px) and (max-width:1340px){
- main.au-page .au.mf .mf-sec#prompts{padding-right:96px}
+main.au-page .au.mf .mf-ch .mf-sec#prompts{padding-left:40px;padding-right:40px;padding-top:80px;padding-bottom:96px}
+@media(min-width:1101px) and (max-width:1560px){
+ main.au-page .au.mf .mf-ch .mf-sec#prompts{padding:80px 48px 96px 196px}
 }
 @media(max-width:1100px){
- main.au-page .au.mf .mf-sec#prompts{padding:80px 24px}
+ main.au-page .au.mf .mf-ch .mf-sec#prompts{padding:64px 24px 80px}
 }
-@media(max-width:700px){
- main.au-page .au.mf .mf-sec#prompts{padding:64px 20px}
+@media(max-width:900px){
+ main.au-page .au.mf .mf-ch .mf-sec#prompts{padding:48px 16px 56px}
 }
-
-
 /* ===== v3 direction 4 ===== */
 main.au-page .au.mf{
  --line:rgba(243,241,237,.09);
@@ -832,4 +828,120 @@ main.au-page .au.mf #first-90-days h2 + p.mf-lead.mf-takeaway{margin-top:28px}
  main.au-page .au.mf :is(#publish .mf-lead.mf-takeaway,#rfq > .mf-head .mf-lead,#first-90-days .mf-lead.mf-takeaway){
   max-width:none;width:100%;padding:16px 0;margin-bottom:32px;font-size:22px;
  }
+}
+
+/* ===== design review fixes ===== */
+@media (max-width:768px){
+ main.au-page .au.mf .ind-tbl.mf-frame:is(.mf-t2,.mf-t3,.mf-t4):not(.cards) tbody tr{display:flex;flex-direction:column;padding:16px}
+ main.au-page .au.mf .ind-tbl.mf-frame:is(.mf-t2,.mf-t3,.mf-t4):not(.cards) tbody tr th:first-child{padding:0 0 16px;margin:0 0 16px;width:auto;align-self:stretch;border:0;border-bottom:1px solid var(--line)}
+ main.au-page .au.mf .ind-tbl.mf-frame:is(.mf-t2,.mf-t3,.mf-t4):not(.cards) tbody tr td:nth-child(2){width:calc(100% + 32px);min-width:0;box-sizing:border-box;margin:0 -16px;padding:14px 16px 16px;background:rgba(243,241,237,.04);border:0}
+ main.au-page .au.mf .ind-tbl.mf-frame:is(.mf-t2,.mf-t3):not(.cards) tbody tr td:nth-child(3){width:auto;margin:0;padding:16px 0 0;border:0;border-top:1px solid var(--line)}
+ main.au-page .au.mf .ind-tbl.mf-frame:is(.mf-t2,.mf-t3,.mf-t4):not(.cards) tbody tr .au-tag.mf-dl{display:block;font-family:Manrope,system-ui,sans-serif;font-size:11px;line-height:1.4;font-weight:600;letter-spacing:0;text-transform:none;color:rgba(243,241,237,.6);margin-bottom:4px}
+ main.au-page .au.mf .ind-tbl.mf-frame:is(.mf-t2,.mf-t3,.mf-t4):not(.cards) tbody tr td:nth-child(2) .au-tag.mf-dl{color:#f3f1ed;font-weight:700}
+}
+main.au-page .au.mf .mf-ch .mf-sec#prompts{padding-left:40px;padding-right:40px;padding-top:80px;padding-bottom:96px}
+@media(min-width:1101px) and (max-width:1560px){
+ main.au-page .au.mf .mf-ch .mf-sec#prompts{padding:80px 48px 96px 196px}
+}
+@media(max-width:1100px){
+ main.au-page .au.mf .mf-ch .mf-sec#prompts{padding:64px 24px 80px}
+}
+@media(max-width:900px){
+ main.au-page .au.mf .mf-ch .mf-sec#prompts{padding:48px 16px 56px}
+}
+@media (max-width:1100px){
+ main.au-page .au.mf #proof ul.au-lr{display:grid;gap:0;align-items:stretch;justify-items:stretch;box-sizing:border-box;padding:0;width:calc(100% - 48px);max-width:none;margin:0 auto;border:1px solid rgba(243,241,237,.09);border-radius:16px;background:#121113;overflow:hidden}
+ main.au-page .au.mf #proof ul.au-lr > li{display:flex;width:auto;min-width:0;min-height:64px;padding:16px 8px;justify-content:center;align-items:center;flex-wrap:wrap;gap:8px;text-align:center;border:0}
+}
+@media (min-width:701px) and (max-width:1100px){
+ main.au-page .au.mf #proof ul.au-lr{grid-template-columns:repeat(12,minmax(0,1fr))}
+ main.au-page .au.mf #proof ul.au-lr > li:nth-child(-n+4){grid-column:span 3}
+ main.au-page .au.mf #proof ul.au-lr > li:nth-child(n+5){grid-column:span 4;border-top:1px solid rgba(243,241,237,.09)}
+ main.au-page .au.mf #proof ul.au-lr > li:not(:nth-child(1)):not(:nth-child(5)){border-left:1px solid rgba(243,241,237,.09)}
+}
+@media (max-width:900px) and (min-width:701px){
+ main.au-page .au.mf #proof ul.au-lr{width:calc(100% - 32px)}
+}
+@media (max-width:700px){
+ main.au-page .au.mf #proof ul.au-lr{width:calc(100% - 32px);grid-template-columns:repeat(2,minmax(0,1fr))}
+ main.au-page .au.mf #proof ul.au-lr > li{grid-column:span 1}
+ main.au-page .au.mf #proof ul.au-lr > li:nth-child(even){border-left:1px solid rgba(243,241,237,.09)}
+ main.au-page .au.mf #proof ul.au-lr > li:nth-child(n+3){border-top:1px solid rgba(243,241,237,.09)}
+ main.au-page .au.mf #proof ul.au-lr > li:nth-child(7){grid-column:1 / -1}
+}
+
+@media (min-width:1101px){
+ main.au-page .au.mf #first-90-days > .au-split > div:first-child > .au-big{font-size:72px;line-height:1;white-space:nowrap}
+}
+@media (min-width:1101px) and (max-height:804px){
+ main.au-page .au.mf #first-90-days > .au-split > div:first-child{position:static}
+}
+
+/* NH-02: compact mobile logo cells */
+@media (max-width:700px){
+ main.au-page .au.mf #proof ul.au-lr > li{min-height:48px;padding:8px}
+}
+
+/* SH-01 */
+main.au-page .au.mf #fit-h.mf-fit-h{font-size:clamp(28px,2.8vw,38px);line-height:1.15}
+
+/* NH-04 */
+main.au-page .au.mf #buyers .mf-buyer h3{font-size:20px;line-height:1.35;font-weight:600}
+@media (min-width:701px){
+ main.au-page .au.mf #channels .au-seg h3{font-size:24px;line-height:1.3;font-weight:600}
+}
+@media (max-width:700px){
+ main.au-page .au.mf #channels .au-seg h3{font-size:20px;line-height:1.35;font-weight:600}
+}
+
+/* NH-05 */
+@media (min-width:701px) and (max-width:900px){
+ main.au-page .au.mf .au-hero h1{font-size:44px;line-height:1.06;max-width:24ch}
+}
+
+/* NH-06 */
+main.au-page .au.mf #services .au-map-cta{margin-top:32px}
+main.au-page .au.mf #services .au-map-cta a.au-btn.au-btn-cream{color:#17110c;text-decoration:none}
+
+/* NH-07 */
+@media (hover:hover){
+ main.au-page .au.mf #services .au-fits.mf-services > a.au-fit:hover{background:rgba(243,241,237,.08)}
+}
+
+/* NH-08 */
+@media (max-width:900px){
+ main.au-page .au.mf #book.au-band{padding:64px 16px}
+}
+@media (max-width:700px){
+ main.au-page .au.mf #book.au-band{padding:56px 16px}
+}
+
+/* NH-09 */
+main.au-page .au.mf #proof .au-lgh{margin-bottom:16px}
+
+/* NH-10 */
+main.au-page .au.mf .au-hero .au-crumb a{position:relative}
+main.au-page .au.mf .au-hero .au-crumb a::after{content:"";position:absolute;top:50%;transform:translateY(-50%);left:0;right:0;height:44px}
+main.au-page .au.mf .au-hero .au-crumb a:first-child{display:inline-flex;align-items:center;justify-content:center;min-width:44px}
+
+/* NH-11: chapter rail */
+main.au-page .au.mf .mf-rail-track .au-rail{gap:0}
+main.au-page .au.mf .mf-rail-track .au-rail a{min-height:32px}
+
+/* NH-12: dropdown description on the manufacturing page only */
+.site-frame:has(main.au-page .au.mf) header .ind-panel-inner .ind-sub{white-space:normal;overflow:visible;text-overflow:clip}
+
+/* NH-13 */
+main.au-page .au.mf :is(#what-it-is .mf-defcards > li,#what-it-is .mf-defcards .au-seg,#what-it-is .mf-defcards li:last-child,#prompts .mf-prompts li,#prompts .mf-prompts li:nth-last-child(-n+2)){
+ border-radius:16px;padding:32px;
+}
+@media (max-width:900px){
+ main.au-page .au.mf :is(#what-it-is .mf-defcards > li,#what-it-is .mf-defcards .au-seg,#what-it-is .mf-defcards li:last-child,#prompts .mf-prompts li,#prompts .mf-prompts li:nth-last-child(-n+2)){
+  padding:24px 16px;
+ }
+}
+
+@media (prefers-reduced-motion:reduce){
+ main.au-page .au.mf :is(#faq,#first-90-days) .au-split > div:first-child{position:static}
+ main.au-page .au.mf #first-90-days > .au-split > div:first-child{position:static}
 }
