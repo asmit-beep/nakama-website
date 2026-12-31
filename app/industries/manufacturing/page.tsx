@@ -9,10 +9,10 @@ import schema from './schema.json';
 import {
  BREADCRUMB, BUYERS_AFTER, BUYERS_LEAD, BUYERS_STEPS, CHANNELS, CHANNELS_LEAD, CHOOSE, CHOOSE_AFTER,
  CHOOSE_LEAD, CTA_PRIMARY, CTA_PRIMARY_HREF, DEF, DIRS_LEAD,
- DIRS_NOTE, DIRS_NOTE_LABEL, EXPORT_ITEMS, EXPORT_LEAD, EYEBROW, FAQ, FIT_NO, FIT_NO_H, FIT_YES,
- FIT_YES_H, GOOGLE_CHECKS, GOOGLE_LEAD, GO_LIVE_DATE, H1, H2_90, H2_BUYERS, H2_CHANNELS, H2_CHOOSE, H2_DEF,
+ DIRS_NOTE, DIRS_NOTE_AFTER, DIRS_NOTE_LABEL, EXPORT_ITEMS, EXPORT_LEAD, EYEBROW, FAQ, FIT_NO, FIT_NO_H, FIT_YES,
+ FIT_YES_H, GOOGLE_CHECKS, GOOGLE_INDIA, GOOGLE_INDIA_H3, GOOGLE_LEAD, GO_LIVE_DATE, H1, H2_90, H2_BUYERS, H2_CHANNELS, H2_CHOOSE, H2_DEF,
  H2_DIRS, H2_FAQ, H2_GOOGLE, H2_NEXT, H2_PROMPTS, H2_PUBLISH, H2_RFQ, H2_SEGMENTS, H2_SVC,
- H3_EXPORT, H3_FIT, H3_OEM, LEAD, LEAD_90, LOGOS, LOGOS_LABEL, META, MODIFIED_DATE, NEXT_LEAD, OEM_AFTER, OEM_LEAD,
+ H3_EXPORT, H3_FIT, H3_OEM, LEAD, LEAD_90, LOGOS, LOGOS_LABEL, META, MODIFIED_DATE, NEXT_LEAD, OEM_AFTER, OEM_ANSWER, OEM_LEAD,
  PHASES, PREVIEW, PROMPTS, PROMPTS_AFTER, PROMPTS_LEAD, PUBLISH_AFTER, PUBLISH_LEAD, RELATED,
  RELATED_LABEL, RFQ_LEAD, SEGMENTS_LEAD, SERVICES, SLUG, SPEC_LABEL, SPEC_PROMPT, SPEC_ROWS,
  SVC_LEAD, T1_HEADS, T1_ROWS, T2_HEADS, T2_ROWS, T3_HEADS, T3_ROWS, T4_HEADS, T4_ROWS, TITLE,
@@ -167,7 +167,7 @@ export default function ManufacturingIndustry() {
      <div className="mf-in">
       <ol className="mf-path-list">
        <li><a className="mf-path-link" href="#buyers"><span className="mf-node" aria-hidden="true">01</span><span className="mf-path-title">B2B buyers use AI search</span></a></li>
-       <li className="is-ember"><a className="mf-path-link" href="#publish"><span className="mf-node" aria-hidden="true">02</span><span className="mf-path-title">Publish on its own website</span></a></li>
+       <li className="is-ember"><a className="mf-path-link" href="#publish"><span className="mf-node" aria-hidden="true">02</span><span className="mf-path-title">Publish technical facts on your website</span></a></li>
        <li><a className="mf-path-link" href="#directories"><span className="mf-node" aria-hidden="true">03</span><span className="mf-path-title">IndiaMART, TradeIndia, and Thomasnet</span></a></li>
        <li><a className="mf-path-link" href="#rfq"><span className="mf-node" aria-hidden="true">04</span><span className="mf-path-title">RFQ-style AI prompts</span></a></li>
       </ol>
@@ -212,7 +212,7 @@ export default function ManufacturingIndustry() {
      <div className="mf-chapter-code" aria-hidden="true">02</div>
      <div className="mf-buyerhead">
       <h2 id="buyers-h">{H2_BUYERS}</h2>
-      <Lead text={BUYERS_LEAD} />
+      <p className="mf-lead mf-long"><Rich text={BUYERS_LEAD} /></p>
       <figure className="au-ws mf-spec">
        <figcaption className="au-tag">{SPEC_LABEL}</figcaption>
        <p className="mf-spec-q">{SPEC_PROMPT}</p>
@@ -249,23 +249,32 @@ export default function ManufacturingIndustry() {
     </section>
 
     <section id="directories" className="au-sec mf-sec" aria-labelledby="directories-h">
-     <Head id="directories-h" title={H2_DIRS} text={DIRS_LEAD} />
-     <ul className="au-plist mf-sentences mf-three" role="list">
-      {sentences(DIRS_LEAD).slice(1).map((p, i) => <li key={p}><Num i={i} className="au-ix num" /><span className="au-pt">{p}</span></li>)}
-     </ul>
+     <div className="mf-head au-sh">
+      <div><h2 id="directories-h">{H2_DIRS}</h2></div>
+      <div><p className="mf-lead mf-long"><Rich text={DIRS_LEAD} /></p></div>
+     </div>
      <IndustryTable headers={T3_HEADS} rows={T3_ROWS} widths={['20%', '38%', '42%']} layout="stack" labelledBy="directories-h" repeatedHeaders sentenceHeaders className="mf-frame mf-t3 compare" />
      <div className="au-ws mf-callout mf-msme">
-      <p><b className="au-tag mf-call-label">{DIRS_NOTE_LABEL}</b> <span>{DIRS_NOTE}</span></p>
+      <h3>{DIRS_NOTE_LABEL}</h3>
+      <p>{DIRS_NOTE}</p>
+      <p><Rich text={DIRS_NOTE_AFTER} /></p>
      </div>
     </section>
 
     <section id="google" className="au-sec mf-sec band1" aria-labelledby="google-h">
-     <Head id="google-h" title={H2_GOOGLE} text={GOOGLE_LEAD} after={rest(GOOGLE_LEAD, 1)} split />
+     <div className="mf-head mf-head-split au-split">
+      <div><h2 id="google-h">{H2_GOOGLE}</h2></div>
+      <div><p className="mf-lead mf-long"><Rich text={GOOGLE_LEAD} /></p></div>
+     </div>
      <ol className="au-start mf-numbered mf-check" role="list">
       {GOOGLE_CHECKS.map(([label, text], i) => (
        <li key={label}><Num i={i} /><div><b>{label}</b><p><Rich text={text} /></p></div></li>
       ))}
      </ol>
+     <div className="mf-sub">
+      <h3>{GOOGLE_INDIA_H3}</h3>
+      <p className="mf-text"><Rich text={GOOGLE_INDIA} /></p>
+     </div>
     </section>
 
      </div>
@@ -286,6 +295,7 @@ export default function ManufacturingIndustry() {
      </div>
      <div className="mf-sub">
       <h3 id="oem-h">{H3_OEM}</h3>
+      <p className="mf-text">{OEM_ANSWER}</p>
       <div className="au-ws mf-quote"><p><Rich text={OEM_LEAD} /></p></div>
       <IndustryTable headers={T4_HEADS} rows={T4_ROWS} widths={['42%', '58%']} layout="pair" labelledBy="oem-h" repeatedHeaders className="mf-frame mf-t4 lines rfq" />
       <p className="au-note mf-after">{OEM_AFTER}</p>
@@ -421,7 +431,7 @@ export default function ManufacturingIndustry() {
     </section>
 
     <div className="au-relw mf-relw">
-     <nav className="au-rel" aria-label="Related industries and reading">
+     <nav className="au-rel" aria-label="Related industries">
       <span className="au-rel-l">{RELATED_LABEL}</span>
       {[RELATED.slice(0, 4), RELATED.slice(4)].filter(group => group.length > 0).map((group, g) => (
        <ul className={g === 0 ? 'mf-relgroup mf-rel0' : 'mf-relgroup mf-rel1'} key={g}>

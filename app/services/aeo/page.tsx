@@ -114,6 +114,7 @@ const related = [
  ['Best AEO consultants', '/journal/best-aeo-consultants'],
  ['Compare AEO agencies', '/journal/best-aeo-agencies'],
  ['GEO and AEO for travel and hospitality', '/industries/travel-hospitality'],
+ ['GEO and AEO for manufacturing', '/industries/manufacturing'],
 ] as const;
 
 /** Copy tokens: [text](/path) renders as a link on the page and as plain text in the FAQ schema. */

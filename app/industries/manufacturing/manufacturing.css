@@ -1024,3 +1024,7 @@ main.au-page .au.mf [id]{scroll-margin-top:58px}
  }
  main.au-page .au.mf .mf-chapter-bar[data-stuck]::before{visibility:visible;transition:none}
 }
+
+/* Spacing for the manufacturers ChatGPT answer */
+main.au-page .au.mf .mf-msme h3{margin-bottom:12px}
+main.au-page .au.mf .mf-msme p + p{margin-top:16px}

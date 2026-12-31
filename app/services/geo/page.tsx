@@ -462,6 +462,7 @@ export default function GeoServices() {
       <Link className="geo-scent" href="/journal/geo-audit">GEO audit guide →</Link>
       <Link className="geo-scent" href="/journal/is-geo-worth-it">Is GEO worth it? →</Link>
       <Link className="geo-scent" href="/industries/travel-hospitality">GEO and AEO for travel and hospitality →</Link>
+      <Link className="geo-scent" href="/industries/manufacturing">GEO and AEO for manufacturing →</Link>
      </p>
     </div>
    </section>

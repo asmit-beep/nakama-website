@@ -207,6 +207,7 @@ export const RELATED = [
  {label: 'GEO for ecommerce brands', href: '/industries/ecommerce'},
  {label: 'GEO for healthcare brands', href: '/industries/healthcare'},
  {label: 'GEO for fintech brands', href: '/industries/fintech'},
+ {label: 'GEO and AEO for manufacturing', href: '/industries/manufacturing'},
  {label: 'See all industries', href: '/industries'},
 ] as const;
 
