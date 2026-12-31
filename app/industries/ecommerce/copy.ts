@@ -230,5 +230,6 @@ export const RELATED_LIVE = [
  {href: '/industries/fintech', label: 'GEO for fintech brands'},
  {href: '/industries/law-firms', label: 'GEO for law firms'},
  {href: '/industries/automotive', label: 'GEO for car dealerships'},
+ {href: '/industries/manufacturing', label: 'GEO and AEO for manufacturing'},
  {href: '/industries', label: 'See all industries'},
 ] as const;

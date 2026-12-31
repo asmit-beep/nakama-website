@@ -10,6 +10,7 @@ import {META as LF_META, TITLE as LF_TITLE} from '@/app/industries/law-firms/cop
 import {META as AU_META, TITLE as AU_TITLE} from '@/app/industries/automotive/copy';
 import {META as ET_META, TITLE as ET_TITLE} from '@/app/industries/edtech/copy';
 import {META as TH_META, TITLE as TH_TITLE} from '@/app/industries/travel-hospitality/copy';
+import {META as MF_META, TITLE as MF_TITLE} from '@/app/industries/manufacturing/copy';
 import {META as AIA_META, PREVIEW as AIA_PREVIEW, SLUG as AIA_SLUG} from '@/app/services/ai-visibility-audit/copy';
 import {META as DPR_META, PREVIEW as DPR_PREVIEW, SLUG as DPR_SLUG} from '@/app/services/digital-pr/copy';
 import {META as WORK_META, PREVIEW as WORK_PREVIEW, SLUG as WORK_SLUG, TITLE as WORK_TITLE} from '@/app/work/copy';
@@ -37,7 +38,7 @@ export const corePages:{path:string;title:string;summary:string;priority:number;
  {path:'/services/youtube',title:'YouTube Marketing',summary:'Nakama Growth runs YouTube end to end for SaaS, tech and AI brands: script, shoot, edit, publish. Long-form, chaptered videos built to be easy to cite.',priority:.8,freq:'monthly',modified:registeredDate('/services/youtube')},
  ...(DPR_PREVIEW?[]:[{path:DPR_SLUG,title:'Digital PR services',summary:DPR_META,priority:.8,freq:'monthly' as const,modified:registeredDate(DPR_SLUG)}]),
  ...(AIA_PREVIEW?[]:[{path:AIA_SLUG,title:'AI Visibility Audit',summary:AIA_META,priority:.8,freq:'monthly' as const,modified:registeredDate(AIA_SLUG)}]),
- {path:'/industries',title:'Industries We Serve: GEO & AI Visibility by Sector | Nakama',summary:'Healthcare, ecommerce, real estate, fintech, law firms and automotive each have a live page.',priority:.8,freq:'monthly',modified:registeredDate('/industries')},
+ {path:'/industries',title:'Industries We Serve: GEO & AI Visibility by Sector | Nakama',summary:'Healthcare, ecommerce, real estate, fintech, law firms, automotive, EdTech, travel and hospitality and manufacturing each have a live page.',priority:.8,freq:'monthly',modified:registeredDate('/industries')},
  {path:'/industries/healthcare',title:HC_TITLE,summary:HC_META,priority:.8,freq:'monthly',modified:registeredDate('/industries/healthcare')},
  {path:'/industries/ecommerce',title:EC_TITLE,summary:EC_META,priority:.8,freq:'monthly',modified:registeredDate('/industries/ecommerce')},
  {path:'/industries/real-estate',title:RE_TITLE,summary:RE_META,priority:.8,freq:'monthly',modified:registeredDate('/industries/real-estate')},
@@ -46,6 +47,7 @@ export const corePages:{path:string;title:string;summary:string;priority:number;
  {path:'/industries/automotive',title:AU_TITLE,summary:AU_META,priority:.8,freq:'monthly',modified:registeredDate('/industries/automotive')},
  {path:'/industries/edtech',title:ET_TITLE,summary:ET_META,priority:.8,freq:'monthly',modified:registeredDate('/industries/edtech')},
  {path:'/industries/travel-hospitality',title:TH_TITLE,summary:TH_META,priority:.8,freq:'monthly',modified:registeredDate('/industries/travel-hospitality')},
+ {path:'/industries/manufacturing',title:MF_TITLE,summary:MF_META,priority:.8,freq:'monthly',modified:registeredDate('/industries/manufacturing')},
  {path:'/white-label',title:'White label',summary:'White label YouTube production plus AEO, GEO, Reddit and Quora, content, digital PR and link building for agencies, delivered under the agency brand.',priority:.8,freq:'monthly',modified:registeredDate('/white-label')},
  ...(WORK_PREVIEW?[]:[{path:WORK_SLUG,title:WORK_TITLE,summary:WORK_META,priority:.9,freq:'weekly' as const,modified:newest(registeredDate(WORK_SLUG),...caseStudies.map(c=>dayOf(c.date)))}]),
  {path:'/process',title:'Process',summary:'Understand, create, place, prove: the monthly cycle and working cadence.',priority:.8,freq:'monthly',modified:registeredDate('/process')},

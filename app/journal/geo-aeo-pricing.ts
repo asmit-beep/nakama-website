@@ -292,6 +292,7 @@ ${figure('geo-aeo-pricing-90-day', TIMELINE_ALT, 1600, 700)}
 <h2 id="what-changes-the-price-you-are-quoted">What changes the price you are quoted?</h2>
 <p>Scope moves price more than any market rate. The biggest factors are off-site work, how many engines and prompts are tracked, content volume and how competitive your category is. Our <a href="https://www.nakama.in/journal/how-to-hire-an-aeo-agency">guide to hiring an AEO agency</a> covers these cost drivers and the red flags to watch for.</p>
 <p>The simplest fix is to send every agency the same brief, then compare scope line by line instead of headline price.</p>
+<p>Manufacturers writing that brief can use our page on <a href="https://www.nakama.in/industries/manufacturing">GEO and AEO for manufacturing</a> to decide which product families, certification pages, and directory listings to include.</p>
 <h2 id="what-does-nakamas-geo-and-aeo-plan-include">What does Nakama's GEO and AEO plan include?</h2>
 <p>Nakama Growth sells one all-inclusive plan, with no tiers or add-ons, and quotes it after a 15-minute call. The plan covers GEO and AEO strategy, content, community, video, digital PR and monthly reporting with one dedicated strategist. We ask for a three-month minimum, so we are not a fit for a one-off sprint.</p>
 <p>See what the plan includes on <a href="https://www.nakama.in/services/geo">Nakama Growth’s GEO page</a> and our <a href="https://www.nakama.in/services/aeo">AEO services</a> page.</p>
@@ -468,6 +469,7 @@ export const geoAeoPricingArticle: Article = {
    paragraphs: [
     'Scope moves price more than any market rate. The biggest factors are off-site work, how many engines and prompts are tracked, content volume and how competitive your category is. Our guide to hiring an AEO agency covers these cost drivers and the red flags to watch for.',
     'The simplest fix is to send every agency the same brief, then compare scope line by line instead of headline price.',
+    'Manufacturers writing that brief can use our page on GEO and AEO for manufacturing to decide which product families, certification pages, and directory listings to include.',
    ],
   },
   {

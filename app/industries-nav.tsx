@@ -13,6 +13,7 @@ export const industryMenu=[
  ['Fintech','/industries/fintech','Payments, banking and wealth'],
  ['Healthcare','/industries/healthcare','Clinics, hospitals and health brands'],
  ['Law firms','/industries/law-firms','Practice groups and legal counsel'],
+ ['Manufacturing','/industries/manufacturing','Suppliers, exporters and industrial brands'],
  ['Real estate','/industries/real-estate','Brokerages and agent teams'],
  ['Travel and hospitality','/industries/travel-hospitality','Hotels, resorts and travel brands'],
 ] as const;

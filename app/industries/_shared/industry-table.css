@@ -1,0 +1,28 @@
+/* Shared industry table, scoped to the industries area. Travel .tr-tbl rules, stacked below 860px. */
+main.au-page .au .ind-tbl{margin-top:40px}
+main.au-page .au .ind-tbl table{width:100%;border-collapse:collapse;table-layout:fixed;font-variant-numeric:tabular-nums}
+main.au-page .au .ind-tbl caption,
+main.au-page .au .ind-tbl th,
+main.au-page .au .ind-tbl td{font-family:Manrope,system-ui,sans-serif}
+main.au-page .au .ind-tbl thead th{text-align:left;vertical-align:bottom;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);padding:14px 20px 14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+main.au-page .au .ind-tbl.ind-tbl--sentence thead th{font-size:14px;line-height:1.4;font-weight:600;letter-spacing:normal;text-transform:none}
+main.au-page .au .ind-tbl td,
+main.au-page .au .ind-tbl tbody th{text-align:left;vertical-align:top;padding:22px 20px 22px 0;border-bottom:1px solid var(--line);font-size:16px;line-height:1.6;color:var(--mute);font-weight:400;overflow-wrap:break-word}
+main.au-page .au .ind-tbl tbody th{color:var(--cream);font-weight:700}
+main.au-page .au .ind-tbl .ind-tbl-codes{font-size:14px;font-weight:500;color:var(--mute)}
+main.au-page .au .ind-tbl--pair{max-width:800px}
+
+@media (max-width:860px){
+ main.au-page .au .ind-tbl--stack table,
+ main.au-page .au .ind-tbl--stack tbody,
+ main.au-page .au .ind-tbl--stack tr{display:block;width:100%}
+ main.au-page .au .ind-tbl--stack table{table-layout:auto}
+ main.au-page .au .ind-tbl--stack thead{display:block;position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+ main.au-page .au .ind-tbl--stack tbody tr{display:block;padding:20px 0;border-bottom:1px solid var(--line)}
+ main.au-page .au .ind-tbl--stack tbody tr:first-child{border-top:1px solid var(--line)}
+ main.au-page .au .ind-tbl--stack td,
+ main.au-page .au .ind-tbl--stack tbody th{display:block;border-bottom:0;padding:12px 0 0}
+ main.au-page .au .ind-tbl--stack td:before{content:attr(data-l) / "";display:block;font-size:13px;line-height:1.35;font-weight:700;color:var(--mute);margin-bottom:4px}
+ main.au-page .au .ind-tbl--stack tbody th{font-size:18px;line-height:1.35;color:var(--cream);font-weight:700;padding-top:0}
+ main.au-page .au .ind-tbl--stack td + td{border-top:1px solid var(--line);margin-top:12px;padding-top:12px}
+}
